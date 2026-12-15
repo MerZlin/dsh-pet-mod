@@ -223,6 +223,19 @@
       "referenceImages": [
         "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png"
       ]
+    },
+    {
+      "id": "minimax",
+      "file": "image/chibi/minimax.png",
+      "source": "minimax_chan_chibi_1797360035148.jpg (chroma-key #00FF00 BFS matted & defringed to 1125x1398 RGBA)",
+      "sha256": "bfffcc4d7f0da51aaeb0c737bb64dd68324ecc3a92d631bc91cdf13e744d397a",
+      "bytes": 1095104,
+      "width": 1125,
+      "height": 1398,
+      "prompt": "Full-body big-head Q-meng chibi anime character MiniMax-chan (ZipZipPipe Hailuo Conch Reporter design): peach-to-strawberry-pink wavy hair, coral-amber eyes, cream newsboy beret with pink bow and waveform emblem, single pink conch earring, black choker, cream trench coat with pastel-pink lining and waveform badge, camel plaid skirt with monochrome film-strip accent, brown lace-up boots, holding miniature vintage movie camera with pink conch mic, transparent RGBA.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png"
+      ]
     }
   ],
   "references": [

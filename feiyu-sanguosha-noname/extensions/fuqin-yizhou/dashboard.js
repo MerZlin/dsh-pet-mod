@@ -138,20 +138,40 @@ export async function dashboard(data,suppliedRun,options={}) {
     background('fqyzRewardsBg');topbar('替换技能');node('h1','选择要替换的技能',content,'fq-replace-title');const incoming=node('div',null,content,'fq-incoming');offer(incoming,run.pendingItem);const choices=node('div',null,content,'fq-replace-choices');
     run.skills.forEach((id,i)=>{const d=info({type:2,id}),b=action(choices,d.title,()=>transact(()=>campaign.replaceSkill(data.config,run,i)),undefined,'fq-replace-skill');node('span',d.description,b);});if(run.battleSkills.includes(18717))run.originalSkills.filter(s=>!run.removedOriginalSkills.includes(s)).forEach((id,i)=>action(choices,get.translation(id),()=>transact(()=>campaign.replaceSkill(data.config,run,run.skills.length+i)),undefined,'fq-replace-skill'));action(content,'放弃新技能',()=>transact(()=>campaign.replaceSkill(data.config,run,-1)),'decline-replacement','fq-gold-button fq-continue');
   }
+  const hexBg = name => new URL('./ui/hex/' + name, import.meta.url).href;
+  const hexCrestSvg = () => `<svg viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="currentColor">
+        <path d="M66 18H134L182 66V134L134 182H66L18 134V66Z" fill="#081323" stroke-width="3"/>
+        <path d="M69 25H131L175 69V131L131 175H69L25 131V69Z" opacity=".65"/>
+        <circle cx="100" cy="100" r="65" stroke-dasharray="30 4"/>
+        <circle cx="100" cy="100" r="59" stroke-dasharray="1 5" stroke-width="4"/>
+        <path d="M100 3L109 18L100 33L91 18Z M100 167L109 182L100 197L91 182Z M3 100L18 92L33 100L18 108Z M167 100L182 92L197 100L182 108Z" fill="var(--shine)"/>
+        <g stroke="var(--shine)" stroke-linejoin="round">
+          <path d="M100 40L145 90L100 160L55 90Z" fill="var(--deep)" stroke-width="2"/>
+          <path d="M55 90L100 40L80 90Z" fill="var(--shine)"/>
+          <path d="M80 90L100 40L120 90L100 113Z" fill="currentColor"/>
+          <path d="M120 90L145 90L100 160Z" fill="var(--flare)"/>
+          <path d="M55 90L80 90L100 160Z" fill="currentColor"/>
+          <path d="M80 90L100 113L120 90L100 160Z" fill="var(--shine)"/>
+        </g>
+      </svg>`;
   function hexOfferView(){
     const offerData=run.hexOffer,tierInfo=HEX_TIERS[offerData.tier];
-    background('fqyzRewardsBg');topbar(`${tierInfo.label} · 三选一`);
+    const backdrop=node('img',null,content,'fq-background');
+    backdrop.alt='';backdrop.src=hexBg('bg_hex_sanctuary.webp');
+    node('div',null,content,'fq-hex-veil');
+    topbar(`${tierInfo.label} · 三选一`);
     node('h1',tierInfo.label,content,'fq-hex-heading');
     node('p',`${tierInfo.milestone} · 选取后下阶段起敌军将同步获得海克斯强化`,content,'fq-hex-sub');
     const strip=node('div',null,content,'fq-offer-strip fq-hex-offer-strip');
     offerData.options.forEach((id,i)=>{
-      const h=hexById(id),card=node('article',null,strip,'fq-offer fq-offer-type-2 fq-hex-card');
+      const h=hexById(id),card=node('article',null,strip,'fq-hex-card');
       card.dataset.tier=h.tier;card.dataset.hexId=h.id;
-      card.style.backgroundImage=`url(${asset('fqyzMarketItemBg2_'+tierInfo.cardQuality)})`;
+      const crest=node('div',null,card,'fq-hex-crest');
+      crest.innerHTML=hexCrestSvg();
       node('h2',h.name,card);
       const badge=node('div',`${tierInfo.name} · ${h.tag}`,card,'fq-hex-badge');badge.dataset.tier=h.tier;
-      node('p',h.text,card,'fq-offer-desc fq-hex-desc');
-      action(card,'选择',()=>transact(()=>campaign.chooseHex(data.config,run,i)),'hex-pick-'+i,'fq-gold-button fq-offer-action');
+      node('p',h.text,card,'fq-hex-desc');
+      action(card,'选择',()=>transact(()=>campaign.chooseHex(data.config,run,i)),'hex-pick-'+i,'fq-hex-pick');
     });
     const acts=node('div',null,content,'fq-hex-offer-actions');
     const rerollBtn=action(acts,`刷新（${offerData.rerolls}）`,()=>transact(()=>campaign.rerollHex(data.config,run)),'reroll-hex','fq-small-button');rerollBtn.disabled=offerData.rerolls<=0;
@@ -171,7 +191,7 @@ export async function dashboard(data,suppliedRun,options={}) {
     const hexNote=hexMode&&!stage.HistoryEventID?`\n\n【海克斯难度】已持 ${run.hexes.length} 个海克斯：${hexScalingSummary(run.hexes.length,Boolean(stage.IsBoss))}`:'';
     node('p',stage.StageDesc+(stage.ChallengeTier?'\n\n'+challengeRules(plan):'')+hexNote,panel,'fq-stage-story');node('h2','过关奖励',panel,'fq-stage-reward-label');const reward=node('div',null,panel,'fq-stage-reward'),coin=node('div',null,reward,'fq-reward-token');image(coin,'copper');node('span',String(stage.CoinNum||0),coin);for(const id of stage.ResultDropIDs||[]){const drop=data.config.FuQinYiZhouDropConf.find(d=>d.ConfID===id),token=node('div',null,reward,'fq-reward-token');const frame=node('div','?',token,'fq-unknown-reward');frame.style.backgroundImage=`url(${asset('fqyzBaseBattleSkill1')})`;node('span',drop?.DropName||'随机奖励',token);token.title=drop?.DropDesc||'';}
     const milestoneTier=hexMode&&!stage.ChallengeTier?milestoneTierForStage(stage.StageID):0;
-    if(milestoneTier&&!run.hexMilestones.includes(milestoneTier)){const info=HEX_TIERS[milestoneTier],token=node('div',null,reward,'fq-reward-token fq-hex-milestone-token');const frame=node('div',info.name[0],token,'fq-unknown-reward');frame.dataset.tier=milestoneTier;frame.style.backgroundImage=`url(${asset('fqyzBaseBattleSkill'+info.cardQuality)})`;node('span',info.label,token);token.title=`过关后触发${info.label}三选一（含1次免费刷新）`;}
+    if(milestoneTier&&!run.hexMilestones.includes(milestoneTier)){const info=HEX_TIERS[milestoneTier],token=node('div',null,reward,'fq-reward-token fq-hex-milestone-token');const frame=node('div',null,token,'fq-unknown-reward fq-hex-milestone-crest');frame.dataset.tier=milestoneTier;frame.innerHTML=hexCrestSvg();node('span',info.label,token);token.title=`过关后触发${info.label}三选一（含1次免费刷新）`;}
     node('h2',stage.HistoryEventID?'历史抉择':'敌方阵容',panel,'fq-stage-enemy-label');
     const enemies=node('div',null,panel,'fq-stage-enemies');for(const profile of plan?.profiles||[]){const p=data.portraits.find(x=>x.id===profile.GeneralID),card=node('div',null,enemies,'fq-enemy'),im=node('img',null,card);im.src=new URL(p?.src||'image/character/default_silhouette_male.jpg',document.baseURI).href;im.alt=profile.Name;node('span',profile.Name,card);node('small',`体力 ${profile.maxHp}${profile.armor?' 甲'+profile.armor:''}`,card);card.title=`起始手牌 ${profile.initialHand}张`;}
     if(stage.HistoryEventID)node('p','前往会面，决定接下来的行军路线。',enemies,'fq-stage-history');if(data.combat.bosses.some(e=>e.ModeGate===stage.StageID&&e.ModeDifficulty===run.difficulty&&e.SetSpells.includes(464)))node('small','本关夏侯渊有一项技能资料暂缺。',panel,'fq-stage-caveat');
@@ -192,7 +212,7 @@ export async function dashboard(data,suppliedRun,options={}) {
     const panel=modalFrame('fq-inventory-window',['','已获战技','已获技能','初始牌'][type]);node('h1',['','已获战技','已获技能','初始牌'][type],panel);const list=node('div',null,panel,'fq-inventory-list');for(const id of run[['','battleSkills','skills','initialCards'][type]]){const item={type,id},d=info(item),row=node('article',null,list,'fq-inventory-item');itemIcon(row,item);node('h2',d.title,row);node('p',d.description,row);}if(!list.children.length)node('p','尚未获得',list,'fq-no-items');
   }
   function hexPoolView(initialFilter='all'){
-    const panel=modalFrame('fq-hex-pool-window','海克斯图鉴 · 全部可选海克斯');node('h1','海克斯图鉴 · 全部可选海克斯（24）',panel);
+    const panel=modalFrame('fq-hex-pool-window','海克斯图鉴 · 全部可选海克斯');node('h1','海克斯图鉴',panel);
     let filter=initialFilter==='owned'&&!run?'all':initialFilter;
     const tabs=node('nav',null,panel,'fq-hex-tabs');
     const rules=node('div',null,panel,'fq-hex-rules');
@@ -200,7 +220,7 @@ export async function dashboard(data,suppliedRun,options={}) {
     node('p',HEX_SCALING_TABLE.filter(r=>r.count>0).map(r=>`${r.phase}：${r.effect}`).join('\n'),rules,'fq-hex-rules-scale');
     const grid=node('div',null,panel,'fq-hex-grid');
     function paint(){
-      tabs.replaceChildren();grid.replaceChildren();
+      tabs.replaceChildren();grid.replaceChildren();grid.scrollTop=0;
       const opts=[['all',`全部（${HEX_POOL.length}）`],[1,'白银（8）'],[2,'黄金（8）'],[3,'棱彩（8）']];
       if(run)opts.push(['owned',`本局已获（${run.hexes.length}/3）`]);
       for(const [k,label] of opts){const b=action(tabs,label,()=>{filter=k;paint();},'hex-filter-'+k,'fq-small-button'+(filter===k?' is-active':''));b.setAttribute('aria-pressed',String(filter===k));}

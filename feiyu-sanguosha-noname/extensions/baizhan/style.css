@@ -1,59 +1,186 @@
-/* Existing public-client textures; no generated art. Isolated from the native battle table. */
-.bz-shell{position:absolute;inset:0;z-index:50000;overflow:hidden;background:#21170f;color:#ead5a6;font:24px/1.45 KaiTi,STKaiti,SimSun,serif;text-shadow:none}
-.bz-shell *{box-sizing:border-box;text-shadow:none}
-.bz-shell :where(h1,h2,h3,p,header,section,article,aside,nav,main){margin:0}
-.bz-shell :where(button,input,select){font:inherit;color:inherit;border-radius:0;box-shadow:none}
-.bz-shell button{position:relative;cursor:pointer;border:0;padding:0;background:none;flex-shrink:0}
-.bz-shell button:disabled{cursor:default;filter:grayscale(.8);opacity:.5}
-.bz-shell button:focus-visible,.bz-shell input:focus-visible,.bz-shell select:focus-visible{outline:2px solid #f7d994;outline-offset:3px}
-.bz-scene{position:absolute;left:0;top:0;width:1600px;height:900px;transform-origin:0 0;overflow:hidden;transition:none!important}
-.bz-content,.bz-background{position:absolute;inset:0;width:1600px;height:900px}.bz-background{object-fit:fill;pointer-events:none}
-.bz-header{position:absolute;top:0;left:0;width:100%;height:64px;z-index:8;pointer-events:none}.bz-header button{pointer-events:auto}
-.bz-title{position:absolute;left:0;top:0;width:305px;height:59px;display:flex;align-items:center;gap:15px;background:url('../抚琴益州/ui/original/newStyleBaseUITopNameBg.png') center/100% 100%}
-.bz-shell .bz-back{width:47px;height:37px;background:url('../抚琴益州/ui/original/newStyleBaseUITopNameBackBtn.png') center/contain no-repeat;margin-left:8px}
-.bz-chapter{position:absolute;left:610px;top:0;width:380px;text-align:center;background:url('../抚琴益州/ui/original/fqyzMapTimeBg.png') center/100% 100%;height:51px;padding:7px}
-.bz-gold{position:absolute;right:25px;top:8px;width:150px;height:36px;display:flex;align-items:center;justify-content:space-between;background:url('../抚琴益州/ui/original/newStyleBaseUICurrencyBg.png') center/100% 100%;padding-right:15px}.bz-gold img{width:52px;height:52px}
-.bz-shell .bz-button{width:182px;height:58px;background:url('../抚琴益州/ui/original/newStyleBaseUIBtn1Normal.png') center/100% 100%;color:#5b371c;font-size:26px}.bz-shell .bz-button:hover:not(:disabled){background-image:url('../抚琴益州/ui/original/newStyleBaseUIBtn1Over.png')}
-.bz-shell .bz-small{min-width:116px;height:42px;padding:4px 16px;background:url('../抚琴益州/ui/original/newStyleBaseUIBtn116_32_normal.png') center/100% 100%;font-size:22px;color:#ead5a6}
-.bz-heading{position:absolute;top:75px;left:300px;width:1000px;text-align:center;font-size:48px;font-weight:normal;color:#f2d49b}.bz-subheading{position:absolute;top:142px;left:300px;width:1000px;text-align:center}
-.bz-selection{position:absolute;left:85px;top:200px;width:350px;height:585px;text-align:center}.bz-selected-face{position:relative;width:190px;height:265px;background-size:cover;background-position:center;margin:0 auto}.bz-selected-skills{height:145px;overflow:auto;font-size:20px;text-align:left;margin:8px 0!important}
-.bz-picker{position:absolute;left:490px;top:200px;width:1040px;height:580px}.bz-search{width:100%;height:46px;background:#34271adb;border:1px solid #a58a58;padding:5px 18px}
-.bz-general-grid{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:18px;height:470px}.bz-shell .bz-general{height:222px;border:2px solid transparent}.bz-general.selected{border-color:#e5b969}.bz-portrait{position:relative;width:130px;height:180px;background-size:cover;background-position:center;margin:0 auto}.bz-general span{display:block;text-align:center;font-size:22px}
-.bz-pages{position:relative;display:flex;align-items:center;justify-content:center;gap:25px;margin-top:12px}.bz-catalog-note{position:absolute;bottom:35px;left:400px;width:1100px;text-align:center;font-size:20px}
-.bz-footer{position:absolute;left:0;right:0;bottom:0;height:78px;display:flex;align-items:center;justify-content:center;gap:20px;background:#21170fe8;z-index:8}.bz-summary{position:static;white-space:nowrap}.bz-notice{position:absolute;bottom:85px;left:100px;right:100px;text-align:center;color:#ffe1a6;z-index:40;pointer-events:none;background:#2d160dcc}.bz-notice:empty{display:none}
-.bz-map,.bz-roads{position:absolute;inset:0;width:1600px;height:780px}.bz-roads{pointer-events:none}.bz-roads line{stroke:#e8c980;stroke-width:3;stroke-dasharray:7 7;opacity:.65}
-.bz-shell .bz-city{position:absolute;width:130px;height:135px;display:flex;align-items:center;justify-content:end;flex-direction:column}.bz-city>img{width:130px;height:90px;object-fit:contain;pointer-events:none}.bz-city>span{position:relative;display:block;width:150px;min-height:31px;text-align:center;color:#ddcca4;background:url('../抚琴益州/ui/original/fqyzMapCityNameBg1.png') center/100% 100%;font-size:22px}.bz-city.available>span{background-image:url('../抚琴益州/ui/original/fqyzMapCityNameBg2.png');color:#fff2bd}.bz-city.available>img{filter:drop-shadow(0 0 5px #f7db8d)}.bz-city .bz-city-done{position:absolute;right:0;top:30px;width:35px;height:35px}.bz-city.complete>span{background-image:url('../抚琴益州/ui/original/fqyzMapCityNameBg3.png')}
-.bz-boss-intel{position:absolute;left:95px;top:95px;display:flex;align-items:center;gap:35px;padding:14px 25px;background:#24180dd4;border-top:1px solid #b59a61;border-bottom:1px solid #b59a61}.bz-boss-intel span{position:static}.bz-map-tip{position:absolute;left:95px;bottom:92px;color:#fff1c9;background:#24180db8;padding:4px 12px}
-.bz-offers{position:absolute;left:220px;right:220px;top:135px;height:625px;display:flex;align-items:start;justify-content:center;gap:35px;overflow:auto}.bz-offer{position:relative;flex:0 0 286px;height:625px;background-position:center;background-size:100% 100%;text-align:center;padding:70px 22px 25px;color:#4f321d}.bz-offer h2{font-size:30px;height:52px;font-weight:normal}.bz-offer-text{font-size:23px;line-height:1.5;text-align:left;height:230px;overflow:auto;white-space:pre-line;margin-top:12px!important}.bz-seal{position:relative;display:flex;align-items:center;justify-content:center;background-position:center;background-size:100% 100%;width:150px;height:95px;font-size:26px;margin:0 auto;color:#f4dfad}.bz-offer-face{position:relative;width:112px;height:145px;background-size:cover;background-position:center;margin:0 auto}.bz-offer:has(.bz-offer-face) .bz-offer-text{height:195px;font-size:20px}.bz-synergy{position:absolute;bottom:103px;left:23px;right:23px;font-size:18px}.bz-shell .bz-offer-action{position:absolute;bottom:36px;left:52px}.bz-shell .bz-continue{position:absolute;right:100px;bottom:90px}.bz-replacement{position:absolute;left:100px;bottom:95px;background:#332414}.bz-shop-offers{left:35px;right:35px;justify-content:start;gap:12px;padding:0 25px}.bz-shell .bz-shop-edit{position:absolute;left:100px;bottom:90px}
-.bz-shell .bz-native-card{position:relative!important;left:auto!important;top:auto!important;width:108px!important;height:151px!important;transform:none!important;margin:0 auto;display:block;pointer-events:none}.bz-offer:has(.bz-native-card) .bz-offer-text{height:175px}
-.bz-event{position:absolute;left:100px;top:80px;width:363px;height:705px;text-align:center;color:#50341e;padding:90px 40px}.bz-event-paper{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.bz-event h1{font-size:38px}.bz-event p{margin-top:50px;white-space:pre-line}.bz-event-options{position:absolute;left:550px;right:120px;top:240px;display:flex;gap:36px;justify-content:center}.bz-shell .bz-event-option{width:307px;height:440px;background:url('../抚琴益州/ui/original/fqyzEventSelectItemBg.png') center/100% 100%;color:#563a22;padding:80px 40px;font-size:30px}
-.bz-veil{position:absolute;inset:0;background:#090603a6;z-index:20;display:flex;align-items:center;justify-content:center}.bz-modal{position:relative;width:1270px;height:720px;background:#d8bf8d url('../抚琴益州/ui/original/fqyzStageDetailBg0.png') center/100% 100%;color:#4c331e;padding:40px 65px;border:1px solid #8b6943}.bz-modal>h2{text-align:center;font-size:34px;font-weight:normal}.bz-shell .bz-close{position:absolute;right:30px;top:25px}.bz-modal-body{position:relative;height:580px;overflow:auto;margin-top:18px;padding:10px 20px}.bz-modal-body p{margin:12px 0;line-height:1.5;white-space:pre-line}.bz-modal-body h3{margin:15px 0}
-.bz-deck-grid{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:25px 18px;padding:15px 0}.bz-deck-card{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px}.bz-deck-card select{background:#ead9b8;color:#4c331e;width:130px}.bz-deck-card .bz-small{font-size:18px}
-.bz-team-list{position:relative;display:flex;gap:35px;margin:20px 0}.bz-team-member{flex:1;text-align:center}.bz-team-member h3{font-size:24px}.bz-team-member p{font-size:21px}
-.bz-modal>h2{margin-left:210px}.bz-modal-body{margin-left:210px;height:535px}.bz-scroll-caption{position:absolute;left:43px;top:85px;writing-mode:vertical-rl;font-size:29px;letter-spacing:8px;color:#f3d398;height:225px;text-align:center;max-width:65px}.bz-node-preview .bz-intel-text,.bz-node-preview .bz-enemies{margin-left:210px}.bz-node-preview .bz-enemy{width:270px}.bz-node-preview .bz-reward-hint{left:275px}.bz-shell,.bz-scene,.bz-content,.bz-background,.bz-offer,.bz-city{transition:none!important;animation:none!important}
-.bz-intel-text{position:relative;margin-top:20px!important;font-size:23px}.bz-enemies{position:relative;display:flex;gap:35px;justify-content:center;margin-top:25px}.bz-enemy{width:300px;text-align:center}.bz-enemy .bz-portrait{width:98px;height:136px}.bz-enemy p{font-size:21px;text-align:left;max-height:205px;overflow:auto;white-space:pre-line}.bz-reward-hint{position:absolute;left:65px;right:280px;bottom:45px;font-size:22px}.bz-shell .bz-preview-action{position:absolute;right:65px;bottom:40px}.bz-ending{position:absolute;top:220px;left:500px;width:600px;text-align:center}.bz-ending p{margin:20px 0;white-space:pre-line}
+/* GPL-3.0-only. Fixed design coordinates, scaled once by the scene. */
+.bz-shell {
+  --gold:#f4d18c; --edge:#ae864c; --ink:#37261c;
+  --iron:linear-gradient(#393937,#222528 45%,#14171b 52%,#242323);
+  --slab:linear-gradient(120deg,#323031f7,#17191cf7 55%,#261c19f7);
+  --display:KaiTi,STKaiti,SimSun,serif;
+  position:absolute;inset:0;z-index:50000;overflow:hidden;background:#100f10;
+  color:#ffebc7;font:22px/1.45 'Microsoft YaHei',sans-serif;text-shadow:none;
+}
+.bz-shell,.bz-shell * {box-sizing:border-box;transition:none!important;animation:none!important;scrollbar-color:#aa854f #211d1b;scrollbar-width:thin}
+.bz-shell :where(h1,h2,h3,p,header,section,article,aside,nav,main,button,input,select) {margin:0;text-shadow:none}
+.bz-shell :where(div,span,i):not(.bz-native-card,.bz-native-card *) {position:relative}
+.bz-shell :is(h1,h2,h3) {font-family:var(--display);line-height:1.25}
+.bz-shell :is(button,input,select) {font:inherit;color:inherit;border-radius:3px;box-shadow:none}
+.bz-shell button {position:relative;cursor:pointer;border:0;padding:0;background:none;flex-shrink:0}
+.bz-shell button:disabled {cursor:default;filter:grayscale(.85);opacity:.63}
+.bz-shell :focus-visible {outline:3px solid #fff4b6;outline-offset:3px}
+.bz-shell .bz-scene {position:absolute;left:0;top:0;width:1600px;height:900px;transform-origin:0 0;overflow:hidden}
+.bz-content,.bz-background {position:absolute;inset:0;width:100%;height:100%}
+.bz-background {pointer-events:none;z-index:-1}
+.bz-content {isolation:isolate;background:transparent}
+.bz-content:before {content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(#080b10b0,transparent 42%,#0b080949 80%,#08090adb);pointer-events:none}
+.bz-icon,.bz-city-done,.bz-flame {width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:3;stroke-linejoin:round;stroke-linecap:round;pointer-events:none}
+.bz-header,.bz-footer {position:absolute;left:0;right:0;display:flex;align-items:center;gap:20px;padding:0 42px;background:linear-gradient(95deg,#312d27,#131719 26%,#232527 65%,#161716);color:var(--gold);box-shadow:0 0 18px #050302,inset 0 0 0 4px #0d0c0b,inset 0 0 0 5px #886638;z-index:8}
+.bz-header {top:0;height:62px;border-bottom:2px solid #cfaa67}
+.bz-shell .bz-back {display:grid;place-items:center;width:50px;height:42px;border-right:1px solid #92744b}
+.bz-title,.bz-summary {font:bold 31px var(--display);letter-spacing:4px;color:#ffe2a4}
+.bz-shell .bz-chapter {position:absolute;left:50%;transform:translateX(-50%);text-align:center;min-width:306px;padding:4px 28px;background:#100f10;border:1px solid #896d43;border-radius:24px;letter-spacing:2px}
+.bz-hp,.bz-gold {display:flex;align-items:center;gap:10px;font:bold 25px Georgia,serif;min-width:110px}
+.bz-hp {margin-left:auto;color:#ffb3a6}.bz-hp svg {fill:#c53140;stroke:#ff9082;stroke-width:2}
+.bz-gold {color:#ffcf66}.bz-gold svg {fill:#7d4516;stroke:#ffda78}
+.bz-jades {display:flex;align-items:center;width:54px;height:48px}
+.bz-jades i {width:18px;height:18px;transform:rotate(45deg);border:2px solid #ac9161;background:#383635;box-shadow:inset 0 0 0 2px #141517}
+.bz-red {top:-10px;left:18px;color:#ff5544}.bz-green {top:10px;left:-13px;color:#36eba0}.bz-blue {top:10px;left:-5px;color:#59c8ff}
+.bz-jades .lit {background:linear-gradient(135deg,white,currentColor 50%,#221e1d);border-color:#fff4bc;box-shadow:0 0 10px currentColor}
+.bz-footer {bottom:0;height:78px;justify-content:center;border-top:2px solid #cfaa67;gap:16px}
+.bz-summary {font-size:25px;letter-spacing:1px;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bz-shell :is(.bz-small,.bz-button,.bz-event-option) {height:46px;min-width:128px;padding:0 22px;background:var(--iron);color:#f7dba6;border:1px solid #bd995d;box-shadow:inset 0 0 0 3px #171614,inset 0 0 0 4px #856842,0 3px 5px #0007;font:bold 22px var(--display);white-space:nowrap}
+.bz-footer .bz-small {min-width:165px}
+.bz-shell .bz-button {height:58px;min-width:200px;color:#38200c;font-size:27px;letter-spacing:2px;background:linear-gradient(105deg,#71431950,transparent 35%,#fff3b932 54%,transparent 70%,#71431950),linear-gradient(#ffe9a5,#e5b565 48%,#ca8e41 53%,#eabb6a);border-color:#ffe29b;box-shadow:inset 0 0 0 3px #8a5422,inset 0 0 0 4px #ffe5a4,0 3px 9px #0a0604aa}
+.bz-shell button:enabled:hover {filter:brightness(1.25)}
+.bz-shell button:enabled:active {filter:brightness(.88)}
+.bz-shell .bz-notice {position:absolute;bottom:80px;left:50%;transform:translateX(-50%);padding:6px 32px;text-align:center;color:#ffe1a6;z-index:40;pointer-events:none;background:#49160df2}
+.bz-notice:empty {display:none}
+.bz-heading,.bz-subheading,.bz-catalog-note {position:absolute;left:0;right:0;text-align:center;color:#ffebbe;text-shadow:0 2px 5px #100800,0 0 18px #140d09}
+.bz-heading {top:78px;font-size:46px;letter-spacing:6px}
+.bz-heading:before,.bz-heading:after {content:'';display:inline-block;width:164px;height:7px;vertical-align:middle;margin:0 24px;background:linear-gradient(90deg,transparent,#edc579);clip-path:polygon(0 38%,94% 38%,97% 0,100% 50%,97% 100%,94% 62%,0 62%)}
+.bz-heading:after {transform:scaleX(-1)}.bz-subheading {top:138px;font-size:21px;letter-spacing:2px}
 
-/* Difficulty, optional seals and the fourth chapter use the existing paper and button art. */
-.bz-setup-difficulty{position:static;font-size:21px;max-width:1000px}.bz-shell[data-phase=setup] .bz-catalog-note{bottom:90px;font-size:18px}
-.bz-difficulty-list{position:relative;display:flex;gap:24px;margin-top:28px}.bz-difficulty-card{position:relative;flex:1;min-width:0;min-height:320px;background:url('../抚琴益州/ui/original/fqyzEventSelectItemBg.png') center/100% 100%;padding:40px 22px;text-align:center;color:#54371e}.bz-difficulty-card p{font-size:22px;min-height:140px}.bz-difficulty-card .bz-small[aria-pressed=true]{outline:3px solid #b18025}.bz-difficulty-card .bz-small:disabled{opacity:1;cursor:default}
-.bz-shell .bz-city.bz-seal-elite>span{color:#9de4bc;border-bottom:2px solid #8bc99c}.bz-shell .bz-relic-seal{position:absolute;left:145px;bottom:95px;min-width:340px}
-.bz-shell .bz-three-options{left:460px;right:65px;gap:18px}.bz-shell .bz-three-options .bz-event-option{width:300px;padding:65px 32px;font-size:27px}
-.bz-enemy-stats{position:relative;font-size:19px;margin:6px 0;color:#4c331e}.bz-node-preview .bz-enemy p{max-height:180px}
-.bz-gate{position:absolute;left:200px;top:220px;width:1200px;min-height:460px;padding:55px 60px;background:#251a10ec;border:1px solid #bb9760;text-align:center}.bz-gate p{margin:18px 0;font-size:25px}.bz-gate-seals,.bz-gate-actions{position:relative;display:flex;justify-content:center;align-items:center;gap:40px;margin-top:35px}.bz-gate-seals span{position:relative;background:url('../抚琴益州/ui/original/fqyzBaseSkill3.png') center/100% 100%;padding:20px 32px;color:#ffe3a0}.bz-gate-actions .bz-button{width:220px}.bz-ending .bz-ending-note{font-size:20px}
+/* War room */
+.bz-selection,.bz-shell .bz-picker,.bz-event,.bz-gate,.bz-shell .bz-ending {position:absolute;background:var(--slab);border:2px solid var(--edge);box-shadow:inset 0 0 0 6px #171412,inset 0 0 0 7px #836137,0 12px 28px #060403ae}
+.bz-selection,.bz-shell .bz-picker {top:185px;height:583px}
+.bz-selection {left:86px;width:406px;padding:24px 26px;text-align:center}
+.bz-selected-face,.bz-portrait,.bz-offer-face {background-size:cover;background-position:center top;margin:auto;width:123px;height:172px;border:2px solid #dbb878;box-shadow:0 4px 12px #160e09aa}
+.bz-selected-face {width:176px;height:237px;outline:1px solid #ecc777;outline-offset:5px}
+.bz-selected-face:after {content:'';position:absolute;inset:-11px;border:6px double #ffdf8b;clip-path:polygon(0 0,25% 0,25% 20%,75% 20%,75% 0,100% 0,100% 20%,80% 20%,80% 80%,100% 80%,100% 100%,75% 100%,75% 80%,25% 80%,25% 100%,0 100%,0 80%,20% 80%,20% 20%,0 20%)}
+.bz-selection h2 {margin:14px 0 8px;color:var(--gold);font-size:33px}
+.bz-selected-skills {height:145px;overflow:auto;text-align:left;white-space:pre-line;font-size:20px;line-height:1.6;padding:8px 10px;border-block:1px solid #99774c;background:#090a0b70}
+.bz-selection .bz-button,.bz-selection .bz-small {vertical-align:middle;margin-top:19px;height:58px}
+.bz-selection .bz-button {min-width:180px;margin-right:14px;font-size:31px;letter-spacing:6px}
+.bz-selection>p:last-child {position:absolute;bottom:1px;left:0;right:0;font-size:15px}
+.bz-shell .bz-picker {left:516px;right:86px;padding:22px 32px;background:linear-gradient(120deg,#18191bde,#221813ee)}
+.bz-picker h2 {color:var(--gold);font-size:30px;letter-spacing:4px;line-height:46px}
+.bz-shell .bz-search {position:absolute;right:32px;top:22px;width:425px;height:46px;background:#0e1013;border:1px solid #ad8e58;padding:5px 18px;color:#fff3d8}
+.bz-search::placeholder {color:#bbad94}
+.bz-general-grid {display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,205px);gap:14px 25px;margin:15px 0}
+.bz-general-grid>p {grid-column:1/-1;text-align:center;align-self:center}
+.bz-shell .bz-general {height:205px;border:1px solid #aa874e;background:#08090a;overflow:hidden}
+.bz-general .bz-portrait {width:100%;height:100%;border:0}
+.bz-shell .bz-general span {position:absolute;bottom:0;left:0;right:0;padding:19px 0 6px;background:linear-gradient(transparent,#090808ee 48%);font:bold 23px var(--display);color:#fff1c9}
+.bz-shell .bz-general.selected {outline:3px solid #ffdc7d;box-shadow:0 0 19px #ffc34c}
+.bz-general.selected:after {content:'✓';position:absolute;right:0;top:0;background:#ffda7a;color:#442307;width:32px;height:32px;font:bold 22px/32px sans-serif}
+.bz-pages {display:flex;align-items:center;justify-content:center;gap:30px;font-size:19px}
+.bz-catalog-note {bottom:87px;font-size:19px}.bz-setup-difficulty {font-size:21px;max-width:1020px}
 
-.bz-event{isolation:isolate}.bz-enemy-stats{white-space:pre-line}
-.bz-node-preview .bz-enemy p{max-height:140px}.bz-event h1,.bz-event>p{color:#f5dda4}.bz-shell[data-phase=gate] .bz-heading{color:#4c311a}
-.bz-modal-body>[data-action=restart-from-difficulty]{margin-top:18px}
-.bz-growth-modal .bz-modal-body{display:block;overflow:hidden;padding:6px 10px}
-.bz-growth-columns{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;width:100%;height:100%}
-.bz-growth-col{position:relative;display:flex;flex-direction:column;min-height:0;background:#f3e1b445;border:1px solid #a88652;padding:12px 16px}
-.bz-growth-col h3{position:relative;margin:0 0 10px;text-align:center;font-size:26px;color:#543318;border-bottom:1px solid #b5925d;padding-bottom:6px;flex-shrink:0}
-.bz-growth-list{position:relative;display:flex;flex-direction:column;flex:1;min-height:0;overflow:auto;gap:10px;padding-right:4px}
-.bz-growth-card{position:relative;display:block;background:#f7e8c499;border:1px solid #b7945e;padding:10px 12px;transition:none}
-.bz-growth-head{position:relative;display:flex;align-items:center;gap:8px;font-size:22px;color:#4a2d15;margin-bottom:4px;transition:none}
-.bz-growth-card p{position:relative;margin:0;font-size:19px;line-height:1.4;color:#523721}
-.bz-growth-empty{text-align:center;color:#7c6343;margin-top:40px!important}
-.bz-tier-badge{display:inline-block;padding:1px 8px;font-size:16px;line-height:1.3;border:1px solid #8a6d43;color:#fff6dc;background:#6d7886;flex-shrink:0}
-.bz-tier-badge[data-tier="1"]{background:#6b7785;border-color:#b8c4d0}
-.bz-tier-badge[data-tier="2"]{background:#9e6d18;border-color:#f0ca6b}
-.bz-tier-badge[data-tier="3"]{background:#6c3794;border-color:#d7a5ff}
+/* Route atlas. Glyph centers share the SVG coordinate system. */
+.bz-shell .bz-map {position:absolute;inset:0;--road:#57331f;--paper:#efd5a0;--mark:#4e2e1e}
+.bz-content:has(.bz-map):before {background:linear-gradient(#2614046e,transparent 20%,transparent 79%,#24170c80)}
+.bz-map:before {content:'';position:absolute;inset:87px 38px 101px;border:4px double #704720a8;box-shadow:inset 0 0 45px #653a145c;background:#f7deaa36}
+.bz-shell[data-chapter='3'] .bz-map {--road:#f3ba7c;--paper:#321c20;--mark:#ffd799}
+.bz-shell[data-chapter='3'] .bz-map:before {background:#160c10a3;border-color:#ba6340;box-shadow:inset 0 0 80px #8a17187d}
+.bz-roads {position:absolute;inset:0;width:1600px;height:780px;pointer-events:none;fill:none;stroke:var(--road);stroke-width:3.4;stroke-linecap:round;stroke-dasharray:6 9;opacity:.83}
+.bz-roads .traveled {stroke:#aa3121;stroke-width:5;stroke-dasharray:none}
+.bz-shell .bz-city {position:absolute;width:130px;height:130px;display:flex;align-items:center;flex-direction:column;gap:7px;color:var(--mark)}
+.bz-node {width:88px;height:88px;display:grid;place-items:center;border-radius:50%;border:5px double currentColor;background:radial-gradient(circle,var(--paper) 42%,color-mix(in srgb,var(--paper),#92512d 52%));box-shadow:0 3px 5px #23130180}
+.bz-node .bz-icon {width:53px;height:53px}
+.bz-city>span {font:bold 21px/32px var(--display);white-space:nowrap;background:#28201bed;color:#ffe4ac;border:1px solid #b68c51;padding:0 12px;border-radius:3px}
+.bz-city[data-type=boss] .bz-node {background:radial-gradient(#a03428,#421717);color:#ffda81;outline:2px solid #752618;outline-offset:3px}
+.bz-city.bz-seal-elite .bz-node {background:#12382e;color:#86ffce;box-shadow:0 0 0 3px #17644a,0 0 16px 6px #20f89d,inset 0 0 14px #32ecab}
+.bz-flame {position:absolute;top:-33px;width:38px;height:38px;fill:#17714e;filter:drop-shadow(0 0 4px #34f698)}
+.bz-seal-elite>span {color:#99ffcc;background:#123931}
+.bz-city.available .bz-node,.bz-city:hover .bz-node {outline:4px solid #ffdf6e;outline-offset:3px;box-shadow:0 0 0 4px #a4540c,0 0 25px 12px #ffbd30,inset 0 0 22px #ffbf3f}
+.bz-city.available>span {background:#ffdb76;color:#49250b;border-color:#834d0d}
+.bz-city-done {position:absolute;top:48px;right:8px;transform:rotate(-13deg);border-radius:48% 52% 44% 55%;width:47px;height:47px;padding:3px;stroke-width:6;color:#ffe1a8;background:#a2251c;border:4px double #ffd398;box-shadow:0 2px 5px #321109aa}
+.bz-shell .bz-boss-intel,.bz-map-tip {position:absolute;left:50%;transform:translateX(-50%);background:var(--slab);border:1px solid var(--edge);box-shadow:0 4px 15px #1109007a;white-space:nowrap}
+.bz-shell .bz-boss-intel {top:100px;display:flex;align-items:center;gap:38px;padding:7px 24px;color:var(--gold)}
+.bz-boss-intel b {font: bold 25px var(--display)}.bz-map-tip {bottom:116px;padding:7px 24px;font-size:20px}
+
+/* Forged edges and recessed faces share the same chamfer. */
+.bz-shell .bz-offers {position:absolute;top:190px;left:50px;right:50px;height:530px;display:flex;justify-content:center;gap:46px;filter:drop-shadow(0 12px 14px #050304ba)}
+.bz-offer {
+  --metal:#9fb4c8;--aura:#6385a6;--base:#16212e;
+  --bevel:linear-gradient(125deg,var(--metal),#fffcea 12%,var(--aura) 26%,var(--metal) 50%,#fff8de 75%,var(--aura));
+  --cut:polygon(36px 0,calc(100% - 36px) 0,100% 36px,100% calc(100% - 17px),calc(100% - 17px) 100%,17px 100%,0 calc(100% - 17px),0 36px);
+  position:relative;isolation:isolate;flex:0 1 370px;min-width:0;text-align:center;clip-path:var(--cut);background:var(--bevel);padding:24px 28px;display:flex;flex-direction:column;align-items:center;gap:12px;
+}
+.bz-offer[data-tier='2'] {--metal:#e5b34b;--aura:#ac641d;--base:#302015}
+.bz-offer[data-tier='3'] {--metal:#5de6ff;--aura:#c57dff;--base:#22183c;--bevel:linear-gradient(125deg,#5de6ff,#faedff 13%,#c57dff 30%,#f65bc9 44%,#81fbff 64%,#8760f7 75%,#ff93e9)}
+.bz-offer:before,.bz-offer:after {content:'';position:absolute;inset:4px;clip-path:var(--cut);z-index:-1;background:#0e0e14}
+.bz-offer:after {inset:9px;background:radial-gradient(ellipse at 50% 14%,color-mix(in srgb,var(--aura) 36%,transparent),transparent 44%),linear-gradient(var(--base),#0d1118 90%);box-shadow:inset 0 0 0 1px var(--metal),inset 0 0 30px #0008}
+.bz-art {height:170px;display:grid;place-items:center;flex:none}
+.bz-crest {display:grid;place-items:center;width:154px;height:154px;background:radial-gradient(circle,var(--base) 39%,transparent 41%),repeating-conic-gradient(from 0deg,var(--metal) 0deg 1deg,transparent 1deg 15deg);color:var(--metal);border-radius:50%;filter:drop-shadow(0 0 9px var(--aura))}
+.bz-crest svg {width:83px;height:83px;overflow:visible;stroke-width:2.2;fill:var(--base)}
+.bz-rim {stroke-width:1.2;fill:none}
+.bz-offer h2 {font-size:31px;color:var(--metal);letter-spacing:2px}
+.bz-offer-text {flex:1;min-height:0;width:100%;padding:8px 6px 6px;border-top:1px solid var(--aura);font-size:19px;line-height:1.44;text-align:left;white-space:pre-line;overflow:auto;color:#f5ebd9;-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 12px),transparent 100%);mask-image:linear-gradient(to bottom,#000 calc(100% - 12px),transparent 100%)}
+.bz-synergy {padding:3px 16px;border:1px solid var(--aura);border-radius:18px;color:var(--metal);background:var(--base);font-size:17px}
+.bz-shell .bz-offer-action {height:52px;box-shadow:0 0 13px var(--aura),inset 0 0 0 3px #673f18;background:var(--bevel);color:#16131a;border-color:var(--metal)}
+.bz-shell .bz-native-card {position:relative!important;left:auto!important;top:auto!important;width:108px!important;height:151px!important;transform:none!important;margin:0 auto;display:block;pointer-events:none}
+.bz-shell .bz-continue,.bz-shell .bz-shop-edit,.bz-shell .bz-relic-seal,.bz-shell .bz-replacement {position:absolute;bottom:89px;left:50%;transform:translateX(-50%)}
+.bz-shell :is(.bz-relic-seal,.bz-replacement,.bz-shop-edit) {left:24%;height:56px}
+.bz-shell .bz-replacement {background:#211b18;color:#ffe1a7;padding:0 18px}
+.bz-shell .bz-shop-offers {top:177px;gap:13px;left:26px;right:26px}
+.bz-shop-offers:before {content:'';position:absolute;inset:-16px -8px;background:repeating-linear-gradient(45deg,#4b1514c4 0 10px,#621b15d4 10px 20px);border:6px double #bb8947;z-index:-1}
+.bz-shop-offers .bz-offer {flex:1;max-width:286px;padding:24px 18px;--metal:#ebbd74;--aura:#97612a;--base:#35201b}
+.bz-shop-offers .bz-offer-text {font-size:20px}.bz-shop-offers .bz-offer-action {min-width:168px;color:#442509;font-size:24px}
+.bz-shop-offers .bz-offer:has(:disabled) .bz-art {opacity:.67}
+.bz-shell[data-phase=shop] .bz-continue {left:76%}
+
+/* Encounters and chapter transitions */
+.bz-event {left:126px;top:213px;width:428px;height:456px;text-align:center;padding:55px 48px}
+.bz-event .bz-icon {width:94px;height:94px;color:var(--gold)}
+.bz-event h1 {margin:20px 0;font-size:42px;color:var(--gold);letter-spacing:5px}
+.bz-event p {line-height:1.8;text-align:left}
+.bz-shell .bz-event-options {position:absolute;left:810px;right:108px;top:180px;height:524px;display:flex;flex-direction:column;justify-content:center;gap:28px}
+.bz-shell .bz-event-option {height:130px;width:100%;font-size:27px;line-height:1.55;white-space:normal;text-align:left;padding:0 46px 0 85px;background:linear-gradient(105deg,#5f4128,#282422 14%,#171819 92%,#4c3525);box-shadow:0 8px 20px #080504aa,inset 0 0 0 5px #191615,inset 0 0 0 6px #916d42}
+.bz-event-option:before {content:'◆';position:absolute;left:32px;top:50%;transform:translateY(-50%);color:#e9b762}
+.bz-shell .bz-three-options {gap:20px}
+.bz-gate,.bz-shell .bz-ending {left:50%;transform:translateX(-50%);text-align:center;top:198px;width:1110px;padding:60px 72px}
+.bz-gate p,.bz-ending p {white-space:pre-line;margin:14px 0;line-height:1.65}
+.bz-gate-seals,.bz-gate-actions {display:flex;justify-content:center;align-items:center;gap:38px;margin-top:42px}
+.bz-gate-seals span {border:3px double #be9255;padding:12px 36px;color:#ff9684;background:#121313}
+.bz-gate-seals span:nth-child(2) {color:#72edbd}.bz-gate-seals span:nth-child(3) {color:#8ad7ff}
+.bz-shell .bz-ending {width:750px;top:160px;padding:32px 48px}
+.bz-ending h2 {margin-top:12px;color:var(--gold)}.bz-ending-note {font-size:20px}
+
+/* War council */
+.bz-shell .bz-veil {position:absolute;inset:0;z-index:20;background:#05080fd4;display:grid;place-items:center}
+.bz-modal {position:relative;width:1320px;height:auto;max-height:748px;min-height:360px;padding-bottom:24px;border:2px solid #c9a15a;color:#efe4ce;background:linear-gradient(155deg,#162232f7,#0d1522fa 62%,#080e17fc);box-shadow:0 18px 62px #000c,inset 0 0 0 6px #070c14,inset 0 0 0 7px #9a7945}
+.bz-modal:has(.bz-enemies),.bz-growth-modal {height:724px;padding-bottom:0}
+.bz-modal>h2 {background:var(--iron);color:var(--gold);font-size:35px;line-height:80px;letter-spacing:4px;border-bottom:2px solid #ae854f;text-align:center}
+.bz-shell .bz-close {position:absolute;right:25px;top:17px}
+.bz-modal-body {height:auto;max-height:600px;overflow:auto;margin:18px 30px 0;padding:4px 16px}
+.bz-modal-body>p {margin:12px 0;line-height:1.6;white-space:pre-line;color:#e7dcc6}
+.bz-modal-body>h3 {margin:18px 0 9px;color:#f0cc7e;border-bottom:1px solid #8a6c3e;padding-bottom:5px}
+.bz-modal-body>button {margin:14px 14px 0 0}
+.bz-deck-grid {display:grid;grid-template-columns:repeat(6,1fr);gap:20px 12px;padding:16px 0}
+.bz-deck-card {display:flex;flex-direction:column;align-items:center;gap:7px;padding:14px 0;background:#152132cc;border:1px solid #8a6c3e}
+.bz-shell .bz-deck-card select {background:#0f1927;color:#f4e4c2;border:1px solid #967746;width:146px;font-size:20px}
+.bz-deck-card .bz-small {font-size:18px;width:146px;padding:0;height:37px}
+.bz-team-list,.bz-difficulty-list {display:flex;gap:24px;margin:22px 0}
+.bz-team-member,.bz-difficulty-card,.bz-enemy,.bz-growth-col {flex:1;min-width:0;text-align:center;padding:22px;background:linear-gradient(155deg,#1a283be6,#0e1724f2);border:1px solid #8c6d3f;box-shadow:inset 0 0 0 3px #09101a,0 4px 14px #0006;color:#eee2ca}
+.bz-team-member h3,.bz-difficulty-card h3 {margin:12px 0;font-size:29px;color:#f5d284}
+.bz-team-member p {margin-bottom:14px;color:#e4d9c4}
+.bz-difficulty-card p {font-size:22px;min-height:153px;text-align:left;line-height:1.65;color:#e6dcc8}
+.bz-difficulty-card:has([aria-pressed=true]) {border:2px solid #f0c264;background:linear-gradient(155deg,#27374df0,#162335f7);box-shadow:inset 0 0 0 4px #d6a44e55,0 0 18px #e8b34b33}
+.bz-difficulty-card .bz-small:disabled {opacity:1}
+.bz-difficulty-card .bz-small[aria-pressed=true] {background:linear-gradient(#fae4a6,#cf9942);color:#261607;border-color:#fff2c4;box-shadow:inset 0 0 0 2px #7e4f19,0 2px 8px #0008}
+.bz-growth-modal .bz-modal-body {height:590px;overflow:hidden}
+.bz-growth-columns {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;height:100%}
+.bz-growth-col {display:flex;flex-direction:column;min-height:0;padding:16px}
+.bz-growth-col h3 {flex:none;border-bottom:1px solid #8a6c3e;padding-bottom:10px;margin-bottom:12px;font-size:28px;color:#f5d284}
+.bz-growth-list {display:flex;flex-direction:column;min-height:0;gap:12px;overflow:auto;text-align:left}
+.bz-growth-card {flex:none;padding:12px;background:#142030ee;border:1px solid #6e5735;color:#efe3cb}
+.bz-growth-head {display:flex;align-items:center;gap:10px;margin-bottom:6px;color:#ffe6aa}
+.bz-growth-card p {font-size:20px;color:#e2d7c2}.bz-growth-empty {text-align:center;margin-top:42px;color:#b8ab96}
+.bz-tier-badge {font-size:17px;color:white;background:#526478;padding:2px 10px}
+.bz-tier-badge[data-tier='2'] {background:#905e16}.bz-tier-badge[data-tier='3'] {background:#743795}
+.bz-intel-text {margin:16px 42px 0;font-size:22px;max-height:75px;overflow:auto;text-align:center;color:#f0e3ca}
+.bz-shell .bz-enemies {position:absolute;inset:180px 42px auto;display:flex;justify-content:center;gap:22px;height:399px}
+.bz-enemy {padding:13px 16px;max-width:480px;display:grid;grid-template-rows:133px 36px 58px minmax(0,1fr);gap:4px}
+.bz-enemy .bz-portrait {width:96px;height:132px}
+.bz-enemy-stats {font-size:19px;color:#f5b982;white-space:pre-line}
+.bz-enemy p {overflow:auto;white-space:pre-line;text-align:left;font-size:20px;line-height:1.5;border-top:1px solid #755b36;padding:6px 4px 12px;color:#e8dec9}
+.bz-reward-hint {position:absolute;left:42px;right:276px;top:609px;font-size:21px;line-height:1.55;border-top:1px solid #8a6c3e;padding-top:9px;color:#f0dca9}
+.bz-shell .bz-preview-action {position:absolute;right:42px;bottom:35px}

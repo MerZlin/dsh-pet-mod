@@ -34,7 +34,7 @@
     "name": "神·Claude娘",
     "sex": "female",
     "group": "shen",
-    "hp": 5,
+    "hp": 4,
     "skills": [
       "feiyu_chibi_shen_claude_review",
       "feiyu_chibi_shen_claude_charter"
@@ -48,7 +48,7 @@
     "name": "群·GPT龙娘",
     "sex": "female",
     "group": "qun",
-    "hp": 3,
+    "hp": 4,
     "skills": [
       "feiyu_chibi_qun_gpt_evoke",
       "feiyu_chibi_qun_gpt_scales"
@@ -62,7 +62,7 @@
     "name": "神·GPT龙娘",
     "sex": "female",
     "group": "shen",
-    "hp": 5,
+    "hp": 4,
     "skills": [
       "feiyu_chibi_shen_gpt_evoke",
       "feiyu_chibi_shen_gpt_scales"
@@ -90,7 +90,7 @@
     "name": "神·Gemini娘",
     "sex": "female",
     "group": "shen",
-    "hp": 5,
+    "hp": 4,
     "skills": [
       "feiyu_chibi_shen_gemini_dualstar",
       "feiyu_chibi_shen_gemini_mirror"
@@ -104,7 +104,7 @@
     "name": "群·通义千问",
     "sex": "female",
     "group": "qun",
-    "hp": 3,
+    "hp": 4,
     "skills": [
       "feiyu_chibi_qun_qwen_inquire",
       "feiyu_chibi_qun_qwen_connect"
@@ -118,7 +118,7 @@
     "name": "神·通义千问",
     "sex": "female",
     "group": "shen",
-    "hp": 5,
+    "hp": 4,
     "skills": [
       "feiyu_chibi_shen_qwen_inquire",
       "feiyu_chibi_shen_qwen_connect"
@@ -146,7 +146,7 @@
     "name": "神·智谱GLM",
     "sex": "female",
     "group": "shen",
-    "hp": 5,
+    "hp": 4,
     "skills": [
       "feiyu_chibi_shen_glm_ponder",
       "feiyu_chibi_shen_glm_share"
@@ -174,7 +174,7 @@
     "name": "神·豆包娘",
     "sex": "female",
     "group": "shen",
-    "hp": 5,
+    "hp": 4,
     "skills": [
       "feiyu_chibi_shen_doubao_warm",
       "feiyu_chibi_shen_doubao_welcome"
@@ -202,13 +202,41 @@
     "name": "神·Grok娘",
     "sex": "female",
     "group": "shen",
-    "hp": 5,
+    "hp": 4,
     "skills": [
       "feiyu_chibi_shen_grok_heckle",
       "feiyu_chibi_shen_grok_rebel"
     ],
     "image": "extension/肥鱼工坊/image/chibi/grok.png",
     "family": "grok",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_qun_minimax": {
+    "name": "群·MiniMax娘",
+    "sex": "female",
+    "group": "qun",
+    "hp": 3,
+    "skills": [
+      "feiyu_chibi_qun_minimax_voice",
+      "feiyu_chibi_qun_minimax_film"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/minimax.png",
+    "family": "minimax",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_minimax": {
+    "name": "神·MiniMax娘",
+    "sex": "female",
+    "group": "shen",
+    "hp": 4,
+    "skills": [
+      "feiyu_chibi_shen_minimax_voice",
+      "feiyu_chibi_shen_minimax_film"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/minimax.png",
+    "family": "minimax",
     "power": "shen",
     "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
   },
@@ -230,7 +258,7 @@
     "name": "神·咕咕嘎嘎",
     "sex": "female",
     "group": "shen",
-    "hp": 6,
+    "hp": 4,
     "skills": [
       "feiyu_chibi_shen_gugu_industry",
       "feiyu_chibi_shen_gugu_gaga"
@@ -258,7 +286,7 @@
     "name": "神·Doro",
     "sex": "female",
     "group": "shen",
-    "hp": 5,
+    "hp": 4,
     "skills": [
       "feiyu_chibi_shen_doro_dodge",
       "feiyu_chibi_shen_doro_mischief"
@@ -328,7 +356,7 @@
     "name": "群·要乐奈",
     "sex": "female",
     "group": "qun",
-    "hp": 3,
+    "hp": 4,
     "skills": [
       "feiyu_chibi_qun_rana_improv",
       "feiyu_chibi_qun_rana_matcha"
@@ -398,7 +426,7 @@
     "name": "神·椎名立希",
     "sex": "female",
     "group": "shen",
-    "hp": 5,
+    "hp": 4,
     "skills": [
       "feiyu_chibi_shen_taki_beat",
       "feiyu_chibi_shen_taki_shelter"

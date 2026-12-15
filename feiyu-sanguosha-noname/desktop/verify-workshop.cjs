@@ -26,8 +26,8 @@ exports.attach = async (win, output) => {
           retired:['feiyu_practice','feiyu_yjcm_guanzhang','feiyu_yjcm_liwan','feiyu_yjcm_shen_liubei','feiyu_yjcm_lukai','feiyu_yjcm_chenshi'].filter(id=>lib.character[id]),
           retiredSkills:['feiyu_practice_draw','feiyu_yjcm_longnu','feiyu_yjcm_fuhun','feiyu_yjcm_biejun','feiyu_yjcm_bushi','feiyu_yjcm_qingbei'].filter(id=>lib.skill[id])};})()`);
       await fs.writeFile(path.join(output,'registry.json'),JSON.stringify(registry,null,2));
-      assert(registry.ids.length === 31 && !registry.retired.length && !registry.retiredSkills.length, 'Workshop must contain 30 Q-meng variants plus Wei Cao Zhang, with retired definitions/skills removed');
-      assert(registry.families.length === 15 && registry.families.every(f=>f.actual.length===2&&f.expected.every(id=>f.actual.includes(id))), 'Every family must use the real upstream characterReplace registry');
+      assert(registry.ids.length === 33 && !registry.retired.length && !registry.retiredSkills.length, 'Workshop must contain 32 Q-meng variants plus Wei Cao Zhang, with retired definitions/skills removed');
+      assert(registry.families.length === 16 && registry.families.every(f=>f.actual.length===2&&f.expected.every(id=>f.actual.includes(id))), 'Every family must use the real upstream characterReplace registry');
       const visible = `n=>{if(!n.getClientRects().length)return false;for(let p=n;p;p=p.parentElement){const s=getComputedStyle(p);if(s.display==='none'||s.visibility==='hidden'||Number(s.opacity)===0)return false;}return true;}`;
       const click = async expression => {
         let previous, stable=0;

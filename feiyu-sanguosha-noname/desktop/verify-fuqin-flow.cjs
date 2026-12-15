@@ -212,11 +212,11 @@ exports.attach = async (win, output, profileRoot) => {
       await capture('map'); record('new-campaign', { run: initialMap });
       const first = await battle(1, 'first');
       if (chibiMode) {
-        assert(chibiSelection.length === 29, 'All 29 new generals available in campaign');
+        assert(chibiSelection.length === 31, 'All 31 new generals available in campaign');
         assert(first.run.general === general, 'Qun fish persists through natural campaign result');
         const result = { passed: true, general, readyMs, elapsedMs: Date.now() - started, chibiSelection, versionSwitches, retiredSave, battles, steps, errors, profileRoot };
         await fs.writeFile(path.join(output, 'result.json'), JSON.stringify(result, null, 2));
-        console.log('FEIYU_CHIBI_FLOW ' + JSON.stringify({ passed: true, selections: 29, battles: battles.length, outcome: first.run.phase, elapsedMs: result.elapsedMs }));
+        console.log('FEIYU_CHIBI_FLOW ' + JSON.stringify({ passed: true, selections: 31, battles: battles.length, outcome: first.run.phase, elapsedMs: result.elapsedMs }));
         clearTimeout(timer); return app.exit(0);
       }
       assert(first.run.completed.includes(1), 'First battle must be won to exercise continuation');

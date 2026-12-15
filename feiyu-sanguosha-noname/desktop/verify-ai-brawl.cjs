@@ -60,15 +60,15 @@ exports.attach = async (win, output, profileRoot) => {
     assert(dialogAudit.count > 0, 'Candidate characters displayed');
     assert(dialogAudit.addSettings === 0, 'No manual identity/seat selector shown in AI Brawl');
     const allowedSet = new Set(allowedIds);
-    assert(dialogAudit.links.every(id => allowedSet.has(id)), 'All candidate characters belong strictly to active 15-general pool: ' + JSON.stringify(dialogAudit.links));
+    assert(dialogAudit.links.every(id => allowedSet.has(id)), 'All candidate characters belong strictly to active 16-general pool: ' + JSON.stringify(dialogAudit.links));
 
     if (checkFreePick) {
       current = 'check free pick pool';
       await until(() => evaluate(`return !!Array.from(document.querySelectorAll('.control')).filter(${visible}).find(n=>n.textContent==='自由选将'&&!n.classList.contains('disabled'))`));
       await clickExpr(`Array.from(document.querySelectorAll('.control')).filter(${visible}).find(n=>n.textContent==='自由选将')`);
-      await until(() => evaluate(`return document.querySelectorAll('.dialog .button.character').length===15&&[...document.querySelectorAll('.dialog .button.character')].filter(${visible}).length>0`));
+      await until(() => evaluate(`return document.querySelectorAll('.dialog .button.character').length===16&&[...document.querySelectorAll('.dialog .button.character')].filter(${visible}).length>0`));
       const freeLinks = await evaluate(`return Array.from(document.querySelectorAll('.dialog .button.character')).map(b=>b.link||b._link)`);
-      assert(freeLinks.length === 15 && freeLinks.every(id => allowedSet.has(id)), 'Free-pick dialog strictly shows only the 15 allowed generals');
+      assert(freeLinks.length === 16 && freeLinks.every(id => allowedSet.has(id)), 'Free-pick dialog strictly shows only the 16 allowed generals');
       if (freePickShot) await capture(freePickShot);
       await clickExpr(`Array.from(document.querySelectorAll('.control')).filter(${visible}).find(n=>n.textContent==='自由选将')`);
       await until(() => evaluate(`return [...document.querySelectorAll('.dialog .button.character')].filter(${visible}).length>0`));
@@ -80,15 +80,19 @@ exports.attach = async (win, output, profileRoot) => {
     if (hasConfirm) await clickExpr(`Array.from(document.querySelectorAll('.control')).filter(${visible}).find(n=>n.textContent==='确定')`);
 
     current = 'wait game start or faction select';
-    await until(() => evaluate(`return await (async()=>{const {game,ui}=await import('/noname.js');const faction=Array.from(document.querySelectorAll('.button')).filter(${visible}).find(n=>Array.isArray(n.link)&&n.link.some(x=>typeof x==='string'&&x.startsWith('group_')));const inPlay=game.players.length>0&&game.players.every(p=>!!p.name1)&&!ui.arena.classList.contains('choose-character')&&!document.querySelector('.dialog .button.character');return !!faction||inPlay;})()`));
-    const needFaction = await evaluate(`return !!Array.from(document.querySelectorAll('.button')).filter(${visible}).find(n=>Array.isArray(n.link)&&n.link.some(x=>typeof x==='string'&&x.startsWith('group_')))`);
-    if (needFaction) {
-      await clickExpr(`Array.from(document.querySelectorAll('.button')).filter(${visible}).find(n=>Array.isArray(n.link)&&n.link.some(x=>typeof x==='string'&&x.startsWith('group_')))`);
-      const confirmGroup = await evaluate(`return !!Array.from(document.querySelectorAll('.control')).filter(${visible}).find(n=>n.textContent==='确定'&&!n.classList.contains('disabled'))`);
-      if (confirmGroup) await clickExpr(`Array.from(document.querySelectorAll('.control')).filter(${visible}).find(n=>n.textContent==='确定')`);
+    const startDeadline = Date.now() + 90000;
+    let enteredPlay = false;
+    while (Date.now() < startDeadline) {
+      const state = await evaluate(`return await (async()=>{const {game,ui}=await import('/noname.js');const faction=Array.from(document.querySelectorAll('.button')).filter(${visible}).find(n=>Array.isArray(n.link)&&n.link.some(x=>typeof x==='string'&&x.startsWith('group_')));const inPlayReady=game.players.length>0&&game.players.every(p=>!!p.name1)&&!ui.arena.classList.contains('choose-character')&&!document.querySelector('.dialog .button.character')&&game.me?.countCards('h')>0;return {hasFaction:!!faction,inPlayReady};})()`);
+      if (state.inPlayReady) { enteredPlay = true; break; }
+      if (state.hasFaction) {
+        await clickExpr(`Array.from(document.querySelectorAll('.button')).filter(${visible}).find(n=>Array.isArray(n.link)&&n.link.some(x=>typeof x==='string'&&x.startsWith('group_')))`);
+        const confirmGroup = await evaluate(`return !!Array.from(document.querySelectorAll('.control')).filter(${visible}).find(n=>n.textContent==='确定'&&!n.classList.contains('disabled'))`);
+        if (confirmGroup) await clickExpr(`Array.from(document.querySelectorAll('.control')).filter(${visible}).find(n=>n.textContent==='确定')`);
+      }
+      await new Promise(r => setTimeout(r, 100));
     }
-
-    await until(() => evaluate(`return await (async()=>{const {game,ui}=await import('/noname.js');return game.players.length>0&&game.players.every(p=>!!p.name1)&&!ui.arena.classList.contains('choose-character')&&!document.querySelector('.dialog .button.character')&&game.me?.countCards('h')>0;})()`));
+    if (!enteredPlay) throw Error('Timed out at ' + current);
   };
 
   const timer = setTimeout(async () => { await fs.writeFile(path.join(output, 'timeout.json'), JSON.stringify({ current, checks, errors }, null, 2)); app.exit(2); }, 300000);
@@ -148,7 +152,7 @@ exports.attach = async (win, output, profileRoot) => {
       current = 'verify identity inplay';
       const idState = await evaluate(`const {game}=await import('/noname.js');return {players:game.players.map(p=>({name:p.name1,identity:p.identity})),badge:[...document.querySelectorAll('[id^="system"] div, .system')].some(n=>n.textContent.includes('AI大乱斗·全群'))};`);
       assert(idState.players.length === 8, 'Identity AI Brawl spawns 8 players');
-      assert(idState.players.every(p => qunPool.includes(p.name)), 'All 8 Identity players belong to 15 qun Q-meng pool');
+      assert(idState.players.every(p => qunPool.includes(p.name)), 'All 8 Identity players belong to 16 qun Q-meng pool');
       assert(new Set(idState.players.map(p => p.name)).size === 8, 'All 8 Identity players have unique characters');
       assert(idState.badge, 'Top bar exposes AI大乱斗·全群 badge');
       await capture('04-identity-qun-inplay');
@@ -159,7 +163,7 @@ exports.attach = async (win, output, profileRoot) => {
       current = 'verify doudizhu inplay';
       const ddState = await evaluate(`const {game}=await import('/noname.js');return {players:game.players.map(p=>({name:p.name1,identity:p.identity})),badge:[...document.querySelectorAll('[id^="system"] div, .system')].some(n=>n.textContent.includes('AI大乱斗·全神'))};`);
       assert(ddState.players.length === 3, 'Doudizhu AI Brawl spawns 3 players');
-      assert(ddState.players.every(p => shenPool.includes(p.name)), 'All 3 Doudizhu players belong to 15 shen Q-meng pool');
+      assert(ddState.players.every(p => shenPool.includes(p.name)), 'All 3 Doudizhu players belong to 16 shen Q-meng pool');
       assert(new Set(ddState.players.map(p => p.name)).size === 3, 'All 3 Doudizhu players have unique characters');
       assert(ddState.badge, 'Top bar exposes AI大乱斗·全神 badge');
       await capture('05-doudizhu-shen-inplay');
@@ -173,7 +177,7 @@ exports.attach = async (win, output, profileRoot) => {
       current = 'verify 2v2 inplay';
       const vsState = await evaluate(`const {game}=await import('/noname.js');return {players:game.players.map(p=>({name:p.name1,side:p.side}))};`);
       assert(vsState.players.length === 4, '2v2 AI Brawl spawns 4 players');
-      assert(new Set(vsState.players.map(p => p.name)).size === 4, 'All 4 2v2 players are unique (no characterReplace dedupe bug)');
+      assert(new Set(vsState.players.map(p => p.name)).size === 4, 'All 4 2v2 players are unique (no characterReplace dedupe bug): ' + JSON.stringify(vsState.players));
       const inQun = vsState.players.every(p => qunPool.includes(p.name));
       const inShen = vsState.players.every(p => shenPool.includes(p.name));
       assert(inQun !== inShen, 'All 4 2v2 players share ONE unified strength tier (all qun OR all shen)');
@@ -183,8 +187,8 @@ exports.attach = async (win, output, profileRoot) => {
       // 6. Disable AI Brawl regression
       await launchBrawl('identity', 'off');
       current = 'verify standard mode restoration';
-      const restoredStd = await evaluate(`const {game,lib}=await import('/noname.js');return {active:game.feiyuAiBrawl.getSession().active,enabledCount:Object.keys(lib.character).filter(id=>!lib.filter.characterDisabled(id)).length,familiesOk:Object.keys(lib.characterReplace).filter(k=>k.startsWith('feiyu_chibi_')).length===15};`);
-      assert(!restoredStd.active && restoredStd.enabledCount > 100 && restoredStd.familiesOk, 'Disabling AI Brawl restores full standard pool and all 15 characterReplace families');
+      const restoredStd = await evaluate(`const {game,lib}=await import('/noname.js');return {active:game.feiyuAiBrawl.getSession().active,enabledCount:Object.keys(lib.character).filter(id=>!lib.filter.characterDisabled(id)).length,familiesOk:Object.keys(lib.characterReplace).filter(k=>k.startsWith('feiyu_chibi_')).length===16};`);
+      assert(!restoredStd.active && restoredStd.enabledCount > 100 && restoredStd.familiesOk, 'Disabling AI Brawl restores full standard pool and all 16 characterReplace families');
 
       const result = { passed: true, checksCount: checks.length, checks, idState, ddState, vsSession, vsState, restoredStd, profileRoot, errors, elapsedMs: Date.now() - started };
       await fs.writeFile(path.join(output, 'result.json'), JSON.stringify(result, null, 2));

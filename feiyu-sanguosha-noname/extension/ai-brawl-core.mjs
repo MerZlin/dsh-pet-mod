@@ -11,10 +11,10 @@ export const AI_BRAWL_OPTIONS = Object.freeze({
 
 const ALLOWED_SETTINGS = new Set(Object.keys(AI_BRAWL_OPTIONS));
 
-/** Build the disjoint 15-general qun and shen pools from chibi-catalog.json. */
+/** Build the disjoint 16-general qun and shen pools from chibi-catalog.json. */
 export function buildBrawlPools(catalog) {
-  if (!Array.isArray(catalog?.families) || catalog.families.length !== 15) {
-    throw new Error('AI大乱斗需要完整的 15 位 Q 版角色目录');
+  if (!Array.isArray(catalog?.families) || catalog.families.length !== 16) {
+    throw new Error('AI大乱斗需要完整的 16 位 Q 版角色目录');
   }
   const qun = [];
   const shen = [];
@@ -28,7 +28,7 @@ export function buildBrawlPools(catalog) {
     shen.push(s);
   }
   const all = [...qun, ...shen];
-  if (new Set(all).size !== 30 || all.includes('feiyu_yjcm_weicaozhang')) {
+  if (new Set(all).size !== 32 || all.includes('feiyu_yjcm_weicaozhang')) {
     throw new Error('AI大乱斗武将池存在重复或包含非Q版武将');
   }
   return {

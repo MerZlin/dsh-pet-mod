@@ -84,7 +84,7 @@ app.whenReady().then(async () => {
       { label: '无名杀源码', click: () => shell.openExternal('https://github.com/libnoname/noname') },
       { label: 'decadeUI 源码', click: () => shell.openExternal('https://github.com/zziyoo/decadeUI') },
       { label: '本地许可文件', click: () => shell.openPath(path.join(appRoot, 'licenses')) },
-      { label: '关于肥鱼版', click: () => dialog.showMessageBox(win, { type: 'info', title: '肥鱼三国杀', message: '肥鱼三国杀 0.5.0 · 独立离线测试版', detail: '孤城长夜：四人远征、据点经营、压力伤病与标准/铁人损失规则。\nQ萌群英：15位角色的群雄/神双版，群鱼专属铁盆，新增29个武将定义与16张Q版美术。抚琴益州全武将自选、原神鱼和Deep语音继续保留。\n保留无名杀与decadeUI来源；上游代码依据GPL-3.0分发，素材归各自权利人。' }) },
+      { label: '关于肥鱼版', click: () => dialog.showMessageBox(win, { type: 'info', title: '肥鱼三国杀', message: '肥鱼三国杀 0.5.0 · 独立离线测试版', detail: '孤城长夜：四人远征、据点经营、压力伤病与标准/铁人损失规则。\nQ萌群英：16位角色的群雄/神双版，群鱼专属铁盆，新增31个武将定义与17张Q版美术。抚琴益州全武将自选、原神鱼和Deep语音继续保留。\n保留无名杀与decadeUI来源；上游代码依据GPL-3.0分发，素材归各自权利人。' }) },
     ] },
   ]));
   if (verification) {

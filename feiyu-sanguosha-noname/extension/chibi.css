@@ -6,3 +6,20 @@
   background-position: center !important;
   background-repeat: no-repeat !important;
 }
+
+/* Prevent long Q-meng skill titles (3-9 chars) from colliding with descriptions in decadeUI's xinsha character popup. */
+.xinsha-character-dialog > div.right .xskill > div[data-color] {
+  display: inline-block !important;
+  max-width: calc(100% - 8px) !important;
+  margin: 6px 0 4px 0 !important;
+  padding: 3px 12px !important;
+  font-size: 20px !important;
+  line-height: 1.25 !important;
+  text-overflow: clip !important;
+}
+.xinsha-character-dialog > div.right .xskill > div:not([data-color]) {
+  margin-top: 0 !important;
+  margin-left: 4px !important;
+  width: calc(100% - 8px) !important;
+  line-height: 1.38 !important;
+}

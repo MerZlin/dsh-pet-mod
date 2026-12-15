@@ -64,7 +64,7 @@ export function registerAiBrawlConfig() {
       item: { ...AI_BRAWL_OPTIONS },
       restart: true,
       frequent: true,
-      intro: '将全员限定为肥鱼工坊 15 位 AI 娘与 Q 版角色（排除非 Q 版威曹彰），随机分配身份与座位，并强制整局统一为全群或全神（2v2 仅用于欢乐模式）。',
+      intro: '将全员限定为肥鱼工坊 16 位 AI 娘与 Q 版角色（排除非 Q 版威曹彰），随机分配身份与座位，并强制整局统一为全群或全神（2v2 仅用于欢乐模式）。',
     };
 
     const nextConfig = insertConfigEntry(modeSpec.config, MODE_SUBMODE_KEYS[mode], AI_BRAWL_CONFIG_KEY, entry);
@@ -106,7 +106,7 @@ function openBrawlStatusDialog(session) {
   const dialog = ui.create.dialog(
     `${session.label} · ${MODE_LABELS[session.mode] || session.mode}`,
     `<div class="text center">本局强度：<b>${session.tierName}</b>${session.randomizedTier ? '（随机统一抽中）' : ''} · 身份与座位已锁定随机</div>`,
-    `<div class="text" style="padding:8px 16px;line-height:1.7">限定出战池（15 将）：${names.join('、')}</div>`,
+    `<div class="text" style="padding:8px 16px;line-height:1.7">限定出战池（16 将）：${names.join('、')}</div>`,
   );
   const controls = [];
   const close = () => { dialog.close(); for (const c of controls) c.close(); };
@@ -140,9 +140,13 @@ export function installAiBrawl(catalog) {
   if (!session.active) return api;
 
   // Unfold feiyu_chibi_* for this session so upstream 2v2 / identity dedupe operates on exact IDs.
-  if (lib.characterReplace) {
-    for (const familyKey of session.familyKeys) delete lib.characterReplace[familyKey];
-  }
+  const unfoldFamilies = () => {
+    for (const familyKey of session.familyKeys) {
+      if (lib.characterReplace) delete lib.characterReplace[familyKey];
+      if (typeof window !== 'undefined' && window.noname_character_replace) delete window.noname_character_replace[familyKey];
+    }
+  };
+  unfoldFamilies();
 
   // Drop saved continue_name entries outside the active 15-general tier.
   const cleanedContinue = sanitizeContinueList(lib.config.continue_name, session.allowedSet);
@@ -174,6 +178,7 @@ export function installAiBrawl(catalog) {
   };
 
   lib.arenaReady.push(() => {
+    unfoldFamilies();
     ui.create.system(session.label, () => openBrawlStatusDialog(session), true);
   });
 

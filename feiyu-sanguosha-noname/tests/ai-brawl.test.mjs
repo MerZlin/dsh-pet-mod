@@ -14,18 +14,20 @@ import {
 const root = new URL('../', import.meta.url);
 const loadCatalog = async () => JSON.parse(await fs.readFile(new URL('extension/chibi-catalog.json', root), 'utf8'));
 
-test('buildBrawlPools produces exact 15 qun and 15 shen Q-meng IDs without Wei Cao Zhang', async () => {
+test('buildBrawlPools produces exact 16 qun and 16 shen Q-meng IDs without Wei Cao Zhang', async () => {
   const catalog = await loadCatalog();
   const pools = buildBrawlPools(catalog);
-  assert.equal(pools.qun.length, 15);
-  assert.equal(pools.shen.length, 15);
-  assert.equal(pools.familyKeys.length, 15);
+  assert.equal(pools.qun.length, 16);
+  assert.equal(pools.shen.length, 16);
+  assert.equal(pools.familyKeys.length, 16);
   assert.ok(pools.qun.includes('feiyu_chibi_qun_fish'));
+  assert.ok(pools.qun.includes('feiyu_chibi_qun_minimax'));
   assert.ok(pools.qun.includes('feiyu_chibi_qun_gugu'));
   assert.ok(pools.shen.includes('feiyu_blue_fish'));
+  assert.ok(pools.shen.includes('feiyu_chibi_shen_minimax'));
   assert.ok(pools.shen.includes('feiyu_chibi_shen_gugu'));
   assert.ok(!pools.qun.includes('feiyu_yjcm_weicaozhang') && !pools.shen.includes('feiyu_yjcm_weicaozhang'));
-  assert.equal(new Set([...pools.qun, ...pools.shen]).size, 30);
+  assert.equal(new Set([...pools.qun, ...pools.shen]).size, 32);
 });
 
 test('resolveBrawlSession handles modes, submodes, and 4 brawl tiers deterministically', async () => {
@@ -46,7 +48,7 @@ test('resolveBrawlSession handles modes, submodes, and 4 brawl tiers determinist
   assert.equal(qunSession.active, true);
   assert.equal(qunSession.tier, 'qun');
   assert.equal(qunSession.label, 'AI大乱斗·全群');
-  assert.equal(qunSession.allowedIds.length, 15);
+  assert.equal(qunSession.allowedIds.length, 16);
 
   const randomQun = resolveBrawlSession({ mode: 'versus', submode: 'two', setting: 'random', catalog, rng: () => 0.1 });
   assert.equal(randomQun.active, true);

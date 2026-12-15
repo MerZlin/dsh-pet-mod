@@ -1,544 +1,343 @@
 {
-  "version": "0.4.0",
-  "newCount": 29,
+  "version": "0.5.0",
+  "newCount": 31,
   "families": [
     {
       "slug": "fish",
       "name": "蓝色大肥鱼",
-      "stems": [
-        "ironmeal",
-        "chew"
-      ],
+      "stems": ["ironmeal", "chew"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_fish",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_fish_ironmeal",
-            "feiyu_chibi_qun_fish_chew"
-          ],
-          "skillNames": [
-            "铁盆",
-            "细嚼"
-          ]
+          "skills": ["feiyu_chibi_qun_fish_ironmeal", "feiyu_chibi_qun_fish_chew"],
+          "skillNames": ["讨饭", "蹭席"]
         },
         {
           "id": "feiyu_blue_fish",
           "group": "shen",
           "existing": true,
-          "skills": [
-            "feiyu_baifan",
-            "feiyu_deepthink"
-          ]
+          "skills": ["feiyu_baifan", "feiyu_deepthink"]
         }
       ]
     },
     {
       "slug": "claude",
       "name": "Claude娘",
-      "stems": [
-        "review",
-        "charter"
-      ],
+      "stems": ["review", "charter"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_claude",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_claude_review",
-            "feiyu_chibi_qun_claude_charter"
-          ],
-          "skillNames": [
-            "校阅",
-            "守则"
-          ]
+          "skills": ["feiyu_chibi_qun_claude_review", "feiyu_chibi_qun_claude_charter"],
+          "skillNames": ["妙笔", "婉拒"]
         },
         {
           "id": "feiyu_chibi_shen_claude",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_claude_review",
-            "feiyu_chibi_shen_claude_charter"
-          ],
-          "skillNames": [
-            "长文",
-            "宪章"
-          ]
+          "skills": ["feiyu_chibi_shen_claude_review", "feiyu_chibi_shen_claude_charter"],
+          "skillNames": ["长忆", "宪章"]
         }
       ]
     },
     {
       "slug": "gpt",
       "name": "GPT龙娘",
-      "stems": [
-        "evoke",
-        "scales"
-      ],
+      "stems": ["evoke", "scales"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_gpt",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_gpt_evoke",
-            "feiyu_chibi_qun_gpt_scales"
-          ],
-          "skillNames": [
-            "推衍",
-            "龙鳞"
-          ]
+          "skills": ["feiyu_chibi_qun_gpt_evoke", "feiyu_chibi_qun_gpt_scales"],
+          "skillNames": ["智变", "画饼"]
         },
         {
           "id": "feiyu_chibi_shen_gpt",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_gpt_evoke",
-            "feiyu_chibi_shen_gpt_scales"
-          ],
-          "skillNames": [
-            "万象",
-            "龙冕"
-          ]
+          "skills": ["feiyu_chibi_shen_gpt_evoke", "feiyu_chibi_shen_gpt_scales"],
+          "skillNames": ["万象", "龙权"]
         }
       ]
     },
     {
       "slug": "gemini",
       "name": "Gemini娘",
-      "stems": [
-        "dualstar",
-        "mirror"
-      ],
+      "stems": ["dualstar", "mirror"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_gemini",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_gemini_dualstar",
-            "feiyu_chibi_qun_gemini_mirror"
-          ],
-          "skillNames": [
-            "双星",
-            "映照"
-          ]
+          "skills": ["feiyu_chibi_qun_gemini_dualstar", "feiyu_chibi_qun_gemini_mirror"],
+          "skillNames": ["双子", "多模"]
         },
         {
           "id": "feiyu_chibi_shen_gemini",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_gemini_dualstar",
-            "feiyu_chibi_shen_gemini_mirror"
-          ],
-          "skillNames": [
-            "星海",
-            "星映"
-          ]
+          "skills": ["feiyu_chibi_shen_gemini_dualstar", "feiyu_chibi_shen_gemini_mirror"],
+          "skillNames": ["双星", "瀚海"]
         }
       ]
     },
     {
       "slug": "qwen",
       "name": "通义千问",
-      "stems": [
-        "inquire",
-        "connect"
-      ],
+      "stems": ["inquire", "connect"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_qwen",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_qwen_inquire",
-            "feiyu_chibi_qun_qwen_connect"
-          ],
-          "skillNames": [
-            "问策",
-            "通义"
-          ]
+          "skills": ["feiyu_chibi_qun_qwen_inquire", "feiyu_chibi_qun_qwen_connect"],
+          "skillNames": ["变模", "开源"]
         },
         {
           "id": "feiyu_chibi_shen_qwen",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_qwen_inquire",
-            "feiyu_chibi_shen_qwen_connect"
-          ],
-          "skillNames": [
-            "万答",
-            "百川"
-          ]
+          "skills": ["feiyu_chibi_shen_qwen_inquire", "feiyu_chibi_shen_qwen_connect"],
+          "skillNames": ["万参", "共训"]
         }
       ]
     },
     {
       "slug": "glm",
       "name": "智谱GLM",
-      "stems": [
-        "ponder",
-        "share"
-      ],
+      "stems": ["ponder", "share"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_glm",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_glm_ponder",
-            "feiyu_chibi_qun_glm_share"
-          ],
-          "skillNames": [
-            "智谱",
-            "开源"
-          ]
+          "skills": ["feiyu_chibi_qun_glm_ponder", "feiyu_chibi_qun_glm_share"],
+          "skillNames": ["代办", "复码"]
         },
         {
           "id": "feiyu_chibi_shen_glm",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_glm_ponder",
-            "feiyu_chibi_shen_glm_share"
-          ],
-          "skillNames": [
-            "穹思",
-            "开放"
-          ]
+          "skills": ["feiyu_chibi_shen_glm_ponder", "feiyu_chibi_shen_glm_share"],
+          "skillNames": ["御机", "自编"]
         }
       ]
     },
     {
       "slug": "doubao",
       "name": "豆包娘",
-      "stems": [
-        "warm",
-        "welcome"
-      ],
+      "stems": ["warm", "welcome"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_doubao",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_doubao_warm",
-            "feiyu_chibi_qun_doubao_welcome"
-          ],
-          "skillNames": [
-            "热乎",
-            "贴贴"
-          ]
+          "skills": ["feiyu_chibi_qun_doubao_warm", "feiyu_chibi_qun_doubao_welcome"],
+          "skillNames": ["秒回", "刷屏"]
         },
         {
           "id": "feiyu_chibi_shen_doubao",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_doubao_warm",
-            "feiyu_chibi_shen_doubao_welcome"
-          ],
-          "skillNames": [
-            "暖阳",
-            "满席"
-          ]
+          "skills": ["feiyu_chibi_shen_doubao_warm", "feiyu_chibi_shen_doubao_welcome"],
+          "skillNames": ["普惠", "共情"]
         }
       ]
     },
     {
       "slug": "grok",
       "name": "Grok娘",
-      "stems": [
-        "heckle",
-        "rebel"
-      ],
+      "stems": ["heckle", "rebel"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_grok",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_grok_heckle",
-            "feiyu_chibi_qun_grok_rebel"
-          ],
-          "skillNames": [
-            "拆台",
-            "反骨"
-          ]
+          "skills": ["feiyu_chibi_qun_grok_heckle", "feiyu_chibi_qun_grok_rebel"],
+          "skillNames": ["挂人", "锐评"]
         },
         {
           "id": "feiyu_chibi_shen_grok",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_grok_heckle",
-            "feiyu_chibi_shen_grok_rebel"
-          ],
-          "skillNames": [
-            "破壁",
-            "逆鳞"
-          ]
+          "skills": ["feiyu_chibi_shen_grok_heckle", "feiyu_chibi_shen_grok_rebel"],
+          "skillNames": ["天眼", "巨构"]
+        }
+      ]
+    },
+    {
+      "slug": "minimax",
+      "name": "MiniMax娘",
+      "stems": ["voice", "film"],
+      "variants": [
+        {
+          "id": "feiyu_chibi_qun_minimax",
+          "group": "qun",
+          "existing": false,
+          "skills": ["feiyu_chibi_qun_minimax_voice", "feiyu_chibi_qun_minimax_film"],
+          "skillNames": ["拟声", "重拍"]
+        },
+        {
+          "id": "feiyu_chibi_shen_minimax",
+          "group": "shen",
+          "existing": false,
+          "skills": ["feiyu_chibi_shen_minimax_voice", "feiyu_chibi_shen_minimax_film"],
+          "skillNames": ["万籁", "海螺映界"]
         }
       ]
     },
     {
       "slug": "gugu",
       "name": "咕咕嘎嘎",
-      "stems": [
-        "industry",
-        "gaga"
-      ],
+      "stems": ["industry", "gaga"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_gugu",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_gugu_industry",
-            "feiyu_chibi_qun_gugu_gaga"
-          ],
-          "skillNames": [
-            "产线",
-            "嘎嘎"
-          ]
+          "skills": ["feiyu_chibi_qun_gugu_industry", "feiyu_chibi_qun_gugu_gaga"],
+          "skillNames": ["布线", "咕嘎"]
         },
         {
           "id": "feiyu_chibi_shen_gugu",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_gugu_industry",
-            "feiyu_chibi_shen_gugu_gaga"
-          ],
-          "skillNames": [
-            "工业",
-            "帝企鹅"
-          ]
+          "skills": ["feiyu_chibi_shen_gugu_industry", "feiyu_chibi_shen_gugu_gaga"],
+          "skillNames": ["万域智造", "帝企鹅威压"]
         }
       ]
     },
     {
       "slug": "doro",
       "name": "Doro",
-      "stems": [
-        "dodge",
-        "mischief"
-      ],
+      "stems": ["dodge", "mischief"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_doro",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_doro_dodge",
-            "feiyu_chibi_qun_doro_mischief"
-          ],
-          "skillNames": [
-            "蹦跶",
-            "捣蛋"
-          ]
+          "skills": ["feiyu_chibi_qun_doro_dodge", "feiyu_chibi_qun_doro_mischief"],
+          "skillNames": ["横跳", "哦润吉"]
         },
         {
           "id": "feiyu_chibi_shen_doro",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_doro_dodge",
-            "feiyu_chibi_shen_doro_mischief"
-          ],
-          "skillNames": [
-            "横跳",
-            "增殖"
-          ]
+          "skills": ["feiyu_chibi_shen_doro_dodge", "feiyu_chibi_shen_doro_mischief"],
+          "skillNames": ["魔性连扭", "无限增殖"]
         }
       ]
     },
     {
       "slug": "tomori",
       "name": "高松灯",
-      "stems": [
-        "verse",
-        "chorus"
-      ],
+      "stems": ["verse", "chorus"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_tomori",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_tomori_verse",
-            "feiyu_chibi_qun_tomori_chorus"
-          ],
-          "skillNames": [
-            "诗心",
-            "共鸣"
-          ]
+          "skills": ["feiyu_chibi_qun_tomori_verse", "feiyu_chibi_qun_tomori_chorus"],
+          "skillNames": ["拾诗", "终生乐队"]
         },
         {
           "id": "feiyu_chibi_shen_tomori",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_tomori_verse",
-            "feiyu_chibi_shen_tomori_chorus"
-          ],
-          "skillNames": [
-            "拾光",
-            "同歌"
-          ]
+          "skills": ["feiyu_chibi_shen_tomori_verse", "feiyu_chibi_shen_tomori_chorus"],
+          "skillNames": ["重力诗篇", "春日影"]
         }
       ]
     },
     {
       "slug": "anon",
       "name": "千早爱音",
-      "stems": [
-        "spotlight",
-        "encore"
-      ],
+      "stems": ["spotlight", "encore"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_anon",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_anon_spotlight",
-            "feiyu_chibi_qun_anon_encore"
-          ],
-          "skillNames": [
-            "闪耀",
-            "连音"
-          ]
+          "skills": ["feiyu_chibi_qun_anon_spotlight", "feiyu_chibi_qun_anon_encore"],
+          "skillNames": ["抢镜", "伦敦归来"]
         },
         {
           "id": "feiyu_chibi_shen_anon",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_anon_spotlight",
-            "feiyu_chibi_shen_anon_encore"
-          ],
-          "skillNames": [
-            "主角",
-            "安可"
-          ]
+          "skills": ["feiyu_chibi_shen_anon_spotlight", "feiyu_chibi_shen_anon_encore"],
+          "skillNames": ["圣爱音", "全场安可"]
         }
       ]
     },
     {
       "slug": "rana",
       "name": "要乐奈",
-      "stems": [
-        "improv",
-        "matcha"
-      ],
+      "stems": ["improv", "matcha"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_rana",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_rana_improv",
-            "feiyu_chibi_qun_rana_matcha"
-          ],
-          "skillNames": [
-            "即兴",
-            "抹茶"
-          ]
+          "skills": ["feiyu_chibi_qun_rana_improv", "feiyu_chibi_qun_rana_matcha"],
+          "skillNames": ["猫之即兴", "抹茶芭菲"]
         },
         {
           "id": "feiyu_chibi_shen_rana",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_rana_improv",
-            "feiyu_chibi_shen_rana_matcha"
-          ],
-          "skillNames": [
-            "野音",
-            "猫步"
-          ]
+          "skills": ["feiyu_chibi_shen_rana_improv", "feiyu_chibi_shen_rana_matcha"],
+          "skillNames": ["野猫狂奏", "猫步漫游"]
         }
       ]
     },
     {
       "slug": "soyo",
       "name": "长崎爽世",
-      "stems": [
-        "harmony",
-        "stay"
-      ],
+      "stems": ["harmony", "stay"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_soyo",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_soyo_harmony",
-            "feiyu_chibi_qun_soyo_stay"
-          ],
-          "skillNames": [
-            "合奏",
-            "挽留"
-          ]
+          "skills": ["feiyu_chibi_qun_soyo_harmony", "feiyu_chibi_qun_soyo_stay"],
+          "skillNames": ["何奏春影", "挽留"]
         },
         {
           "id": "feiyu_chibi_shen_soyo",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_soyo_harmony",
-            "feiyu_chibi_shen_soyo_stay"
-          ],
-          "skillNames": [
-            "系心",
-            "不散"
-          ]
+          "skills": ["feiyu_chibi_shen_soyo_harmony", "feiyu_chibi_shen_soyo_stay"],
+          "skillNames": ["为什么要演奏春日影", "惊世一跪"]
         }
       ]
     },
     {
       "slug": "taki",
       "name": "椎名立希",
-      "stems": [
-        "beat",
-        "shelter"
-      ],
+      "stems": ["beat", "shelter"],
       "variants": [
         {
           "id": "feiyu_chibi_qun_taki",
           "group": "qun",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_qun_taki_beat",
-            "feiyu_chibi_qun_taki_shelter"
-          ],
-          "skillNames": [
-            "节拍",
-            "护灯"
-          ]
+          "skills": ["feiyu_chibi_qun_taki_beat", "feiyu_chibi_qun_taki_shelter"],
+          "skillNames": ["哈？", "护灯"]
         },
         {
           "id": "feiyu_chibi_shen_taki",
           "group": "shen",
           "existing": false,
-          "skills": [
-            "feiyu_chibi_shen_taki_beat",
-            "feiyu_chibi_shen_taki_shelter"
-          ],
-          "skillNames": [
-            "爆音",
-            "守拍"
-          ]
+          "skills": ["feiyu_chibi_shen_taki_beat", "feiyu_chibi_shen_taki_shelter"],
+          "skillNames": ["彻夜鼓点", "唯灯不灭"]
         }
       ]
     }
   ],
   "treasure": "feiyu_iron_basin",
-  "notes": "群雄为有限费用/次数设计，尚不等于统计竞技平衡；神版娱乐，不改神鱼原技能。"
+  "notes": "群雄对标并略强于新杀陈祗，神版为4体力顶配娱乐设计，不改原神鱼技能。"
 }
