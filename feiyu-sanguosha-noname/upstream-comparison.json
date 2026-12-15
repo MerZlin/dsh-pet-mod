@@ -1,0 +1,94 @@
+{
+  "checked_at": "2026-11-17",
+  "source": "GitHub public repository search API, cross-checked against public repository pages",
+  "search_queries": [
+    "三国杀",
+    "sanguosha",
+    "noname in:name language:JavaScript"
+  ],
+  "candidates": [
+    {
+      "repo": "libnoname/noname",
+      "url": "https://github.com/libnoname/noname",
+      "stars": 5282,
+      "forks": 957,
+      "archived": false,
+      "fork": false,
+      "pushed_at": "2026-11-13T13:38:26Z",
+      "default_branch": "main",
+      "license": "GPL-3.0",
+      "language": "JavaScript"
+    },
+    {
+      "repo": "Qsgs-Fans/FreeKill",
+      "url": "https://github.com/Qsgs-Fans/FreeKill",
+      "stars": 1050,
+      "forks": 111,
+      "archived": false,
+      "fork": false,
+      "pushed_at": "2026-09-08T12:47:08Z",
+      "default_branch": "master",
+      "license": "GPL-3.0",
+      "language": "C"
+    },
+    {
+      "repo": "Mogara/QSanguosha",
+      "url": "https://github.com/Mogara/QSanguosha",
+      "stars": 1024,
+      "forks": 446,
+      "archived": false,
+      "fork": false,
+      "pushed_at": "2022-02-24T16:49:44Z",
+      "default_branch": "master",
+      "license": "GPL-3.0",
+      "language": "C++"
+    },
+    {
+      "repo": "Mogara/QSanguosha-v2",
+      "url": "https://github.com/Mogara/QSanguosha-v2",
+      "stars": 379,
+      "forks": 195,
+      "archived": false,
+      "fork": false,
+      "pushed_at": "2018-06-07T23:03:06Z",
+      "default_branch": "master",
+      "license": "NOASSERTION",
+      "language": "C++"
+    },
+    {
+      "repo": "zziyoo/decadeUI",
+      "url": "https://github.com/zziyoo/decadeUI",
+      "stars": 291,
+      "forks": 31,
+      "archived": false,
+      "fork": false,
+      "pushed_at": "2026-11-13T11:21:12Z",
+      "default_branch": "main",
+      "license": "GPL-3.0",
+      "language": "JavaScript"
+    },
+    {
+      "repo": "Qsgs-Fans/freekill-core",
+      "url": "https://github.com/Qsgs-Fans/freekill-core",
+      "stars": 7,
+      "forks": 7,
+      "archived": false,
+      "fork": false,
+      "pushed_at": "2026-04-28T03:09:22Z",
+      "default_branch": "master",
+      "license": "GPL-3.0",
+      "language": "Lua"
+    }
+  ],
+  "ranking_note": "Stars are a popularity signal only; renamed repositories/forks are not independent engines.",
+  "status": "compared_reference_roles_selected",
+  "fetch_limits": "Individual repository REST endpoints returned 403; search results and HTML pages succeeded. No authenticated access used.",
+  "primary_content_reference": "libnoname/noname",
+  "selection_architecture_reference": "Qsgs-Fans/freekill-core",
+  "visual_reference": "zziyoo/decadeUI",
+  "classic_rules_crosscheck": "Mogara/QSanguosha-v2",
+  "reuse_strategy": "direct_upstream_build_with_feiyu_extension",
+  "engine_reused_directly": true,
+  "godot_prototype": "paused_by_user_direction",
+  "selected_desktop_runtime": "Electron 39.5.2"
+}

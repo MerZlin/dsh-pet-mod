@@ -1,0 +1,7033 @@
+[
+  {
+    "CharacterId": 9500,
+    "Name": "曹仁",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 1,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          371
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 1,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          371
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 1,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          371
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 1,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          371
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 1,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          371,
+          370
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 2,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          371
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 2,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          371
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 2,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          371
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 2,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          371
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 2,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          371,
+          370
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 4,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          2549
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 4,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          2549
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 4,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          2549
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 4,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          2549
+        ]
+      },
+      {
+        "GeneralID": 9500,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 4,
+        "Name": "曹仁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          2549,
+          2548
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9501,
+    "Name": "于禁",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9501,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 2,
+        "Name": "于禁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1406
+        ]
+      },
+      {
+        "GeneralID": 9501,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 2,
+        "Name": "于禁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1406
+        ]
+      },
+      {
+        "GeneralID": 9501,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 2,
+        "Name": "于禁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1406
+        ]
+      },
+      {
+        "GeneralID": 9501,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 2,
+        "Name": "于禁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1406
+        ]
+      },
+      {
+        "GeneralID": 9501,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 2,
+        "Name": "于禁",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1406
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9502,
+    "Name": "关羽",
+    "country": 2,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9502,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 3,
+        "Name": "关羽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          685
+        ]
+      },
+      {
+        "GeneralID": 9502,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 3,
+        "Name": "关羽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          685
+        ]
+      },
+      {
+        "GeneralID": 9502,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 3,
+        "Name": "关羽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          685
+        ]
+      },
+      {
+        "GeneralID": 9502,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 3,
+        "Name": "关羽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          685
+        ]
+      },
+      {
+        "GeneralID": 9502,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 3,
+        "Name": "关羽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          685,
+          701
+        ]
+      },
+      {
+        "GeneralID": 9502,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 17,
+        "Name": "关羽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          685
+        ]
+      },
+      {
+        "GeneralID": 9502,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 17,
+        "Name": "关羽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          685
+        ]
+      },
+      {
+        "GeneralID": 9502,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 17,
+        "Name": "关羽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          685
+        ]
+      },
+      {
+        "GeneralID": 9502,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 17,
+        "Name": "关羽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          685
+        ]
+      },
+      {
+        "GeneralID": 9502,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 17,
+        "Name": "关羽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          685,
+          701
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9503,
+    "Name": "张飞",
+    "country": 2,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9503,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 3,
+        "Name": "张飞",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          702
+        ]
+      },
+      {
+        "GeneralID": 9503,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 3,
+        "Name": "张飞",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          702
+        ]
+      },
+      {
+        "GeneralID": 9503,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 3,
+        "Name": "张飞",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          702
+        ]
+      },
+      {
+        "GeneralID": 9503,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 3,
+        "Name": "张飞",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          702
+        ]
+      },
+      {
+        "GeneralID": 9503,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 3,
+        "Name": "张飞",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          702,
+          697
+        ]
+      },
+      {
+        "GeneralID": 9503,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 17,
+        "Name": "张飞",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          697
+        ]
+      },
+      {
+        "GeneralID": 9503,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 17,
+        "Name": "张飞",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          697
+        ]
+      },
+      {
+        "GeneralID": 9503,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 17,
+        "Name": "张飞",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          697
+        ]
+      },
+      {
+        "GeneralID": 9503,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 17,
+        "Name": "张飞",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          697
+        ]
+      },
+      {
+        "GeneralID": 9503,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 17,
+        "Name": "张飞",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          697,
+          888
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9504,
+    "Name": "张辽",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9504,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 4,
+        "Name": "张辽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          722
+        ]
+      },
+      {
+        "GeneralID": 9504,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 4,
+        "Name": "张辽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          722
+        ]
+      },
+      {
+        "GeneralID": 9504,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 4,
+        "Name": "张辽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          722
+        ]
+      },
+      {
+        "GeneralID": 9504,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 4,
+        "Name": "张辽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          722
+        ]
+      },
+      {
+        "GeneralID": 9504,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 4,
+        "Name": "张辽",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          722,
+          718
+        ]
+      },
+      {
+        "GeneralID": 9504,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 30,
+        "Name": "张辽",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          722
+        ]
+      },
+      {
+        "GeneralID": 9504,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 30,
+        "Name": "张辽",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          722
+        ]
+      },
+      {
+        "GeneralID": 9504,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 30,
+        "Name": "张辽",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          722,
+          394
+        ]
+      },
+      {
+        "GeneralID": 9504,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 30,
+        "Name": "张辽",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          722,
+          394
+        ]
+      },
+      {
+        "GeneralID": 9504,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 30,
+        "Name": "张辽",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          722,
+          394,
+          2459
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9505,
+    "Name": "李典",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9505,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 4,
+        "Name": "李典",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          724
+        ]
+      },
+      {
+        "GeneralID": 9505,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 4,
+        "Name": "李典",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          724
+        ]
+      },
+      {
+        "GeneralID": 9505,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 4,
+        "Name": "李典",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          724
+        ]
+      },
+      {
+        "GeneralID": 9505,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 4,
+        "Name": "李典",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          724
+        ]
+      },
+      {
+        "GeneralID": 9505,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 4,
+        "Name": "李典",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          724,
+          726
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9506,
+    "Name": "张绣",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9506,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 5,
+        "Name": "张绣",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1456
+        ]
+      },
+      {
+        "GeneralID": 9506,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 5,
+        "Name": "张绣",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1456
+        ]
+      },
+      {
+        "GeneralID": 9506,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 5,
+        "Name": "张绣",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1456,
+          118
+        ]
+      },
+      {
+        "GeneralID": 9506,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 5,
+        "Name": "张绣",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1456,
+          118
+        ]
+      },
+      {
+        "GeneralID": 9506,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 5,
+        "Name": "张绣",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1456,
+          118,
+          119
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9507,
+    "Name": "庞德",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9507,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 5,
+        "Name": "庞德",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          364
+        ]
+      },
+      {
+        "GeneralID": 9507,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 5,
+        "Name": "庞德",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          364
+        ]
+      },
+      {
+        "GeneralID": 9507,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 5,
+        "Name": "庞德",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          364
+        ]
+      },
+      {
+        "GeneralID": 9507,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 5,
+        "Name": "庞德",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          364
+        ]
+      },
+      {
+        "GeneralID": 9507,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 5,
+        "Name": "庞德",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          364,
+          282
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9508,
+    "Name": "曹操",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 6,
+        "Name": "曹操",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          717
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 6,
+        "Name": "曹操",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          717
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 6,
+        "Name": "曹操",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          717,
+          718
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 6,
+        "Name": "曹操",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          717,
+          718
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 6,
+        "Name": "曹操",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          717,
+          718,
+          91
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 9,
+        "Name": "曹操",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          717
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 9,
+        "Name": "曹操",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          717
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 9,
+        "Name": "曹操",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          717,
+          91
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 9,
+        "Name": "曹操",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          717,
+          91
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 9,
+        "Name": "曹操",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          717,
+          91,
+          724
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 14,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2442
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 14,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2442
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 14,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2442,
+          720
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 14,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2442,
+          720
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 14,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2442,
+          720,
+          850
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 29,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          717
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 29,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          717
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 29,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          717,
+          720
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 29,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          717,
+          720
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 29,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          717,
+          720,
+          850
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 31,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          717
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 31,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          717
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 31,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          717,
+          2514
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 31,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          717,
+          2514
+        ]
+      },
+      {
+        "GeneralID": 9508,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 31,
+        "Name": "曹操",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          717,
+          2514,
+          2441
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9509,
+    "Name": "夏侯惇",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9509,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 6,
+        "Name": "夏侯惇",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          753
+        ]
+      },
+      {
+        "GeneralID": 9509,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 6,
+        "Name": "夏侯惇",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          753
+        ]
+      },
+      {
+        "GeneralID": 9509,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 6,
+        "Name": "夏侯惇",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          753
+        ]
+      },
+      {
+        "GeneralID": 9509,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 6,
+        "Name": "夏侯惇",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          753
+        ]
+      },
+      {
+        "GeneralID": 9509,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 6,
+        "Name": "夏侯惇",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          753,
+          720
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9510,
+    "Name": "程昱",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9510,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 7,
+        "Name": "程昱",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          235
+        ]
+      },
+      {
+        "GeneralID": 9510,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 7,
+        "Name": "程昱",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          235
+        ]
+      },
+      {
+        "GeneralID": 9510,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 7,
+        "Name": "程昱",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          235,
+          234
+        ]
+      },
+      {
+        "GeneralID": 9510,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 7,
+        "Name": "程昱",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          235,
+          234
+        ]
+      },
+      {
+        "GeneralID": 9510,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 7,
+        "Name": "程昱",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          235,
+          234,
+          445
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9511,
+    "Name": "臧霸",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9511,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 7,
+        "Name": "臧霸",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2128
+        ]
+      },
+      {
+        "GeneralID": 9511,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 7,
+        "Name": "臧霸",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2128
+        ]
+      },
+      {
+        "GeneralID": 9511,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 7,
+        "Name": "臧霸",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2128
+        ]
+      },
+      {
+        "GeneralID": 9511,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 7,
+        "Name": "臧霸",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2128
+        ]
+      },
+      {
+        "GeneralID": 9511,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 7,
+        "Name": "臧霸",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2128,
+          91
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9512,
+    "Name": "吕虔",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9512,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 7,
+        "Name": "吕虔",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          815
+        ]
+      },
+      {
+        "GeneralID": 9512,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 7,
+        "Name": "吕虔",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          815
+        ]
+      },
+      {
+        "GeneralID": 9512,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 7,
+        "Name": "吕虔",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          815
+        ]
+      },
+      {
+        "GeneralID": 9512,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 7,
+        "Name": "吕虔",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          815
+        ]
+      },
+      {
+        "GeneralID": 9512,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 7,
+        "Name": "吕虔",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          815,
+          816
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9513,
+    "Name": "曹彰",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 8,
+        "Name": "曹彰",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 8,
+        "Name": "曹彰",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 8,
+        "Name": "曹彰",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1409,
+          723
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 8,
+        "Name": "曹彰",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1409,
+          723
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 8,
+        "Name": "曹彰",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1409,
+          723,
+          91
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 13,
+        "Name": "曹彰",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 13,
+        "Name": "曹彰",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 13,
+        "Name": "曹彰",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1409,
+          1433
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 13,
+        "Name": "曹彰",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1409,
+          1433
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 13,
+        "Name": "曹彰",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1409,
+          1433,
+          1423
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 31,
+        "Name": "曹彰",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 31,
+        "Name": "曹彰",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 31,
+        "Name": "曹彰",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1409,
+          1406
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 31,
+        "Name": "曹彰",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1409,
+          1406
+        ]
+      },
+      {
+        "GeneralID": 9513,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 31,
+        "Name": "曹彰",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1409,
+          1406,
+          1890
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9514,
+    "Name": "张郃",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 8,
+        "Name": "张郃",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 8,
+        "Name": "张郃",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 8,
+        "Name": "张郃",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 8,
+        "Name": "张郃",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 8,
+        "Name": "张郃",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          122,
+          1477
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 26,
+        "Name": "张郃",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 26,
+        "Name": "张郃",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 26,
+        "Name": "张郃",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          2379
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 26,
+        "Name": "张郃",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          2379
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 26,
+        "Name": "张郃",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          2379,
+          1924
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 31,
+        "Name": "张郃",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 31,
+        "Name": "张郃",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 31,
+        "Name": "张郃",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          724
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 31,
+        "Name": "张郃",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          724
+        ]
+      },
+      {
+        "GeneralID": 9514,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 31,
+        "Name": "张郃",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          724,
+          2431
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9515,
+    "Name": "夏侯渊",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 8,
+        "Name": "夏侯渊",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          363
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 8,
+        "Name": "夏侯渊",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          363
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 8,
+        "Name": "夏侯渊",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          363
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 8,
+        "Name": "夏侯渊",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          363
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 8,
+        "Name": "夏侯渊",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          363,
+          1477
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 10,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 10,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 10,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363,
+          1477
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 10,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363,
+          1477
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 10,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363,
+          1477,
+          91
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 26,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 26,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 26,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363,
+          1477
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 26,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363,
+          1477
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 26,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363,
+          1477,
+          91
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 29,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 29,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 29,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363,
+          464
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 29,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363,
+          464
+        ]
+      },
+      {
+        "GeneralID": 9515,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 29,
+        "Name": "夏侯渊",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          363,
+          464,
+          1477
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9516,
+    "Name": "荀彧",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9516,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 9,
+        "Name": "荀彧",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          93
+        ]
+      },
+      {
+        "GeneralID": 9516,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 9,
+        "Name": "荀彧",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          93
+        ]
+      },
+      {
+        "GeneralID": 9516,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 9,
+        "Name": "荀彧",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          93,
+          92
+        ]
+      },
+      {
+        "GeneralID": 9516,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 9,
+        "Name": "荀彧",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          93,
+          92
+        ]
+      },
+      {
+        "GeneralID": 9516,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 9,
+        "Name": "荀彧",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          93,
+          92,
+          377
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9517,
+    "Name": "阎柔",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9517,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 9,
+        "Name": "阎柔",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1899
+        ]
+      },
+      {
+        "GeneralID": 9517,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 9,
+        "Name": "阎柔",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1899
+        ]
+      },
+      {
+        "GeneralID": 9517,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 9,
+        "Name": "阎柔",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1899
+        ]
+      },
+      {
+        "GeneralID": 9517,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 9,
+        "Name": "阎柔",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1899
+        ]
+      },
+      {
+        "GeneralID": 9517,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 9,
+        "Name": "阎柔",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1899,
+          1900
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9518,
+    "Name": "满宠",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9518,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 9,
+        "Name": "满宠",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          445
+        ]
+      },
+      {
+        "GeneralID": 9518,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 9,
+        "Name": "满宠",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          445
+        ]
+      },
+      {
+        "GeneralID": 9518,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 9,
+        "Name": "满宠",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          445
+        ]
+      },
+      {
+        "GeneralID": 9518,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 9,
+        "Name": "满宠",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          445
+        ]
+      },
+      {
+        "GeneralID": 9518,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 9,
+        "Name": "满宠",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          445,
+          2719
+        ]
+      },
+      {
+        "GeneralID": 9518,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 30,
+        "Name": "满宠",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2719
+        ]
+      },
+      {
+        "GeneralID": 9518,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 30,
+        "Name": "满宠",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2719
+        ]
+      },
+      {
+        "GeneralID": 9518,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 30,
+        "Name": "满宠",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2719,
+          2398
+        ]
+      },
+      {
+        "GeneralID": 9518,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 30,
+        "Name": "满宠",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2719,
+          2398
+        ]
+      },
+      {
+        "GeneralID": 9518,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 30,
+        "Name": "满宠",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2719,
+          2398,
+          1925
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9519,
+    "Name": "朱灵",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9519,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 10,
+        "Name": "朱灵",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1890
+        ]
+      },
+      {
+        "GeneralID": 9519,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 10,
+        "Name": "朱灵",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1890
+        ]
+      },
+      {
+        "GeneralID": 9519,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 10,
+        "Name": "朱灵",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1890,
+          722
+        ]
+      },
+      {
+        "GeneralID": 9519,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 10,
+        "Name": "朱灵",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1890,
+          722
+        ]
+      },
+      {
+        "GeneralID": 9519,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 10,
+        "Name": "朱灵",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1890,
+          722,
+          724
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9520,
+    "Name": "段煨",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9520,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 10,
+        "Name": "段煨（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          840
+        ]
+      },
+      {
+        "GeneralID": 9520,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 10,
+        "Name": "段煨（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          840
+        ]
+      },
+      {
+        "GeneralID": 9520,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 10,
+        "Name": "段煨（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          840,
+          181
+        ]
+      },
+      {
+        "GeneralID": 9520,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 10,
+        "Name": "段煨（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          840,
+          181
+        ]
+      },
+      {
+        "GeneralID": 9520,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 10,
+        "Name": "段煨（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          840,
+          181,
+          2379
+        ]
+      },
+      {
+        "GeneralID": 9520,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 11,
+        "Name": "段煨（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          840
+        ]
+      },
+      {
+        "GeneralID": 9520,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 11,
+        "Name": "段煨（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          840
+        ]
+      },
+      {
+        "GeneralID": 9520,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 11,
+        "Name": "段煨（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          840,
+          181
+        ]
+      },
+      {
+        "GeneralID": 9520,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 11,
+        "Name": "段煨（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          840,
+          181
+        ]
+      },
+      {
+        "GeneralID": 9520,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 11,
+        "Name": "段煨（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          840,
+          181,
+          2379
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9521,
+    "Name": "王朗",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9521,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 11,
+        "Name": "王朗",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          280
+        ]
+      },
+      {
+        "GeneralID": 9521,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 11,
+        "Name": "王朗",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          280
+        ]
+      },
+      {
+        "GeneralID": 9521,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 11,
+        "Name": "王朗",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          280,
+          448
+        ]
+      },
+      {
+        "GeneralID": 9521,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 11,
+        "Name": "王朗",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          280,
+          448
+        ]
+      },
+      {
+        "GeneralID": 9521,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 11,
+        "Name": "王朗",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          280,
+          448,
+          281
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9522,
+    "Name": "曹洪",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9522,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 11,
+        "Name": "曹洪",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2136
+        ]
+      },
+      {
+        "GeneralID": 9522,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 11,
+        "Name": "曹洪",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2136
+        ]
+      },
+      {
+        "GeneralID": 9522,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 11,
+        "Name": "曹洪",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2136,
+          225
+        ]
+      },
+      {
+        "GeneralID": 9522,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 11,
+        "Name": "曹洪",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2136,
+          225
+        ]
+      },
+      {
+        "GeneralID": 9522,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 11,
+        "Name": "曹洪",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2136,
+          225,
+          1821
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9523,
+    "Name": "郝昭",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 12,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 12,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 12,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166,
+          423
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 12,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166,
+          423
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 12,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166,
+          423,
+          282
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 28,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 28,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 28,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166,
+          423
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 28,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166,
+          423
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 28,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166,
+          423,
+          282
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 32,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 32,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 32,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166,
+          423
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 32,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166,
+          423
+        ]
+      },
+      {
+        "GeneralID": 9523,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 32,
+        "Name": "郝昭",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          166,
+          423,
+          282
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9524,
+    "Name": "费曜",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 12,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 12,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 12,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          2716
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 12,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          2716
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 12,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          2716,
+          2431
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 28,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 28,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 28,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          2716
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 28,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          2716
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 28,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          2716,
+          2431
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 32,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 32,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 32,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          2716
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 32,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          2716
+        ]
+      },
+      {
+        "GeneralID": 9524,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 32,
+        "Name": "费曜（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          122,
+          2716,
+          2431
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9525,
+    "Name": "郭淮",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 12,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 12,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 12,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406,
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 12,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406,
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 12,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406,
+          1409,
+          91
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 28,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 28,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 28,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406,
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 28,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406,
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 28,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406,
+          1409,
+          91
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 32,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 32,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 32,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406,
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 32,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406,
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9525,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 32,
+        "Name": "郭淮",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1406,
+          1409,
+          91
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9526,
+    "Name": "曹丕",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9526,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 13,
+        "Name": "曹丕",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          730
+        ]
+      },
+      {
+        "GeneralID": 9526,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 13,
+        "Name": "曹丕",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          730
+        ]
+      },
+      {
+        "GeneralID": 9526,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 13,
+        "Name": "曹丕",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          730,
+          225
+        ]
+      },
+      {
+        "GeneralID": 9526,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 13,
+        "Name": "曹丕",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          730,
+          225
+        ]
+      },
+      {
+        "GeneralID": 9526,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 13,
+        "Name": "曹丕",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          730,
+          225,
+          1925
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9527,
+    "Name": "张卫",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9527,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 13,
+        "Name": "张卫（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1460
+        ]
+      },
+      {
+        "GeneralID": 9527,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 13,
+        "Name": "张卫（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1460
+        ]
+      },
+      {
+        "GeneralID": 9527,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 13,
+        "Name": "张卫（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1460,
+          1842
+        ]
+      },
+      {
+        "GeneralID": 9527,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 13,
+        "Name": "张卫（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1460,
+          1842
+        ]
+      },
+      {
+        "GeneralID": 9527,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 13,
+        "Name": "张卫（魏）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1460,
+          1842,
+          1920
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9528,
+    "Name": "张鲁",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9528,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 14,
+        "Name": "张鲁",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          869
+        ]
+      },
+      {
+        "GeneralID": 9528,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 14,
+        "Name": "张鲁",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          869
+        ]
+      },
+      {
+        "GeneralID": 9528,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 14,
+        "Name": "张鲁",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          869,
+          1864
+        ]
+      },
+      {
+        "GeneralID": 9528,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 14,
+        "Name": "张鲁",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          869,
+          1864
+        ]
+      },
+      {
+        "GeneralID": 9528,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 14,
+        "Name": "张鲁",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          869,
+          1864,
+          2461
+        ]
+      },
+      {
+        "GeneralID": 9528,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 25,
+        "Name": "张鲁",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1927
+        ]
+      },
+      {
+        "GeneralID": 9528,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 25,
+        "Name": "张鲁",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1927
+        ]
+      },
+      {
+        "GeneralID": 9528,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 25,
+        "Name": "张鲁",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1927,
+          1491
+        ]
+      },
+      {
+        "GeneralID": 9528,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 25,
+        "Name": "张鲁",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1927,
+          1491
+        ]
+      },
+      {
+        "GeneralID": 9528,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 25,
+        "Name": "张鲁",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1927,
+          1491,
+          2459
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9529,
+    "Name": "张琪瑛",
+    "country": 4,
+    "hp": 6,
+    "gender": 2,
+    "profiles": [
+      {
+        "GeneralID": 9529,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 14,
+        "Name": "张琪瑛",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1321,
+          1322
+        ]
+      },
+      {
+        "GeneralID": 9529,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 14,
+        "Name": "张琪瑛",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1321,
+          1322
+        ]
+      },
+      {
+        "GeneralID": 9529,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 14,
+        "Name": "张琪瑛",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1321,
+          1322,
+          2358
+        ]
+      },
+      {
+        "GeneralID": 9529,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 14,
+        "Name": "张琪瑛",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1321,
+          1322,
+          2358
+        ]
+      },
+      {
+        "GeneralID": 9529,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 14,
+        "Name": "张琪瑛",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1321,
+          1322,
+          2358,
+          2478
+        ]
+      },
+      {
+        "GeneralID": 9529,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 25,
+        "Name": "张琪瑛",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1321,
+          1322
+        ]
+      },
+      {
+        "GeneralID": 9529,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 25,
+        "Name": "张琪瑛",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1321,
+          1322
+        ]
+      },
+      {
+        "GeneralID": 9529,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 25,
+        "Name": "张琪瑛",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1321,
+          1322
+        ]
+      },
+      {
+        "GeneralID": 9529,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 25,
+        "Name": "张琪瑛",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1321,
+          1322
+        ]
+      },
+      {
+        "GeneralID": 9529,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 25,
+        "Name": "张琪瑛",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1321,
+          1322,
+          2358
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9530,
+    "Name": "刘璋",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 15,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2514
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 15,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2514
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 15,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2514,
+          1919
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 15,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2514,
+          1919
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 15,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2514,
+          1919,
+          2384
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 23,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1919
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 23,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1919
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 23,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1919,
+          1927
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 23,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1919,
+          1927
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 23,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1919,
+          1927,
+          1970
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 24,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1919
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 24,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1919
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 24,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1919,
+          1927
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 24,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1919,
+          1927
+        ]
+      },
+      {
+        "GeneralID": 9530,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 24,
+        "Name": "刘璋（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1919,
+          1927,
+          2461
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9531,
+    "Name": "张任",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 15,
+        "Name": "张任",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1844
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 15,
+        "Name": "张任",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1844
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 15,
+        "Name": "张任",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1844,
+          867
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 15,
+        "Name": "张任",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1844,
+          867
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 15,
+        "Name": "张任",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1844,
+          867,
+          1842
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 19,
+        "Name": "张任",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1844
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 19,
+        "Name": "张任",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1844
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 19,
+        "Name": "张任",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1844
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 19,
+        "Name": "张任",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1844
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 19,
+        "Name": "张任",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1844,
+          1919
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 23,
+        "Name": "张任",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1844
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 23,
+        "Name": "张任",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1844
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 23,
+        "Name": "张任",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1844
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 23,
+        "Name": "张任",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1844
+        ]
+      },
+      {
+        "GeneralID": 9531,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 23,
+        "Name": "张任",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1844,
+          1842
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9532,
+    "Name": "法正",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9532,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 15,
+        "Name": "法正（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1431
+        ]
+      },
+      {
+        "GeneralID": 9532,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 15,
+        "Name": "法正（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1431
+        ]
+      },
+      {
+        "GeneralID": 9532,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 15,
+        "Name": "法正（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1431,
+          484
+        ]
+      },
+      {
+        "GeneralID": 9532,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 15,
+        "Name": "法正（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1431,
+          484
+        ]
+      },
+      {
+        "GeneralID": 9532,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 15,
+        "Name": "法正（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1431,
+          484,
+          2545
+        ]
+      },
+      {
+        "GeneralID": 9532,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 22,
+        "Name": "法正（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1431
+        ]
+      },
+      {
+        "GeneralID": 9532,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 22,
+        "Name": "法正（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1431
+        ]
+      },
+      {
+        "GeneralID": 9532,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 22,
+        "Name": "法正（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1431,
+          718
+        ]
+      },
+      {
+        "GeneralID": 9532,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 22,
+        "Name": "法正（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1431,
+          718
+        ]
+      },
+      {
+        "GeneralID": 9532,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 22,
+        "Name": "法正（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1431,
+          718,
+          1432
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9533,
+    "Name": "严颜",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 15,
+        "Name": "严颜（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          297
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 15,
+        "Name": "严颜（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          297
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 15,
+        "Name": "严颜（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          297,
+          1401
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 15,
+        "Name": "严颜（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          297,
+          1401
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 15,
+        "Name": "严颜（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          297,
+          1401,
+          218
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 18,
+        "Name": "严颜（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          141
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 18,
+        "Name": "严颜（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          141
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 18,
+        "Name": "严颜（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          141
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 18,
+        "Name": "严颜（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          141
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 18,
+        "Name": "严颜（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          141,
+          829
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 20,
+        "Name": "严颜（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          697
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 20,
+        "Name": "严颜（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          697
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 20,
+        "Name": "严颜（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          697
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 20,
+        "Name": "严颜（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          697
+        ]
+      },
+      {
+        "GeneralID": 9533,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 20,
+        "Name": "严颜（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          697,
+          829
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9534,
+    "Name": "刘备",
+    "country": 2,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9534,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 16,
+        "Name": "刘备",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          699
+        ]
+      },
+      {
+        "GeneralID": 9534,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 16,
+        "Name": "刘备",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          699
+        ]
+      },
+      {
+        "GeneralID": 9534,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 16,
+        "Name": "刘备",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          699,
+          250
+        ]
+      },
+      {
+        "GeneralID": 9534,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 16,
+        "Name": "刘备",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          699,
+          250
+        ]
+      },
+      {
+        "GeneralID": 9534,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 16,
+        "Name": "刘备",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          699,
+          250
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9535,
+    "Name": "诸葛亮",
+    "country": 2,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9535,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 16,
+        "Name": "诸葛亮",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          686
+        ]
+      },
+      {
+        "GeneralID": 9535,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 16,
+        "Name": "诸葛亮",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          686
+        ]
+      },
+      {
+        "GeneralID": 9535,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 16,
+        "Name": "诸葛亮",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          686
+        ]
+      },
+      {
+        "GeneralID": 9535,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 16,
+        "Name": "诸葛亮",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          686
+        ]
+      },
+      {
+        "GeneralID": 9535,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 16,
+        "Name": "诸葛亮",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          686,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9536,
+    "Name": "黄权",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9536,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 19,
+        "Name": "黄权（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1955
+        ]
+      },
+      {
+        "GeneralID": 9536,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 19,
+        "Name": "黄权（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1955
+        ]
+      },
+      {
+        "GeneralID": 9536,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 19,
+        "Name": "黄权（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1955
+        ]
+      },
+      {
+        "GeneralID": 9536,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 19,
+        "Name": "黄权（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1955
+        ]
+      },
+      {
+        "GeneralID": 9536,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 19,
+        "Name": "黄权（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1955,
+          1956
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9537,
+    "Name": "刘璋",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9537,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 18,
+        "Name": "刘璋",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1855
+        ]
+      },
+      {
+        "GeneralID": 9537,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 18,
+        "Name": "刘璋",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1855
+        ]
+      },
+      {
+        "GeneralID": 9537,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 18,
+        "Name": "刘璋",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1855
+        ]
+      },
+      {
+        "GeneralID": 9537,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 18,
+        "Name": "刘璋",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1855
+        ]
+      },
+      {
+        "GeneralID": 9537,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 18,
+        "Name": "刘璋",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1855,
+          1854
+        ]
+      },
+      {
+        "GeneralID": 9537,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 20,
+        "Name": "刘璋",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1855
+        ]
+      },
+      {
+        "GeneralID": 9537,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 20,
+        "Name": "刘璋",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1855
+        ]
+      },
+      {
+        "GeneralID": 9537,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 20,
+        "Name": "刘璋",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1855
+        ]
+      },
+      {
+        "GeneralID": 9537,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 20,
+        "Name": "刘璋",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1855
+        ]
+      },
+      {
+        "GeneralID": 9537,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 20,
+        "Name": "刘璋",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          1855,
+          153
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9538,
+    "Name": "李严",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9538,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 18,
+        "Name": "李严（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          859
+        ]
+      },
+      {
+        "GeneralID": 9538,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 18,
+        "Name": "李严（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          859
+        ]
+      },
+      {
+        "GeneralID": 9538,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 18,
+        "Name": "李严（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          859
+        ]
+      },
+      {
+        "GeneralID": 9538,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 18,
+        "Name": "李严（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          859
+        ]
+      },
+      {
+        "GeneralID": 9538,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 18,
+        "Name": "李严（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          859,
+          1483
+        ]
+      },
+      {
+        "GeneralID": 9538,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 20,
+        "Name": "李严（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          859
+        ]
+      },
+      {
+        "GeneralID": 9538,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 20,
+        "Name": "李严（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          859
+        ]
+      },
+      {
+        "GeneralID": 9538,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 20,
+        "Name": "李严（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          859
+        ]
+      },
+      {
+        "GeneralID": 9538,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 20,
+        "Name": "李严（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          859
+        ]
+      },
+      {
+        "GeneralID": 9538,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 20,
+        "Name": "李严（群）",
+        "FirstHandCount": 2,
+        "MaxHp": 2,
+        "InitHp": 2,
+        "SetSpells": [
+          859,
+          1483
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9539,
+    "Name": "泠苞",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9539,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 21,
+        "Name": "泠苞（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          823
+        ]
+      },
+      {
+        "GeneralID": 9539,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 21,
+        "Name": "泠苞（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          823
+        ]
+      },
+      {
+        "GeneralID": 9539,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 21,
+        "Name": "泠苞（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          823,
+          750
+        ]
+      },
+      {
+        "GeneralID": 9539,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 21,
+        "Name": "泠苞（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          823,
+          750
+        ]
+      },
+      {
+        "GeneralID": 9539,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 21,
+        "Name": "泠苞（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          823,
+          750,
+          834
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9540,
+    "Name": "邓贤",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9540,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 21,
+        "Name": "邓贤（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          814
+        ]
+      },
+      {
+        "GeneralID": 9540,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 21,
+        "Name": "邓贤（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          814
+        ]
+      },
+      {
+        "GeneralID": 9540,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 21,
+        "Name": "邓贤（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          814
+        ]
+      },
+      {
+        "GeneralID": 9540,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 21,
+        "Name": "邓贤（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          814
+        ]
+      },
+      {
+        "GeneralID": 9540,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 21,
+        "Name": "邓贤（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          814,
+          824
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9541,
+    "Name": "吴兰",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9541,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 22,
+        "Name": "吴兰（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          704
+        ]
+      },
+      {
+        "GeneralID": 9541,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 22,
+        "Name": "吴兰（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          704
+        ]
+      },
+      {
+        "GeneralID": 9541,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 22,
+        "Name": "吴兰（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          704
+        ]
+      },
+      {
+        "GeneralID": 9541,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 22,
+        "Name": "吴兰（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          704
+        ]
+      },
+      {
+        "GeneralID": 9541,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 22,
+        "Name": "吴兰（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          704,
+          1809
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9542,
+    "Name": "张松",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9542,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 23,
+        "Name": "张松（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2712
+        ]
+      },
+      {
+        "GeneralID": 9542,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 23,
+        "Name": "张松（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2712
+        ]
+      },
+      {
+        "GeneralID": 9542,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 23,
+        "Name": "张松（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2712
+        ]
+      },
+      {
+        "GeneralID": 9542,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 23,
+        "Name": "张松（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2712
+        ]
+      },
+      {
+        "GeneralID": 9542,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 23,
+        "Name": "张松（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2712,
+          484
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9543,
+    "Name": "张卫",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9543,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 24,
+        "Name": "张卫（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2384
+        ]
+      },
+      {
+        "GeneralID": 9543,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 24,
+        "Name": "张卫（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2384
+        ]
+      },
+      {
+        "GeneralID": 9543,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 24,
+        "Name": "张卫（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2384
+        ]
+      },
+      {
+        "GeneralID": 9543,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 24,
+        "Name": "张卫（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2384
+        ]
+      },
+      {
+        "GeneralID": 9543,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 24,
+        "Name": "张卫（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2384,
+          2012
+        ]
+      },
+      {
+        "GeneralID": 9543,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 25,
+        "Name": "张卫（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1408
+        ]
+      },
+      {
+        "GeneralID": 9543,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 25,
+        "Name": "张卫（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1408
+        ]
+      },
+      {
+        "GeneralID": 9543,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 25,
+        "Name": "张卫（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1408,
+          2425
+        ]
+      },
+      {
+        "GeneralID": 9543,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 25,
+        "Name": "张卫（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1408,
+          2425
+        ]
+      },
+      {
+        "GeneralID": 9543,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 25,
+        "Name": "张卫（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          1408,
+          2425,
+          1960
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9544,
+    "Name": "杨任",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9544,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 24,
+        "Name": "杨任（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          884
+        ]
+      },
+      {
+        "GeneralID": 9544,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 24,
+        "Name": "杨任（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          884
+        ]
+      },
+      {
+        "GeneralID": 9544,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 24,
+        "Name": "杨任（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          884
+        ]
+      },
+      {
+        "GeneralID": 9544,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 24,
+        "Name": "杨任（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          884
+        ]
+      },
+      {
+        "GeneralID": 9544,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 24,
+        "Name": "杨任（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          884,
+          1961
+        ]
+      },
+      {
+        "GeneralID": 9544,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 25,
+        "Name": "杨任（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2389
+        ]
+      },
+      {
+        "GeneralID": 9544,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 25,
+        "Name": "杨任（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2389
+        ]
+      },
+      {
+        "GeneralID": 9544,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 25,
+        "Name": "杨任（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2389
+        ]
+      },
+      {
+        "GeneralID": 9544,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 25,
+        "Name": "杨任（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2389
+        ]
+      },
+      {
+        "GeneralID": 9544,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 25,
+        "Name": "杨任（群）",
+        "FirstHandCount": 3,
+        "MaxHp": 3,
+        "InitHp": 3,
+        "SetSpells": [
+          2389,
+          1957
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9545,
+    "Name": "王双",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9545,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 26,
+        "Name": "王双",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          861
+        ]
+      },
+      {
+        "GeneralID": 9545,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 26,
+        "Name": "王双",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          861
+        ]
+      },
+      {
+        "GeneralID": 9545,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 26,
+        "Name": "王双",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          861,
+          722
+        ]
+      },
+      {
+        "GeneralID": 9545,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 26,
+        "Name": "王双",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          861,
+          722
+        ]
+      },
+      {
+        "GeneralID": 9545,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 26,
+        "Name": "王双",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          861,
+          722,
+          2357
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9546,
+    "Name": "韩遂",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9546,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 27,
+        "Name": "韩遂",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          884
+        ]
+      },
+      {
+        "GeneralID": 9546,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 27,
+        "Name": "韩遂",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          884
+        ]
+      },
+      {
+        "GeneralID": 9546,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 27,
+        "Name": "韩遂",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          884,
+          1991
+        ]
+      },
+      {
+        "GeneralID": 9546,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 27,
+        "Name": "韩遂",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          884,
+          1911
+        ]
+      },
+      {
+        "GeneralID": 9546,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 27,
+        "Name": "韩遂",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          884,
+          1911,
+          2373
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9547,
+    "Name": "马超",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9547,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 27,
+        "Name": "马超（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          704
+        ]
+      },
+      {
+        "GeneralID": 9547,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 27,
+        "Name": "马超（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          704
+        ]
+      },
+      {
+        "GeneralID": 9547,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 27,
+        "Name": "马超（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          704,
+          888
+        ]
+      },
+      {
+        "GeneralID": 9547,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 27,
+        "Name": "马超（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          704,
+          888
+        ]
+      },
+      {
+        "GeneralID": 9547,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 27,
+        "Name": "马超（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          704,
+          888,
+          2707
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9548,
+    "Name": "马岱",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9548,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 27,
+        "Name": "马岱（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1456
+        ]
+      },
+      {
+        "GeneralID": 9548,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 27,
+        "Name": "马岱（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1456
+        ]
+      },
+      {
+        "GeneralID": 9548,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 27,
+        "Name": "马岱（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1456,
+          1941
+        ]
+      },
+      {
+        "GeneralID": 9548,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 27,
+        "Name": "马岱（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1456,
+          1941
+        ]
+      },
+      {
+        "GeneralID": 9548,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 27,
+        "Name": "马岱（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          1456,
+          1941,
+          829
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9549,
+    "Name": "许褚",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9549,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 29,
+        "Name": "许褚",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          723
+        ]
+      },
+      {
+        "GeneralID": 9549,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 29,
+        "Name": "许褚",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          723
+        ]
+      },
+      {
+        "GeneralID": 9549,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 29,
+        "Name": "许褚",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          723,
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9549,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 29,
+        "Name": "许褚",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          723,
+          1409
+        ]
+      },
+      {
+        "GeneralID": 9549,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 29,
+        "Name": "许褚",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          723,
+          1409,
+          91
+        ]
+      },
+      {
+        "GeneralID": 9549,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 31,
+        "Name": "许褚",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          723
+        ]
+      },
+      {
+        "GeneralID": 9549,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 31,
+        "Name": "许褚",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          723
+        ]
+      },
+      {
+        "GeneralID": 9549,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 31,
+        "Name": "许褚",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          723,
+          91
+        ]
+      },
+      {
+        "GeneralID": 9549,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 31,
+        "Name": "许褚",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          723,
+          91
+        ]
+      },
+      {
+        "GeneralID": 9549,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 31,
+        "Name": "许褚",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          723,
+          91,
+          2384
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9550,
+    "Name": "乐进",
+    "country": 1,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9550,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 30,
+        "Name": "乐进",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2100
+        ]
+      },
+      {
+        "GeneralID": 9550,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 30,
+        "Name": "乐进",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2100
+        ]
+      },
+      {
+        "GeneralID": 9550,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 30,
+        "Name": "乐进",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2100,
+          718
+        ]
+      },
+      {
+        "GeneralID": 9550,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 30,
+        "Name": "乐进",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2100,
+          718
+        ]
+      },
+      {
+        "GeneralID": 9550,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 30,
+        "Name": "乐进",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          2100,
+          718,
+          2431
+        ]
+      }
+    ]
+  },
+  {
+    "CharacterId": 9551,
+    "Name": "马超",
+    "country": 4,
+    "hp": 6,
+    "gender": 1,
+    "profiles": [
+      {
+        "GeneralID": 9551,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 1,
+        "ModeGate": 32,
+        "Name": "马超（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          704
+        ]
+      },
+      {
+        "GeneralID": 9551,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 2,
+        "ModeGate": 32,
+        "Name": "马超（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          704
+        ]
+      },
+      {
+        "GeneralID": 9551,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 3,
+        "ModeGate": 32,
+        "Name": "马超（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          704,
+          1460
+        ]
+      },
+      {
+        "GeneralID": 9551,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 4,
+        "ModeGate": 32,
+        "Name": "马超（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          704,
+          1460
+        ]
+      },
+      {
+        "GeneralID": 9551,
+        "ModeId": 107,
+        "ModeName": "抚琴益州",
+        "ModeDifficulty": 5,
+        "ModeGate": 32,
+        "Name": "马超（群）",
+        "FirstHandCount": 5,
+        "MaxHp": 5,
+        "InitHp": 5,
+        "SetSpells": [
+          704,
+          1460,
+          697
+        ]
+      }
+    ]
+  }
+]

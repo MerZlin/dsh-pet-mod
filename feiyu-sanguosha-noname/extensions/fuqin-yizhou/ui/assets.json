@@ -1,0 +1,4518 @@
+{
+  "date": "2026-11-18",
+  "sourceManifest": "https://web.sanguosha.com/10/pc/res/assets/default.res.json",
+  "sourceManifestSha256": "77fa8bbea563041679754ba22241569b3db3d40c70945faaa96e7ce223dab537",
+  "scope": "Original public client textures for local UI reproduction",
+  "images": {
+    "BaGuaZhen_png": {
+      "file": "original/BaGuaZhen_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1904,
+        "y": 1146
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 34968,
+      "sha256": "86dc98dce3cfc36ab9222960ff1c30a9b5b530ad92ebe5f52f73393207c8f43f"
+    },
+    "BaiYinShiZi_png": {
+      "file": "original/BaiYinShiZi_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1768,
+        "y": 1146
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 36826,
+      "sha256": "f8a6b33ec0c0eacdebb6e78a57712cca613259183e90e7001bc580175db7c631"
+    },
+    "BingLiangCunDuan_png": {
+      "file": "original/BingLiangCunDuan_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1496,
+        "y": 1146
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 35187,
+      "sha256": "a9b570cce1fe13de4aaa1cc3828d28fcfc6e89949e4341882110b535228dfa3a"
+    },
+    "CaoChuanJieJian_png": {
+      "file": "original/CaoChuanJieJian_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1360,
+        "y": 1337
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 32709,
+      "sha256": "00cb325a915a12d50aeedbad749813b7f6c47e7de4a284924b0fd2ac903f006b"
+    },
+    "CiXiongShuangGuJian_png": {
+      "file": "original/CiXiongShuangGuJian_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1496,
+        "y": 955
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 33936,
+      "sha256": "6e080343a26443a454c70c0bb95bb849db8532b9b4a63395f8d09c720769b6f5"
+    },
+    "DouZhuanXingYi_png": {
+      "file": "original/DouZhuanXingYi_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1224,
+        "y": 1146
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 36183,
+      "sha256": "cc2ed926f27fc468c7227e461dbf396a21bcf5f1dd1e335993bf502008c6cb70"
+    },
+    "FangTianHuaJi_png": {
+      "file": "original/FangTianHuaJi_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 408,
+        "y": 191
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 32977,
+      "sha256": "5e432abb4eb9a69b0be826b21f97318154892ca416e57c40b93049ee2b4238f4"
+    },
+    "FeiJiangShenWei_png": {
+      "file": "original/FeiJiangShenWei_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 408,
+        "y": 382
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 33286,
+      "sha256": "a565ec32cd648cc5c9af4d046e8a6e4a45ef21d22aa4161ba7262a991a7226e2"
+    },
+    "FuMoJinGang_png": {
+      "file": "original/FuMoJinGang_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 408,
+        "y": 573
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 34095,
+      "sha256": "578dd928c5842ba59a10024cb5254633d42a06fa7bf9785b338ac363ebb8a494"
+    },
+    "GuDingDao_png": {
+      "file": "original/GuDingDao_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 408,
+        "y": 955
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 31463,
+      "sha256": "f5adfb0cf5bbe1dc5ea29a554048512b65d05711063b1fdc52d92a9748512aed"
+    },
+    "GuanShiFu_png": {
+      "file": "original/GuanShiFu_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 408,
+        "y": 764
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 31895,
+      "sha256": "76efae582e77cf2f5f0c537bd32273f551d91820d6560c8dbcfc90913fd7e04b"
+    },
+    "GuoHeChaiQiao_png": {
+      "file": "original/GuoHeChaiQiao_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 408,
+        "y": 1146
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 34488,
+      "sha256": "cc83bd1fd9b156d93ecc5b8c5cf2d27c379a74e04849c74695e11d8835422526"
+    },
+    "HanBingJian_png": {
+      "file": "original/HanBingJian_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 544,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 33070,
+      "sha256": "46f6c0cd06192245bd884df99a96e3ef1875b1396b4d6770fbb7d4cea5669e00"
+    },
+    "HongDuanQiang_png": {
+      "file": "original/HongDuanQiang_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 544,
+        "y": 191
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 32625,
+      "sha256": "3a4a9faf3402bd33c13a1e637878ba42c5fc7b27a21f96c77e4455edd0405dff"
+    },
+    "HongLianZiJin_png": {
+      "file": "original/HongLianZiJin_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 544,
+        "y": 382
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 34409,
+      "sha256": "99fe4946471934d0d37bc2ac65917a49a383ed3c2924766475dd67b775416366"
+    },
+    "HunDuWangBi_png": {
+      "file": "original/HunDuWangBi_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 544,
+        "y": 764
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 31566,
+      "sha256": "c21080637f5d2244a0e9ee137c2d1d1c09585d5afa76e42454e2cc093a06cccd"
+    },
+    "HuoGong_png": {
+      "file": "original/HuoGong_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 408,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 36499,
+      "sha256": "5bf6a165602d72cdaa9bde57ddd74b32be6e4a69381095542dd7c510cc972d64"
+    },
+    "HuoSha_png": {
+      "file": "original/HuoSha_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 544,
+        "y": 1146
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 53070,
+      "sha256": "74d730ab82a7b78b0cb9c5c37d7a42f617fdcf7b2b6e038fa3d1bd69b164c44c"
+    },
+    "JieDaoShaRen_png": {
+      "file": "original/JieDaoShaRen_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 544,
+        "y": 1528
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 34428,
+      "sha256": "37520f246df9e1279904ea99596bccea8fe6b89e3276ccfd86186493310cfd6b"
+    },
+    "Jiu_png": {
+      "file": "original/Jiu_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 816,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 41777,
+      "sha256": "530a4b85e1908da8abadd0d94f14c54e12b12fb92330275561bac1d7d6edd4c9"
+    },
+    "JueDou_png": {
+      "file": "original/JueDou_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1088,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 37299,
+      "sha256": "70d8dd6d1fa7c373abe3a448c1fb8721d5565bfce5ff4e0ab7ba25850ce576fc"
+    },
+    "LeBuSiShu_png": {
+      "file": "original/LeBuSiShu_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1360,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 37449,
+      "sha256": "6d90c6b633d95855409ffd383ea167123becb5e70f98dfcb6724dadc557161dd"
+    },
+    "LeiSha_png": {
+      "file": "original/LeiSha_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1496,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 53229,
+      "sha256": "174ba24f6ac9f3a3487f097a98bbde50f27a137a0941cf6ff0c3c4fbd97e4085"
+    },
+    "LiDaiTaoJiang_png": {
+      "file": "original/LiDaiTaoJiang_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1632,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 37561,
+      "sha256": "c874c37667736c25897d2b19baeb1c3f466723ddcf85bfe8fd306ea7f5c09d14"
+    },
+    "LieCuiDao_png": {
+      "file": "original/LieCuiDao_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1768,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 31588,
+      "sha256": "812d7ac66f4860fe8d595c484606207150961053ed9123c8f1fb6d4918063aae"
+    },
+    "LuoJinXiaShiBLCX_png": {
+      "file": "original/LuoJinXiaShiBLCX_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 0,
+        "y": 191
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 37701,
+      "sha256": "b88c2b158748f6a56b0bb0b31ec2ac1b3fec6836dc32b184a189bbef27ba67b4"
+    },
+    "MuNiuLiuMa_png": {
+      "file": "original/MuNiuLiuMa_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 0,
+        "y": 573
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 34401,
+      "sha256": "50d238c984f70512adef422e57ce43ab21479e316c43c060b85dc15d9888c034"
+    },
+    "NanManRuQin_png": {
+      "file": "original/NanManRuQin_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 0,
+        "y": 764
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 36764,
+      "sha256": "d854c032e14b750544fbbf2418db4b2a3bfd85229fa6f8e6e6fdcdbe711bf289"
+    },
+    "QiLinGong_png": {
+      "file": "original/QiLinGong_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 136,
+        "y": 573
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 32066,
+      "sha256": "e32b5c0c131287f2e37e8ea8ca77830e04ab0061291c5e1273a68a5b325e136e"
+    },
+    "QingGangJian_png": {
+      "file": "original/QingGangJian_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 136,
+        "y": 764
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 31197,
+      "sha256": "7748e654737206371438167a029e8632c7322b77d1af1589b36f29e946a10a9e"
+    },
+    "QingLongYanYueDao_png": {
+      "file": "original/QingLongYanYueDao_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 0,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 32686,
+      "sha256": "9fdfd242102eb010d20e61f0a2930264d0dbfc61e44f79fd00e8843c7c0d2de1"
+    },
+    "RenWangDun_png": {
+      "file": "original/RenWangDun_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 136,
+        "y": 1528
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 38089,
+      "sha256": "43acfb885320d428a3551b26e5dad7e6918a4a513a1a78137a0d2afd5c751ecb"
+    },
+    "SanJianLiangRenDao_png": {
+      "file": "original/SanJianLiangRenDao_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 272,
+        "y": 382
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 33153,
+      "sha256": "4194b5d2a00a131af189530f3b9aaf90484daea1e1651b431794156bb07f719f"
+    },
+    "Sha_png": {
+      "file": "original/Sha_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 272,
+        "y": 764
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 51423,
+      "sha256": "211001b203726d0bd5c87a677638443a63a46f1f01942aaac951bdcb66adcfe4"
+    },
+    "ShanDian_png": {
+      "file": "original/ShanDian_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 272,
+        "y": 1146
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 26495,
+      "sha256": "8031476e92c9881859d5ab1bac9b608c0d76510d35224961ffbef64d9ce334d6"
+    },
+    "Shan_png": {
+      "file": "original/Shan_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 272,
+        "y": 955
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 40181,
+      "sha256": "976e758b4b5879bf927188b13d220983ed06e52e422b9c0c907d24fc159e2f9c"
+    },
+    "ShuiBoJian_png": {
+      "file": "original/ShuiBoJian_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1632,
+        "y": 382
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 36653,
+      "sha256": "8b6e09d649ce3c29bba145cf84fccd5edfeb9905c53a310d24837b2c949df532"
+    },
+    "ShuiYanQiJunBLCX_png": {
+      "file": "original/ShuiYanQiJunBLCX_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1904,
+        "y": 382
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 37868,
+      "sha256": "92630823726633ff0788f8750dfbacf3c8cbbefcefb2575f93184c2a44b9623c"
+    },
+    "ShunShouQianYang_png": {
+      "file": "original/ShunShouQianYang_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 952,
+        "y": 573
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 37780,
+      "sha256": "4b07ee5f26c449c4e726258cd7f99323ecd0d1c7b062e87a31a5979d2a49c21d"
+    },
+    "TaoYuanJieYi_png": {
+      "file": "original/TaoYuanJieYi_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 952,
+        "y": 1719
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 39005,
+      "sha256": "76ce2f7366eda70ce9fe9e529b925db7cfbc0af521e422b6749fe871cdfef447"
+    },
+    "Tao_png": {
+      "file": "original/Tao_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 952,
+        "y": 1146
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 41034,
+      "sha256": "a1dd72ee541909dede884dc548dc1368dd093119d26260384a4759c6619f5031"
+    },
+    "TengJia_png": {
+      "file": "original/TengJia_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1088,
+        "y": 573
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 32105,
+      "sha256": "a25f92008c08cffdcb647c270406e3e22c5ac943e2b7d408e922d6f817ea1b11"
+    },
+    "TianLeiRen_png": {
+      "file": "original/TianLeiRen_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1360,
+        "y": 573
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 28740,
+      "sha256": "b0aeac2a77ba91d9a03e4e73941e278ebc8c86b13992d5a8120b919e3119b567"
+    },
+    "TieSuoLianHuan_png": {
+      "file": "original/TieSuoLianHuan_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1496,
+        "y": 573
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 40629,
+      "sha256": "7e249f54c99697760f4f0d28fd94c7cfa1e26f9afacc770257ed976efc36485d"
+    },
+    "WanJianQiFa_png": {
+      "file": "original/WanJianQiFa_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1088,
+        "y": 764
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 38901,
+      "sha256": "2615576770f4648ef6b363fe7428f4e1ab06ab5bfb2c85b24e2be402b6761192"
+    },
+    "WuGuFengDeng_png": {
+      "file": "original/WuGuFengDeng_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1088,
+        "y": 1528
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 32155,
+      "sha256": "7814f3c49967d77857d03737f95627d065159600045a2d84408e910b40c0fdcf"
+    },
+    "WuShuangXiuLuo_png": {
+      "file": "original/WuShuangXiuLuo_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1224,
+        "y": 764
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 33140,
+      "sha256": "03ad80584cdf90b13df3ac6510786924ec221e71bcd30297a154e15dbec20b5c"
+    },
+    "WuXieKeJi_png": {
+      "file": "original/WuXieKeJi_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1360,
+        "y": 764
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 37512,
+      "sha256": "019570deaa20a92df59e12962c4fa516bc206de9f70e72db324698f181cc61c1"
+    },
+    "WuZhongShengYou_png": {
+      "file": "original/WuZhongShengYou_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1632,
+        "y": 764
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 35431,
+      "sha256": "77fb8c38c90c601839f07d32ddd7461ac9fdb46f6eb03d1a63dc042078efbfa9"
+    },
+    "XiangYuDao_png": {
+      "file": "original/XiangYuDao_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 680,
+        "y": 382
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 32255,
+      "sha256": "f53a45a281689b708d6e0cfc10e349715617f9f75d02e3821bf354773d0ab75b"
+    },
+    "YaJiaoQiang_png": {
+      "file": "original/YaJiaoQiang_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 680,
+        "y": 1146
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 31381,
+      "sha256": "e560ec243bf247d3776efda69c46a0d4121b7ad75caeee03b9421e99aeb042fe"
+    },
+    "YouHuoShePo_png": {
+      "file": "original/YouHuoShePo_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1224,
+        "y": 191
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 32206,
+      "sha256": "c3fb90bc934ebc2ec57c3f36711addb6a2b7ed79a038588f3da7d4abaf87fa52"
+    },
+    "ZhangBaSheMao_png": {
+      "file": "original/ZhangBaSheMao_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1904,
+        "y": 191
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 32566,
+      "sha256": "f881c2c52eddca95e7b4e9484c8e45667225eb110ea9d677684bf2a84ebe5eed"
+    },
+    "ZhuGeLianNu_png": {
+      "file": "original/ZhuGeLianNu_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 816,
+        "y": 1719
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 32919,
+      "sha256": "4b7610b445586006ae955d6c185ebeec82e75bc272e2a38c80e70fc35d5fa0a4"
+    },
+    "ZhuQueYuShan_png": {
+      "file": "original/ZhuQueYuShan_png.png",
+      "width": 135,
+      "height": 190,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 190,
+        "idx": 0,
+        "w": 135,
+        "x": 1088,
+        "y": 382
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 34501,
+      "sha256": "9d463b61721a24b2f9ae7dc6f62da4beb27dfa44bcd138514095b38521a198e6"
+    },
+    "club": {
+      "file": "original/club.png",
+      "width": 23,
+      "height": 24,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 24,
+        "idx": 0,
+        "w": 23,
+        "x": 2021,
+        "y": 1953
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 910,
+      "sha256": "a51781a8f42421dfd9191433290289fb703603b3e8be9fa2d754b015b60d398d"
+    },
+    "diamond": {
+      "file": "original/diamond.png",
+      "width": 23,
+      "height": 24,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 24,
+        "idx": 0,
+        "w": 23,
+        "x": 2020,
+        "y": 1337
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 837,
+      "sha256": "53630fcc40a2e18e0f392ca663411044beeae64f09778059a395e7524422687e"
+    },
+    "heart": {
+      "file": "original/heart.png",
+      "width": 23,
+      "height": 24,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 24,
+        "idx": 0,
+        "w": 23,
+        "x": 2021,
+        "y": 1978
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 872,
+      "sha256": "f386c38e5e833984d5a10106c6ec6516bed04cc5819b37a279c32f9d070fb709"
+    },
+    "spade": {
+      "file": "original/spade.png",
+      "width": 23,
+      "height": 24,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "crop": {
+        "h": 24,
+        "idx": 0,
+        "w": 23,
+        "x": 2020,
+        "y": 1362
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 872,
+      "sha256": "fdd3cdc421cea7c888bf9c4dcf3038843cdc254d4c49cf4e9f2dd015f3ed98ed"
+    },
+    "newStyleGameOverBg_png": {
+      "file": "original/newStyleGameOverBg_png.png",
+      "width": 1600,
+      "height": 900,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/newStyleWindow/newStyleGameOverBg.png",
+      "bytes": 557404,
+      "sha256": "4de4e0cbd9cc04bbef37d5502e2c5ffbaa80c7940e57254683e3a806d290aaf8"
+    },
+    "newStyleBaseUIBtn116_32_normal": {
+      "file": "original/newStyleBaseUIBtn116_32_normal.png",
+      "width": 116,
+      "height": 32,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/newStyleBaseUI/newStyleBaseUI.atlas",
+      "crop": {
+        "h": 32,
+        "idx": 0,
+        "w": 116,
+        "x": 1893,
+        "y": 1602
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 228,
+      "sha256": "92d98808bdb1a9dabdcf93b9eb4caedb671010e85bf34da9e48bc88d6bb72fed"
+    },
+    "newStyleBaseUIBtn1Normal": {
+      "file": "original/newStyleBaseUIBtn1Normal.png",
+      "width": 182,
+      "height": 58,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/newStyleBaseUI/newStyleBaseUI.atlas",
+      "crop": {
+        "h": 58,
+        "idx": 0,
+        "w": 182,
+        "x": 744,
+        "y": 1611
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 18895,
+      "sha256": "48a531fc86b7492665b0c4c525b5d74619eb3232e2414bacc1b33a8d3390ca52"
+    },
+    "newStyleBaseUIBtn1Over": {
+      "file": "original/newStyleBaseUIBtn1Over.png",
+      "width": 182,
+      "height": 58,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/newStyleBaseUI/newStyleBaseUI.atlas",
+      "crop": {
+        "h": 58,
+        "idx": 0,
+        "w": 182,
+        "x": 927,
+        "y": 1625
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 17604,
+      "sha256": "a693a13c62ed9b5a6c9a4c3764260b05e87e830fe20e139bb2056836907af167"
+    },
+    "newStyleBaseUICurrencyBg": {
+      "file": "original/newStyleBaseUICurrencyBg.png",
+      "width": 146,
+      "height": 33,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/newStyleBaseUI/newStyleBaseUI.atlas",
+      "crop": {
+        "h": 33,
+        "idx": 0,
+        "w": 146,
+        "x": 1398,
+        "y": 750
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 1651,
+      "sha256": "0153f3f16151211fe94336249b977def22967172bd2cb1113e51e9a3b45b72e3"
+    },
+    "newStyleBaseUITopNameBackBtn": {
+      "file": "original/newStyleBaseUITopNameBackBtn.png",
+      "width": 47,
+      "height": 37,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/newStyleBaseUI/newStyleBaseUI.atlas",
+      "crop": {
+        "h": 37,
+        "idx": 0,
+        "w": 47,
+        "x": 1936,
+        "y": 1110
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 2753,
+      "sha256": "83c4a546d230a0490a5749866ba82929834e07a9659db6f171328a8889be801b"
+    },
+    "newStyleBaseUITopNameBg": {
+      "file": "original/newStyleBaseUITopNameBg.png",
+      "width": 305,
+      "height": 59,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/newStyleBaseUI/newStyleBaseUI.atlas",
+      "crop": {
+        "h": 59,
+        "idx": 0,
+        "w": 305,
+        "x": 150,
+        "y": 1562
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 15994,
+      "sha256": "c0811d26fa039c468f96916e656b1e6706150b881f9f899c3cb605a93adcc914"
+    },
+    "fqyzMarketBg": {
+      "file": "original/fqyzMarketBg.png",
+      "width": 1600,
+      "height": 900,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarketBg.png",
+      "bytes": 1157165,
+      "sha256": "fcc3b53612328ab61a9939175915333b730bedf5448c4dc7146789ec63bd1c82"
+    },
+    "fqyzMarketItemBg1_1": {
+      "file": "original/fqyzMarketItemBg1_1.png",
+      "width": 286,
+      "height": 732,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarket.atlas",
+      "crop": {
+        "h": 732,
+        "idx": 0,
+        "w": 286,
+        "x": 0,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 202603,
+      "sha256": "1c79c17a1e226bfd5d0dc19482eaf0e3ffc0b604755b316417d8970c5e6009fe"
+    },
+    "fqyzMarketItemBg1_2": {
+      "file": "original/fqyzMarketItemBg1_2.png",
+      "width": 286,
+      "height": 732,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarket.atlas",
+      "crop": {
+        "h": 732,
+        "idx": 0,
+        "w": 286,
+        "x": 0,
+        "y": 733
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 209348,
+      "sha256": "e635d66187bc07aeb8476e715274502c891f3d3962f2aa3ccd4bcab07f638afc"
+    },
+    "fqyzMarketItemBg1_3": {
+      "file": "original/fqyzMarketItemBg1_3.png",
+      "width": 286,
+      "height": 732,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarket.atlas",
+      "crop": {
+        "h": 732,
+        "idx": 0,
+        "w": 286,
+        "x": 287,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 206939,
+      "sha256": "601db20bc4cacc4a1d9a8c03f61e733ba47dc069de428ed066855bec7a4af51a"
+    },
+    "fqyzMarketItemBg1_4": {
+      "file": "original/fqyzMarketItemBg1_4.png",
+      "width": 286,
+      "height": 732,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarket.atlas",
+      "crop": {
+        "h": 732,
+        "idx": 0,
+        "w": 286,
+        "x": 287,
+        "y": 733
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 212850,
+      "sha256": "177a4ce8fc448cda1139aae2865229aa85ff6ef01970db69c55dfddee61ae916"
+    },
+    "fqyzMarketItemBg2_1": {
+      "file": "original/fqyzMarketItemBg2_1.png",
+      "width": 286,
+      "height": 732,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarket.atlas",
+      "crop": {
+        "h": 732,
+        "idx": 0,
+        "w": 286,
+        "x": 574,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 171690,
+      "sha256": "616c3997d29b41790ff25b9be1183152179410cfa36d92e0621d530f177e01fa"
+    },
+    "fqyzMarketItemBg2_2": {
+      "file": "original/fqyzMarketItemBg2_2.png",
+      "width": 286,
+      "height": 732,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarket.atlas",
+      "crop": {
+        "h": 732,
+        "idx": 0,
+        "w": 286,
+        "x": 574,
+        "y": 733
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 170762,
+      "sha256": "43493c7b9f00f7407b9960a83a1176ae4c139df325289502e3285e366a871ebc"
+    },
+    "fqyzMarketItemBg2_3": {
+      "file": "original/fqyzMarketItemBg2_3.png",
+      "width": 286,
+      "height": 732,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarket.atlas",
+      "crop": {
+        "h": 732,
+        "idx": 0,
+        "w": 286,
+        "x": 861,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 170963,
+      "sha256": "4603a7f123576c079d882d0c3f1c1c048a60de264d049a3171f769a7e2584f38"
+    },
+    "fqyzMarketItemBg2_4": {
+      "file": "original/fqyzMarketItemBg2_4.png",
+      "width": 286,
+      "height": 732,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarket.atlas",
+      "crop": {
+        "h": 732,
+        "idx": 0,
+        "w": 286,
+        "x": 861,
+        "y": 733
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 169711,
+      "sha256": "944d1fe997ca0cd4c457b9f955b70ad0e9db42639f4bf642f385ea6f8364ee6e"
+    },
+    "fqyzMarketItemSellOut": {
+      "file": "original/fqyzMarketItemSellOut.png",
+      "width": 150,
+      "height": 48,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarket.atlas",
+      "crop": {
+        "h": 48,
+        "idx": 0,
+        "w": 150,
+        "x": 1133,
+        "y": 1466
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 2811,
+      "sha256": "c6632583ea46981df3041b61222181443db91a3ec5284fe5021fb9653522f51e"
+    },
+    "fqyzRewardsTitle": {
+      "file": "original/fqyzRewardsTitle.png",
+      "width": 252,
+      "height": 84,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarket.atlas",
+      "crop": {
+        "h": 84,
+        "idx": 0,
+        "w": 252,
+        "x": 1148,
+        "y": 556
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 19444,
+      "sha256": "70e4cb6fbdbf9ff091b82d6ae9b49e1a0e7d913407421760c70c952cc32cd516"
+    },
+    "fqyzRewardsBg": {
+      "file": "original/fqyzRewardsBg.png",
+      "width": 1600,
+      "height": 900,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzRewardsBg.png",
+      "bytes": 1182979,
+      "sha256": "966b5710004ee6d4d0c0e541b640a7901139751041f69b3422db81c7dda219af"
+    },
+    "fqyzBaseBattleSkill1": {
+      "file": "original/fqyzBaseBattleSkill1.png",
+      "width": 125,
+      "height": 124,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzBase.atlas",
+      "crop": {
+        "h": 124,
+        "idx": 0,
+        "w": 125,
+        "x": 823,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 17761,
+      "sha256": "8705ecd0f8db9e06f186f0ab1cb114ce9e649cda15a14f51755fafab21f24588"
+    },
+    "fqyzBaseBattleSkill2": {
+      "file": "original/fqyzBaseBattleSkill2.png",
+      "width": 124,
+      "height": 124,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzBase.atlas",
+      "crop": {
+        "h": 124,
+        "idx": 0,
+        "w": 124,
+        "x": 823,
+        "y": 125
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 20236,
+      "sha256": "e00601aceda74a816cb6ed69b1bfff99bc8247b57c379fa59d66dcdca3f334c9"
+    },
+    "fqyzBaseBattleSkill3": {
+      "file": "original/fqyzBaseBattleSkill3.png",
+      "width": 124,
+      "height": 124,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzBase.atlas",
+      "crop": {
+        "h": 124,
+        "idx": 0,
+        "w": 124,
+        "x": 823,
+        "y": 250
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 20037,
+      "sha256": "56a49ad80d8644052da170200bc25ac7aad0fe9e6ec3383f41055c495a4844ce"
+    },
+    "fqyzBaseBattleSkill4": {
+      "file": "original/fqyzBaseBattleSkill4.png",
+      "width": 124,
+      "height": 124,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzBase.atlas",
+      "crop": {
+        "h": 124,
+        "idx": 0,
+        "w": 124,
+        "x": 0,
+        "y": 491
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 18264,
+      "sha256": "db315347ce24ea3056c1b5ed7cc1c4a959f7e86771a950f6c9b2b83ab729afdf"
+    },
+    "fqyzBaseSkill1": {
+      "file": "original/fqyzBaseSkill1.png",
+      "width": 108,
+      "height": 64,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzBase.atlas",
+      "crop": {
+        "h": 64,
+        "idx": 0,
+        "w": 108,
+        "x": 355,
+        "y": 556
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 796,
+      "sha256": "0756b05e0abe19750ea86ce081e26c7686fade2528db18d4102cecdf7fc94313"
+    },
+    "fqyzBaseSkill2": {
+      "file": "original/fqyzBaseSkill2.png",
+      "width": 108,
+      "height": 64,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzBase.atlas",
+      "crop": {
+        "h": 64,
+        "idx": 0,
+        "w": 108,
+        "x": 355,
+        "y": 491
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 785,
+      "sha256": "ff65fa5ecb45e14b5caca33b8db48de7555cbdf6e135258ef9a169636b122d2d"
+    },
+    "fqyzBaseSkill3": {
+      "file": "original/fqyzBaseSkill3.png",
+      "width": 108,
+      "height": 64,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzBase.atlas",
+      "crop": {
+        "h": 64,
+        "idx": 0,
+        "w": 108,
+        "x": 246,
+        "y": 556
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 783,
+      "sha256": "a046be198d08e8cd1d82a226cfc7916bd8b49d08d6dca8367b0900b55e3b51dc"
+    },
+    "fqyzBaseSkill4": {
+      "file": "original/fqyzBaseSkill4.png",
+      "width": 108,
+      "height": 64,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzBase.atlas",
+      "crop": {
+        "h": 64,
+        "idx": 0,
+        "w": 108,
+        "x": 246,
+        "y": 491
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 787,
+      "sha256": "8c20001cfed6a12490c49a82f0e9e64030d5a542c03678c3a77e4b321b919d54"
+    },
+    "fqyzBaseSkillBg1": {
+      "file": "original/fqyzBaseSkillBg1.png",
+      "width": 88,
+      "height": 45,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzBase.atlas",
+      "crop": {
+        "h": 45,
+        "idx": 0,
+        "w": 88,
+        "x": 642,
+        "y": 491
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 3269,
+      "sha256": "453551a575c92d25bc43d59df645fb478fd86c4ef53ab4375b3a974987e839d3"
+    },
+    "fqyzMapCityLockIcon": {
+      "file": "original/fqyzMapCityLockIcon.png",
+      "width": 28,
+      "height": 28,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMap.atlas",
+      "crop": {
+        "h": 28,
+        "idx": 0,
+        "w": 28,
+        "x": 989,
+        "y": 176
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 2127,
+      "sha256": "26eaf79c39fa3634db72a1d22b16a243067428f39a20700a4357549c499f61f4"
+    },
+    "fqyzMapCityNameBg1": {
+      "file": "original/fqyzMapCityNameBg1.png",
+      "width": 187,
+      "height": 29,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMap.atlas",
+      "crop": {
+        "h": 29,
+        "idx": 0,
+        "w": 187,
+        "x": 801,
+        "y": 180
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 5802,
+      "sha256": "f157eadc3b068e4bfd26e5290e4d5d97803fd3722edece2ca9e1cbca87cb6343"
+    },
+    "fqyzMapCityNameBg2": {
+      "file": "original/fqyzMapCityNameBg2.png",
+      "width": 187,
+      "height": 29,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMap.atlas",
+      "crop": {
+        "h": 29,
+        "idx": 0,
+        "w": 187,
+        "x": 800,
+        "y": 413
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 6019,
+      "sha256": "8fbd672c8ffb73a0b963e252868b31a71e0bc61fc6f36790d2787cc341306d6d"
+    },
+    "fqyzMapCityNameBg3": {
+      "file": "original/fqyzMapCityNameBg3.png",
+      "width": 187,
+      "height": 29,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMap.atlas",
+      "crop": {
+        "h": 29,
+        "idx": 0,
+        "w": 187,
+        "x": 685,
+        "y": 514
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 2880,
+      "sha256": "92c7aa7c17b34940a6b801b448770b61fd86412427436265183c4daf4072c6f1"
+    },
+    "fqyzMapEnemyBg1": {
+      "file": "original/fqyzMapEnemyBg1.png",
+      "width": 72,
+      "height": 90,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMap.atlas",
+      "crop": {
+        "h": 90,
+        "idx": 0,
+        "w": 72,
+        "x": 800,
+        "y": 231
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 4721,
+      "sha256": "85a8a936a21421c8192342a121d91cc9e3fe8d21e9db4fc1ff910964a2313350"
+    },
+    "fqyzMapFinish": {
+      "file": "original/fqyzMapFinish.png",
+      "width": 23,
+      "height": 25,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMap.atlas",
+      "crop": {
+        "h": 25,
+        "idx": 0,
+        "w": 23,
+        "x": 998,
+        "y": 123
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 216,
+      "sha256": "f4315b19e95bdcd9e926cc63cc879d4a77969fc3ac82e2ff395646056660e4c0"
+    },
+    "fqyzMapTimeBg": {
+      "file": "original/fqyzMapTimeBg.png",
+      "width": 310,
+      "height": 51,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMap.atlas",
+      "crop": {
+        "h": 51,
+        "idx": 0,
+        "w": 310,
+        "x": 685,
+        "y": 462
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 23413,
+      "sha256": "23ea8e1487451690e4fc2c2d9678614de7babab49acd1ad28fb4c39e3c794eb4"
+    },
+    "fuqinyizhouMapBottomBg": {
+      "file": "original/fuqinyizhouMapBottomBg.png",
+      "width": 1600,
+      "height": 162,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fuqinyizhouMapBottomBg.png",
+      "bytes": 372029,
+      "sha256": "84a061c66798209d3553890d11588a4e9d029851c6ce7bf52adb536609b55a9c"
+    },
+    "fqyzDifferentSelectItemBg1": {
+      "file": "original/fqyzDifferentSelectItemBg1.png",
+      "width": 286,
+      "height": 724,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzDifferentSelect.atlas",
+      "crop": {
+        "h": 724,
+        "idx": 0,
+        "w": 286,
+        "x": 0,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 157707,
+      "sha256": "e27797948cb294294cd5e6e9d62d12e15cbbe3c4984acced3a1e152827efeec7"
+    },
+    "fqyzDifferentSelectItemBg2": {
+      "file": "original/fqyzDifferentSelectItemBg2.png",
+      "width": 286,
+      "height": 724,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzDifferentSelect.atlas",
+      "crop": {
+        "h": 724,
+        "idx": 0,
+        "w": 286,
+        "x": 287,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 158108,
+      "sha256": "02a507d2a22cb788370fb88a7c8df523c5228f7cdf4fc32995481e122fe0f1f7"
+    },
+    "fqyzDifferentSelectItemBg3": {
+      "file": "original/fqyzDifferentSelectItemBg3.png",
+      "width": 286,
+      "height": 724,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzDifferentSelect.atlas",
+      "crop": {
+        "h": 724,
+        "idx": 0,
+        "w": 286,
+        "x": 574,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 157898,
+      "sha256": "fe3865d6d043302c825e9d56f0e58cd1baa29eb270d12204da95a236acda7c43"
+    },
+    "fqyzDifferentSelectItemBg4": {
+      "file": "original/fqyzDifferentSelectItemBg4.png",
+      "width": 286,
+      "height": 723,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzDifferentSelect.atlas",
+      "crop": {
+        "h": 723,
+        "idx": 0,
+        "w": 286,
+        "x": 1148,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 157251,
+      "sha256": "b8309cb45c91c62cdbd9bb8cddf88658e91a691faabde8e062311f1515808ab2"
+    },
+    "fqyzDifferentSelectItemBg5": {
+      "file": "original/fqyzDifferentSelectItemBg5.png",
+      "width": 286,
+      "height": 724,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzDifferentSelect.atlas",
+      "crop": {
+        "h": 724,
+        "idx": 0,
+        "w": 286,
+        "x": 861,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 158475,
+      "sha256": "4f6de2384822c4e43ed1c03a22cfcf0636959cdd4879ed6e9fc748f23f7fad92"
+    },
+    "fqyzArsenalAdd": {
+      "file": "original/fqyzArsenalAdd.png",
+      "width": 76,
+      "height": 76,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzArsenal.atlas",
+      "crop": {
+        "h": 76,
+        "idx": 0,
+        "w": 76,
+        "x": 903,
+        "y": 444
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 5357,
+      "sha256": "812fee0d623bde4df91ab5abe80c6676cbcc1b14fe82c3924a4afa36f1d9a9ab"
+    },
+    "fqyzArsenalBattleSelect": {
+      "file": "original/fqyzArsenalBattleSelect.png",
+      "width": 119,
+      "height": 118,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzArsenal.atlas",
+      "crop": {
+        "h": 118,
+        "idx": 0,
+        "w": 119,
+        "x": 653,
+        "y": 894
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 8371,
+      "sha256": "77976960a18e7b918acd4a1cba5607c3974221f46dd5a8070563efed7005b24c"
+    },
+    "fqyzArsenalLeftBg": {
+      "file": "original/fqyzArsenalLeftBg.png",
+      "width": 273,
+      "height": 893,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzArsenal.atlas",
+      "crop": {
+        "h": 893,
+        "idx": 0,
+        "w": 273,
+        "x": 528,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 29546,
+      "sha256": "8cf88bd4b2a5c1b2efbed277778ff5e596173a17da1a7cc3f4679e003f24f9a7"
+    },
+    "fqyzArsenalNameBg": {
+      "file": "original/fqyzArsenalNameBg.png",
+      "width": 128,
+      "height": 28,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzArsenal.atlas",
+      "crop": {
+        "h": 28,
+        "idx": 0,
+        "w": 128,
+        "x": 373,
+        "y": 946
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 929,
+      "sha256": "b4ac6eb17af677381ea536e3808a024ee9a86be431915413850a03860c7bc074"
+    },
+    "fqyzArsenalBg": {
+      "file": "original/fqyzArsenalBg.png",
+      "width": 1600,
+      "height": 900,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzArsenalBg.png",
+      "bytes": 1346394,
+      "sha256": "b7c2a3ae0aabe1346bb806e14c349db7a9ca40d086b152b2e2c261173afa3309"
+    },
+    "fqyzStageDetailBg0": {
+      "file": "original/fqyzStageDetailBg0.png",
+      "width": 1161,
+      "height": 618,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzStageDetailBg0.png",
+      "bytes": 499711,
+      "sha256": "c58db2eb51530cd988270db4b5537d4de008673c248c097a3be6c07ecc4e2b03"
+    },
+    "fqyzStageDetailBg1": {
+      "file": "original/fqyzStageDetailBg1.png",
+      "width": 1161,
+      "height": 618,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzStageDetailBg1.png",
+      "bytes": 481251,
+      "sha256": "50547752a04134610180fb4e6ba82a151ef626ed925380ae68f186f3b9ed18e5"
+    },
+    "fuqinyizhouMap1": {
+      "file": "original/fuqinyizhouMap1.png",
+      "width": 1600,
+      "height": 900,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fuqinyizhouMap1.png",
+      "bytes": 2114997,
+      "sha256": "aef36e55e4715ab7d2305d3cb05e0678282ebebac214df48b1651b7fa69ebea6"
+    },
+    "fuqinyizhouMap2": {
+      "file": "original/fuqinyizhouMap2.png",
+      "width": 1600,
+      "height": 900,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fuqinyizhouMap2.png",
+      "bytes": 1982811,
+      "sha256": "e2a725d208b468e3b5088f278ad625e66bde5942b3d52fbeb7000f7643b1e291"
+    },
+    "fuqinyizhouMap3": {
+      "file": "original/fuqinyizhouMap3.png",
+      "width": 1600,
+      "height": 900,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fuqinyizhouMap3.png",
+      "bytes": 1891529,
+      "sha256": "24588ec2522d5920fcab1389e1c7ac1019623ed852dac1ae092a235756310300"
+    },
+    "fuqinyizhouMap4": {
+      "file": "original/fuqinyizhouMap4.png",
+      "width": 1600,
+      "height": 900,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fuqinyizhouMap4.png",
+      "bytes": 2068954,
+      "sha256": "358ee078cdd570879a2329f1b19f33abdcca64f4ed5d8df37ec3e1f15e1ab15c"
+    },
+    "fqyzResultBg": {
+      "file": "original/fqyzResultBg.png",
+      "width": 1024,
+      "height": 189,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzResult.atlas",
+      "crop": {
+        "h": 189,
+        "idx": 0,
+        "w": 1024,
+        "x": 0,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 24581,
+      "sha256": "f310f64007b1618ea439beb1fe8e9e7bcbf75704eb1e94596d8045231d5ea9a1"
+    },
+    "fqyzResultTitleLose": {
+      "file": "original/fqyzResultTitleLose.png",
+      "width": 628,
+      "height": 174,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzResult.atlas",
+      "crop": {
+        "h": 174,
+        "idx": 0,
+        "w": 628,
+        "x": 0,
+        "y": 357
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 96577,
+      "sha256": "e1de2eff70c0423baf13579971d446a5e61f14cb9b21c47894e3ab5a54a10097"
+    },
+    "fqyzResultTitleWin": {
+      "file": "original/fqyzResultTitleWin.png",
+      "width": 617,
+      "height": 174,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzResult.atlas",
+      "crop": {
+        "h": 174,
+        "idx": 0,
+        "w": 617,
+        "x": 0,
+        "y": 532
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 92365,
+      "sha256": "713ff6143bc764265bc253d717d173cdbf2dbbab35e23023cc04b0ebd8f7dab8"
+    },
+    "fqyzEventSelectItemBg": {
+      "file": "original/fqyzEventSelectItemBg.png",
+      "width": 307,
+      "height": 499,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzEventSelect.atlas",
+      "crop": {
+        "h": 499,
+        "idx": 0,
+        "w": 307,
+        "x": 364,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 247466,
+      "sha256": "ed7ad4ab2fb412e5b4bf0908501c899970f27c88e22cb52b642497de1f031334"
+    },
+    "fqyzEventSelectLeftBg": {
+      "file": "original/fqyzEventSelectLeftBg.png",
+      "width": 363,
+      "height": 884,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzEventSelect.atlas",
+      "crop": {
+        "h": 884,
+        "idx": 0,
+        "w": 363,
+        "x": 0,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 125296,
+      "sha256": "c2ba0ce4ee27e6f04cb54951720cccadb4d4e4bc4111e99237d53b9829f57dba"
+    },
+    "fqyzEventSelectTitleBg": {
+      "file": "original/fqyzEventSelectTitleBg.png",
+      "width": 294,
+      "height": 41,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzEventSelect.atlas",
+      "crop": {
+        "h": 41,
+        "idx": 0,
+        "w": 294,
+        "x": 364,
+        "y": 500
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 11154,
+      "sha256": "b8c6f66c1c163a0d09df3e7ba5886801f419e6c4996ec0947599a477f708100f"
+    },
+    "fqyzMapIcon11": {
+      "file": "original/fqyzMapIcon11.png",
+      "width": 290,
+      "height": 191,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 191,
+        "idx": 0,
+        "w": 290,
+        "x": 0,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 61798,
+      "sha256": "5c28884da1632895e9b19d14d144a34dd4f07d4cd27b65427eaf27779405f7c6"
+    },
+    "fqyzMapIcon11_an": {
+      "file": "original/fqyzMapIcon11_an.png",
+      "width": 290,
+      "height": 191,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 191,
+        "idx": 0,
+        "w": 290,
+        "x": 291,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 55158,
+      "sha256": "50de161325959715eeb3442d19e843a7f14d3e55408bce0b71dceb97f9655c51"
+    },
+    "fqyzMapIcon12": {
+      "file": "original/fqyzMapIcon12.png",
+      "width": 146,
+      "height": 86,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 86,
+        "idx": 0,
+        "w": 146,
+        "x": 582,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 19322,
+      "sha256": "1504b2a2dfc30f3b7b76e53e6fa8cf25e64c0562ff36e51550c6848a58906f80"
+    },
+    "fqyzMapIcon12_an": {
+      "file": "original/fqyzMapIcon12_an.png",
+      "width": 146,
+      "height": 86,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 86,
+        "idx": 0,
+        "w": 146,
+        "x": 582,
+        "y": 87
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 17438,
+      "sha256": "0472051e2ef088631da2b7b4e7857a5921c0965cc49f6f86161483736436ebc7"
+    },
+    "fqyzMapIcon13": {
+      "file": "original/fqyzMapIcon13.png",
+      "width": 231,
+      "height": 131,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 131,
+        "idx": 0,
+        "w": 231,
+        "x": 236,
+        "y": 192
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 38458,
+      "sha256": "753cf2367bdc6cd6be4aeab1f0f6fabc940c094e9d06f68261399c8c34bffcc0"
+    },
+    "fqyzMapIcon13_an": {
+      "file": "original/fqyzMapIcon13_an.png",
+      "width": 231,
+      "height": 131,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 131,
+        "idx": 0,
+        "w": 231,
+        "x": 468,
+        "y": 192
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 34182,
+      "sha256": "8ec2e7996c125912e569e6638448780d0be3f5e562b4293399f0bfedf4baa6c5"
+    },
+    "fqyzMapIcon14": {
+      "file": "original/fqyzMapIcon14.png",
+      "width": 157,
+      "height": 83,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 83,
+        "idx": 0,
+        "w": 157,
+        "x": 407,
+        "y": 413
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 17721,
+      "sha256": "52a18815e9939562a9dda6ff7f349dab3b19e136588974fcafd6afd2fdaa5215"
+    },
+    "fqyzMapIcon14_an": {
+      "file": "original/fqyzMapIcon14_an.png",
+      "width": 157,
+      "height": 83,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 83,
+        "idx": 0,
+        "w": 157,
+        "x": 565,
+        "y": 413
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 16034,
+      "sha256": "09d579bb8288a73fd3a459d16e475fc32e2291dc5056faca352aac3d7679aa49"
+    },
+    "fqyzMapIcon15": {
+      "file": "original/fqyzMapIcon15.png",
+      "width": 170,
+      "height": 87,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 87,
+        "idx": 0,
+        "w": 170,
+        "x": 236,
+        "y": 324
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 18514,
+      "sha256": "752f58fe4610327d42927f1ea3f7f2a482c0fbcaf0b4b3285746294433706d13"
+    },
+    "fqyzMapIcon15_an": {
+      "file": "original/fqyzMapIcon15_an.png",
+      "width": 170,
+      "height": 87,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 87,
+        "idx": 0,
+        "w": 170,
+        "x": 236,
+        "y": 412
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 17770,
+      "sha256": "fd361b141c478ab226d95e51cca7be4ec57c2fd0e636963e2d7246dfefb3d8b2"
+    },
+    "fqyzMapIcon16": {
+      "file": "original/fqyzMapIcon16.png",
+      "width": 164,
+      "height": 88,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 88,
+        "idx": 0,
+        "w": 164,
+        "x": 407,
+        "y": 324
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 20108,
+      "sha256": "be7e8e830b157897813bc2710577031ad807bb0191cbccd43ef1304c1db3d2ec"
+    },
+    "fqyzMapIcon16_an": {
+      "file": "original/fqyzMapIcon16_an.png",
+      "width": 164,
+      "height": 88,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 88,
+        "idx": 0,
+        "w": 164,
+        "x": 572,
+        "y": 324
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 18134,
+      "sha256": "e0716dec06d76aa808f9d312a4b1a2eb71da732df09ffa68400b73a8d447886d"
+    },
+    "fqyzMapIcon17": {
+      "file": "original/fqyzMapIcon17.png",
+      "width": 235,
+      "height": 143,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 143,
+        "idx": 0,
+        "w": 235,
+        "x": 0,
+        "y": 192
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 43090,
+      "sha256": "3eebbf516b38544c7825695013b9377138afc03caaf53d2e9cca4cdc380f93f2"
+    },
+    "fqyzMapIcon17_an": {
+      "file": "original/fqyzMapIcon17_an.png",
+      "width": 235,
+      "height": 143,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "crop": {
+        "h": 143,
+        "idx": 0,
+        "w": 235,
+        "x": 0,
+        "y": 336
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 40660,
+      "sha256": "7d812ee7d72c754de6815c71f21038a60a693ee9fa35c2e7b7fc2f60ca2739a8"
+    },
+    "fqyzMapIcon21": {
+      "file": "original/fqyzMapIcon21.png",
+      "width": 235,
+      "height": 142,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.atlas",
+      "crop": {
+        "h": 142,
+        "idx": 0,
+        "w": 235,
+        "x": 585,
+        "y": 192
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 43479,
+      "sha256": "ee825202356890f0eba6f84aa8dcb79c153148a55ddb9c6ca2e82a7faffac75c"
+    },
+    "fqyzMapIcon21_an": {
+      "file": "original/fqyzMapIcon21_an.png",
+      "width": 235,
+      "height": 142,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.atlas",
+      "crop": {
+        "h": 142,
+        "idx": 0,
+        "w": 235,
+        "x": 585,
+        "y": 335
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 40328,
+      "sha256": "22a7876c73628a999763ee965bda5022eaae4bf6b9becc45772261de2b301298"
+    },
+    "fqyzMapIcon22": {
+      "file": "original/fqyzMapIcon22.png",
+      "width": 170,
+      "height": 88,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.atlas",
+      "crop": {
+        "h": 88,
+        "idx": 0,
+        "w": 170,
+        "x": 0,
+        "y": 376
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 19664,
+      "sha256": "02060540995ff0c00a082501f47fba6eb1a2ca2de2a59074dfd73b4ee0e7cbf5"
+    },
+    "fqyzMapIcon22_an": {
+      "file": "original/fqyzMapIcon22_an.png",
+      "width": 170,
+      "height": 88,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.atlas",
+      "crop": {
+        "h": 88,
+        "idx": 0,
+        "w": 170,
+        "x": 821,
+        "y": 192
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 18344,
+      "sha256": "6e38cb777510a33dd5c81929d2f59ec490d2484787fb30bd73439e6446652ad7"
+    },
+    "fqyzMapIcon23": {
+      "file": "original/fqyzMapIcon23.png",
+      "width": 290,
+      "height": 191,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.atlas",
+      "crop": {
+        "h": 191,
+        "idx": 0,
+        "w": 290,
+        "x": 313,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 63574,
+      "sha256": "3e653090a5e742dfd6babfc2b5a850647c6e1e52c840be48b6f3e6e2f30e0fcf"
+    },
+    "fqyzMapIcon23_an": {
+      "file": "original/fqyzMapIcon23_an.png",
+      "width": 290,
+      "height": 191,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.atlas",
+      "crop": {
+        "h": 191,
+        "idx": 0,
+        "w": 290,
+        "x": 604,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 58931,
+      "sha256": "a153b6a36e623e4ab4513428ddc85f78e96a42c30036f2edc4daeabfb586ce60"
+    },
+    "fqyzMapIcon24": {
+      "file": "original/fqyzMapIcon24.png",
+      "width": 271,
+      "height": 158,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.atlas",
+      "crop": {
+        "h": 158,
+        "idx": 0,
+        "w": 271,
+        "x": 313,
+        "y": 192
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 58641,
+      "sha256": "431f13512231e5abc7df971f8eb66944af03de216d26ca093ec33a1e06b443d4"
+    },
+    "fqyzMapIcon24_an": {
+      "file": "original/fqyzMapIcon24_an.png",
+      "width": 271,
+      "height": 158,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.atlas",
+      "crop": {
+        "h": 158,
+        "idx": 0,
+        "w": 271,
+        "x": 313,
+        "y": 351
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 54482,
+      "sha256": "f062c317c5615030b9423f64e74760a6ce7902d799381784b2ef4bf2f0a5324c"
+    },
+    "fqyzMapIcon25": {
+      "file": "original/fqyzMapIcon25.png",
+      "width": 157,
+      "height": 83,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.atlas",
+      "crop": {
+        "h": 83,
+        "idx": 0,
+        "w": 157,
+        "x": 821,
+        "y": 281
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 18214,
+      "sha256": "3d80d7c59092a41d719eb84d27a191d3d8d6c18b850ef9cceba44f5521c58ef3"
+    },
+    "fqyzMapIcon25_an": {
+      "file": "original/fqyzMapIcon25_an.png",
+      "width": 157,
+      "height": 83,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.atlas",
+      "crop": {
+        "h": 83,
+        "idx": 0,
+        "w": 157,
+        "x": 821,
+        "y": 365
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 16936,
+      "sha256": "48124fada237acfdbca31073efd0f9a892d3da2dcb5c6ca51bbdefc842f90b10"
+    },
+    "fqyzMapIcon26": {
+      "file": "original/fqyzMapIcon26.png",
+      "width": 312,
+      "height": 187,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.atlas",
+      "crop": {
+        "h": 187,
+        "idx": 0,
+        "w": 312,
+        "x": 0,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 69079,
+      "sha256": "48c3ce768fb43d743fed4728480e5b57b5a0d1453878babc3a1d8dbba7fa5971"
+    },
+    "fqyzMapIcon26_an": {
+      "file": "original/fqyzMapIcon26_an.png",
+      "width": 312,
+      "height": 187,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.atlas",
+      "crop": {
+        "h": 187,
+        "idx": 0,
+        "w": 312,
+        "x": 0,
+        "y": 188
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 63715,
+      "sha256": "6b74525498fa8fc563c52d745baf6b3a11c138de43011b1e68638cd974617873"
+    },
+    "fqyzMapIcon31": {
+      "file": "original/fqyzMapIcon31.png",
+      "width": 231,
+      "height": 132,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.atlas",
+      "crop": {
+        "h": 132,
+        "idx": 0,
+        "w": 231,
+        "x": 0,
+        "y": 303
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 41353,
+      "sha256": "048350e5349b67d66c8eb0abfb2297d6e467f6ade261c15c54a18c91303f2031"
+    },
+    "fqyzMapIcon31_an": {
+      "file": "original/fqyzMapIcon31_an.png",
+      "width": 231,
+      "height": 132,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.atlas",
+      "crop": {
+        "h": 132,
+        "idx": 0,
+        "w": 231,
+        "x": 0,
+        "y": 436
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 38126,
+      "sha256": "735dfca29243b217656f3d15c6328bd0da37a4e93fcfab9f791154ff9b6f48f6"
+    },
+    "fqyzMapIcon32": {
+      "file": "original/fqyzMapIcon32.png",
+      "width": 170,
+      "height": 88,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.atlas",
+      "crop": {
+        "h": 88,
+        "idx": 0,
+        "w": 170,
+        "x": 232,
+        "y": 303
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 19704,
+      "sha256": "eaa6034c46119758d2f9fcc615fa0fb75b53294815538240eb297575d62cc90f"
+    },
+    "fqyzMapIcon32_an": {
+      "file": "original/fqyzMapIcon32_an.png",
+      "width": 170,
+      "height": 88,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.atlas",
+      "crop": {
+        "h": 88,
+        "idx": 0,
+        "w": 170,
+        "x": 403,
+        "y": 303
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 18260,
+      "sha256": "3e0871a758fb1debe14461388f6e3ae0aa1a2c933c44ce580e97462159fa3140"
+    },
+    "fqyzMapIcon33": {
+      "file": "original/fqyzMapIcon33.png",
+      "width": 145,
+      "height": 86,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.atlas",
+      "crop": {
+        "h": 86,
+        "idx": 0,
+        "w": 145,
+        "x": 232,
+        "y": 476
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 19709,
+      "sha256": "d71eadf2c083642491b5a32eea724ce37d42f433dceed9a29a5343edd0ca6eb2"
+    },
+    "fqyzMapIcon33_an": {
+      "file": "original/fqyzMapIcon33_an.png",
+      "width": 145,
+      "height": 86,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.atlas",
+      "crop": {
+        "h": 86,
+        "idx": 0,
+        "w": 145,
+        "x": 378,
+        "y": 476
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 18389,
+      "sha256": "413f4e1e35bb55edfd9ea54e5046c4b43e49f2df447562df407105cff6138052"
+    },
+    "fqyzMapIcon34": {
+      "file": "original/fqyzMapIcon34.png",
+      "width": 271,
+      "height": 158,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.atlas",
+      "crop": {
+        "h": 158,
+        "idx": 0,
+        "w": 271,
+        "x": 0,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 56689,
+      "sha256": "d9a68f308c98b09008607561684412922c05af89ce52903e364e6f98bd868b83"
+    },
+    "fqyzMapIcon34_an": {
+      "file": "original/fqyzMapIcon34_an.png",
+      "width": 271,
+      "height": 158,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.atlas",
+      "crop": {
+        "h": 158,
+        "idx": 0,
+        "w": 271,
+        "x": 272,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 52583,
+      "sha256": "76951d8a9ed2f5cb48da7c98cf7afec4b2f4629fb60781957969fdda213c7f59"
+    },
+    "fqyzMapIcon35": {
+      "file": "original/fqyzMapIcon35.png",
+      "width": 157,
+      "height": 83,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.atlas",
+      "crop": {
+        "h": 83,
+        "idx": 0,
+        "w": 157,
+        "x": 232,
+        "y": 392
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 18160,
+      "sha256": "8c7524837c60dc0b3e3260862ccfd9a534bd6400d140846a8b9d6d7607663a4f"
+    },
+    "fqyzMapIcon35_an": {
+      "file": "original/fqyzMapIcon35_an.png",
+      "width": 157,
+      "height": 83,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.atlas",
+      "crop": {
+        "h": 83,
+        "idx": 0,
+        "w": 157,
+        "x": 390,
+        "y": 392
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 16909,
+      "sha256": "c950354ff3232c44078abb63964398adb7fb87056d1124ebf3c206a00f9e2775"
+    },
+    "fqyzMapIcon36": {
+      "file": "original/fqyzMapIcon36.png",
+      "width": 235,
+      "height": 143,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.atlas",
+      "crop": {
+        "h": 143,
+        "idx": 0,
+        "w": 235,
+        "x": 0,
+        "y": 159
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 46121,
+      "sha256": "1d6447cf882aa2e3724a0692d16a55c8053f75889198c208bb93d8660dfc5481"
+    },
+    "fqyzMapIcon36_an": {
+      "file": "original/fqyzMapIcon36_an.png",
+      "width": 235,
+      "height": 143,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.atlas",
+      "crop": {
+        "h": 143,
+        "idx": 0,
+        "w": 235,
+        "x": 236,
+        "y": 159
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 42952,
+      "sha256": "3cbecbb6844cce6d6f37f8cda3b1a5f06c52f3291cc12a803c02a4ee7119e55b"
+    },
+    "fqyzMapIcon41": {
+      "file": "original/fqyzMapIcon41.png",
+      "width": 312,
+      "height": 192,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 192,
+        "idx": 0,
+        "w": 312,
+        "x": 0,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 70993,
+      "sha256": "071d7ed237227c6cba0f9ae7e2def248e5a440cf898b22b3367c970fee4b68c6"
+    },
+    "fqyzMapIcon41_an": {
+      "file": "original/fqyzMapIcon41_an.png",
+      "width": 312,
+      "height": 192,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 192,
+        "idx": 0,
+        "w": 312,
+        "x": 313,
+        "y": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 65728,
+      "sha256": "516f8e77642cdc668c3bfe1a0a313bda2d3a49b596fba540f2d3184888d6fc0f"
+    },
+    "fqyzMapIcon42": {
+      "file": "original/fqyzMapIcon42.png",
+      "width": 171,
+      "height": 87,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 87,
+        "idx": 0,
+        "w": 171,
+        "x": 582,
+        "y": 193
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 18374,
+      "sha256": "ab0b1e9c96f36bb0001d74a38b8fe49c12a8861b2f4963425b4bd74859ad1834"
+    },
+    "fqyzMapIcon42_an": {
+      "file": "original/fqyzMapIcon42_an.png",
+      "width": 171,
+      "height": 87,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 87,
+        "idx": 0,
+        "w": 171,
+        "x": 582,
+        "y": 281
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 17079,
+      "sha256": "e134989ef5fec45a4db56c11fa5fc481f709b6919321d0a6b6f7ef8027f1c108"
+    },
+    "fqyzMapIcon43": {
+      "file": "original/fqyzMapIcon43.png",
+      "width": 290,
+      "height": 191,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 191,
+        "idx": 0,
+        "w": 290,
+        "x": 0,
+        "y": 193
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 58149,
+      "sha256": "39227880b04498e883c3d1e67ff82566322f821d82ec40e27b93149374aa3f69"
+    },
+    "fqyzMapIcon43_an": {
+      "file": "original/fqyzMapIcon43_an.png",
+      "width": 290,
+      "height": 191,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 191,
+        "idx": 0,
+        "w": 290,
+        "x": 291,
+        "y": 193
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 53552,
+      "sha256": "8056e733b20aac83ffb4f7e8072d5fda7e8a27839a28e8bf2b4d6449065b2ddb"
+    },
+    "fqyzMapIcon44": {
+      "file": "original/fqyzMapIcon44.png",
+      "width": 157,
+      "height": 83,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 83,
+        "idx": 0,
+        "w": 157,
+        "x": 437,
+        "y": 528
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 17716,
+      "sha256": "37f35a7c072cef45bfda4ef2339b2616af92f1779913d70baa94684e213f5660"
+    },
+    "fqyzMapIcon44_an": {
+      "file": "original/fqyzMapIcon44_an.png",
+      "width": 157,
+      "height": 83,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 83,
+        "idx": 0,
+        "w": 157,
+        "x": 595,
+        "y": 528
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 16516,
+      "sha256": "4971d773ac2784d1809e2458b49b8498a25ecd2b2c2ed0921838c5b8ee3844b7"
+    },
+    "fqyzMapIcon45": {
+      "file": "original/fqyzMapIcon45.png",
+      "width": 161,
+      "height": 80,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 80,
+        "idx": 0,
+        "w": 161,
+        "x": 437,
+        "y": 612
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 16749,
+      "sha256": "070672135c62932f6cf892cc124ef3282bcda7709e4818262662cffdf81f2bc6"
+    },
+    "fqyzMapIcon45_an": {
+      "file": "original/fqyzMapIcon45_an.png",
+      "width": 161,
+      "height": 80,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 80,
+        "idx": 0,
+        "w": 161,
+        "x": 599,
+        "y": 612
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 15738,
+      "sha256": "8c35fe027363702637df3aeda260da09d4078ecc2bd584261c0e31c383bbfce4"
+    },
+    "fqyzMapIcon46": {
+      "file": "original/fqyzMapIcon46.png",
+      "width": 235,
+      "height": 142,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 142,
+        "idx": 0,
+        "w": 235,
+        "x": 272,
+        "y": 385
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 40927,
+      "sha256": "ef9a39da9502aaa1663b235cdf40d421df2f997769ad6d216a61c761b3ed32b3"
+    },
+    "fqyzMapIcon46_an": {
+      "file": "original/fqyzMapIcon46_an.png",
+      "width": 235,
+      "height": 142,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 142,
+        "idx": 0,
+        "w": 235,
+        "x": 508,
+        "y": 385
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 37806,
+      "sha256": "b6890ba2a8a507d856f3aea71534a16c0e408e8a386f6d3c7d0444b4681727fd"
+    },
+    "fqyzMapIcon47": {
+      "file": "original/fqyzMapIcon47.png",
+      "width": 271,
+      "height": 159,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 159,
+        "idx": 0,
+        "w": 271,
+        "x": 0,
+        "y": 385
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 53974,
+      "sha256": "472eded3ae9e8069eb41c7907e7b398ee43144dd537fb9d46dd48fbb2f3081dd"
+    },
+    "fqyzMapIcon47_an": {
+      "file": "original/fqyzMapIcon47_an.png",
+      "width": 271,
+      "height": 159,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 159,
+        "idx": 0,
+        "w": 271,
+        "x": 0,
+        "y": 545
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 49840,
+      "sha256": "9aca55baa5db4273ab6bdc382c45d30724368aad54954c6bafd9f360f751090c"
+    },
+    "fqyzMapIcon48": {
+      "file": "original/fqyzMapIcon48.png",
+      "width": 164,
+      "height": 87,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 87,
+        "idx": 0,
+        "w": 164,
+        "x": 272,
+        "y": 528
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 19754,
+      "sha256": "10e4cbd199a59b4778aab3e45388655c859214db83b496cfd6b9b53372208869"
+    },
+    "fqyzMapIcon48_an": {
+      "file": "original/fqyzMapIcon48_an.png",
+      "width": 164,
+      "height": 87,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "crop": {
+        "h": 87,
+        "idx": 0,
+        "w": 164,
+        "x": 272,
+        "y": 616
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "bytes": 18339,
+      "sha256": "93d0c17f462877999ef6ab9a116f8bbb99bbfdd3bacd1cb9f8894eb446fd942a"
+    },
+    "battle-skill-18301": {
+      "file": "original/battle-skill-18301.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18301.png",
+      "bytes": 18603,
+      "sha256": "726162f4e4d07dcf0214877c8fa655343ab509e97488218fbeb77e103223ccc0"
+    },
+    "battle-skill-18302": {
+      "file": "original/battle-skill-18302.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18302.png",
+      "bytes": 18349,
+      "sha256": "82427f73cca3b83b01bad919ce34c8ab87b05475e76d76c919d80d0231fe854f"
+    },
+    "battle-skill-18303": {
+      "file": "original/battle-skill-18303.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18303.png",
+      "bytes": 20490,
+      "sha256": "073430bc5a837e2f3abe022307edcb36379d7c4394a1fae417fb29e6b7ce119b"
+    },
+    "battle-skill-18304": {
+      "file": "original/battle-skill-18304.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18304.png",
+      "bytes": 20080,
+      "sha256": "d4d5aff80c7aff7e421c71305d0f30e22830ee859d54d31be755bfb5fd409f78"
+    },
+    "battle-skill-18305": {
+      "file": "original/battle-skill-18305.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18305.png",
+      "bytes": 17167,
+      "sha256": "894ce78fd0b984fa8f468091fa572167bcd2e518a93e63d2760998dabf3f57e7"
+    },
+    "battle-skill-18306": {
+      "file": "original/battle-skill-18306.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18306.png",
+      "bytes": 21539,
+      "sha256": "1698c626e4a422d46180a1d3238fe23e97a3d34d2c65ee68e736fbd9597a29e5"
+    },
+    "battle-skill-18307": {
+      "file": "original/battle-skill-18307.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18307.png",
+      "bytes": 17790,
+      "sha256": "798b16f2957ca6423ebf763edce2425ac9b779133c87659ac645f8e02030c220"
+    },
+    "battle-skill-18308": {
+      "file": "original/battle-skill-18308.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18308.png",
+      "bytes": 19521,
+      "sha256": "dfacad531332bab0041b4ae49a62157ea76e2551553f3143ba5e123b1d93e8ae"
+    },
+    "battle-skill-18309": {
+      "file": "original/battle-skill-18309.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18309.png",
+      "bytes": 19105,
+      "sha256": "21bf24e3188b71d9b050e6d10a050805e003a23271dbed70038db3cbbc62b376"
+    },
+    "battle-skill-18310": {
+      "file": "original/battle-skill-18310.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18310.png",
+      "bytes": 17029,
+      "sha256": "a03f4d1d7108003710ad91ea6adec5a332da30347c5ca8d2389115303597d8e2"
+    },
+    "battle-skill-18311": {
+      "file": "original/battle-skill-18311.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18311.png",
+      "bytes": 21168,
+      "sha256": "d57b980a0d16379dd2297bbcdc2ec4abb64c8d4a5841e735de46b3175db93cc6"
+    },
+    "battle-skill-18312": {
+      "file": "original/battle-skill-18312.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18312.png",
+      "bytes": 21200,
+      "sha256": "6c54ccaff7ff91778804857c323964259febb40927e82bba16d5f201cdc8bdd2"
+    },
+    "battle-skill-18313": {
+      "file": "original/battle-skill-18313.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18313.png",
+      "bytes": 18326,
+      "sha256": "a49d33d72106d1c4b434233d7f8b4a3e23a4eb8f9995d738b50f116c4ddf07b9"
+    },
+    "battle-skill-18314": {
+      "file": "original/battle-skill-18314.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18314.png",
+      "bytes": 20531,
+      "sha256": "8b5edb8cf8e4b263962b7b21ef6c98ee8fe59310043db0da8a9baa2aef00d41f"
+    },
+    "battle-skill-18315": {
+      "file": "original/battle-skill-18315.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18315.png",
+      "bytes": 17940,
+      "sha256": "10d3511d595dd775a486b5d38f1aacfebf81c2a8ce115a0ba9ab714af1111655"
+    },
+    "battle-skill-18316": {
+      "file": "original/battle-skill-18316.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18316.png",
+      "bytes": 20311,
+      "sha256": "63c97b4ebf055ec3186967a877dcb0db5ebb0494c2be2f57a2054ba20d830254"
+    },
+    "battle-skill-18317": {
+      "file": "original/battle-skill-18317.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18317.png",
+      "bytes": 16697,
+      "sha256": "34e0b559713b9d735eb5f52c6460a95df9369cdbf036ad94bb27d82dfa54b77a"
+    },
+    "battle-skill-18318": {
+      "file": "original/battle-skill-18318.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18318.png",
+      "bytes": 18565,
+      "sha256": "b4fb95151ff5d646b82c272dace9c011d6942d608fa09c7fde7f12cc1fa20b3c"
+    },
+    "battle-skill-18319": {
+      "file": "original/battle-skill-18319.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18319.png",
+      "bytes": 19028,
+      "sha256": "6ed35be2900afeb3564cf3057040dde9cfd44cfe76080f8529c630bf9311808f"
+    },
+    "battle-skill-18320": {
+      "file": "original/battle-skill-18320.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18320.png",
+      "bytes": 19416,
+      "sha256": "a4ecc7cd796356f7511a168d9fbbe46e6e1314f7784c27dbd763883e86b0f81a"
+    },
+    "battle-skill-18321": {
+      "file": "original/battle-skill-18321.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18321.png",
+      "bytes": 19576,
+      "sha256": "73f4b006a6708c82cefd672c3ca2e3703facb6eb90a9c404bcca47bd3a62f62c"
+    },
+    "battle-skill-18322": {
+      "file": "original/battle-skill-18322.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18322.png",
+      "bytes": 21107,
+      "sha256": "e308d8052369d2608e97e9a86b86ff0db1f1bc5e6c5a3c65b8d3045cfb8ad5b0"
+    },
+    "battle-skill-18401": {
+      "file": "original/battle-skill-18401.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18401.png",
+      "bytes": 18563,
+      "sha256": "201f34b5e11829a0a478fd49841c47b0270576548380b93768f8d70b263e91de"
+    },
+    "battle-skill-18402": {
+      "file": "original/battle-skill-18402.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18402.png",
+      "bytes": 18960,
+      "sha256": "047cb3d6e12fc6dcf90a871dfaef5897bf1d9f19ec4bd53205f607cd79edd113"
+    },
+    "battle-skill-18403": {
+      "file": "original/battle-skill-18403.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18403.png",
+      "bytes": 19951,
+      "sha256": "41c00e6e7a9f2693c28a6d85cc6a35178da4ac1fda39ce75c5623ce27eaf1770"
+    },
+    "battle-skill-18404": {
+      "file": "original/battle-skill-18404.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18404.png",
+      "bytes": 21417,
+      "sha256": "16b2c9667f6d0f63c40b3b169597b28ed1b0de6c90823b120c143295f6d0978e"
+    },
+    "battle-skill-18405": {
+      "file": "original/battle-skill-18405.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18405.png",
+      "bytes": 18431,
+      "sha256": "015da45105bd1e5000faa131b5ac806e96ebd17e53d441c61f33d502b6fb64a3"
+    },
+    "battle-skill-18406": {
+      "file": "original/battle-skill-18406.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18406.png",
+      "bytes": 19366,
+      "sha256": "c5917bc740951236c6abfddb57966aa1f11a3714504875609549a2e6f0e5266d"
+    },
+    "battle-skill-18407": {
+      "file": "original/battle-skill-18407.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18407.png",
+      "bytes": 20230,
+      "sha256": "326a832ff32fe7124e20d94b6dd04773ce0e6378a9788ecc2e97f703cdba3684"
+    },
+    "battle-skill-18408": {
+      "file": "original/battle-skill-18408.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18408.png",
+      "bytes": 18113,
+      "sha256": "e0ed233b4971d116e170ee3e9599725ca10ba40796fbfb9e1bc53922ea88a9db"
+    },
+    "battle-skill-18409": {
+      "file": "original/battle-skill-18409.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18409.png",
+      "bytes": 15847,
+      "sha256": "372e4992b48d543b5a173b443d89e023160f741874050b4dc214f8866dc639c2"
+    },
+    "battle-skill-18410": {
+      "file": "original/battle-skill-18410.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18410.png",
+      "bytes": 19781,
+      "sha256": "e7827b8db1c146bb95ef636164375215cefeb0e8c78858e1815ce1e0d1de83f4"
+    },
+    "battle-skill-18411": {
+      "file": "original/battle-skill-18411.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18411.png",
+      "bytes": 17475,
+      "sha256": "c1b3fde68f3353061706bc7e28ef75085543e57b8946bc6280a191e4fe52a0e4"
+    },
+    "battle-skill-18412": {
+      "file": "original/battle-skill-18412.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18412.png",
+      "bytes": 21176,
+      "sha256": "92ea52c3f3bef635ade2d390044384eba8316da8298eebadfb0cef66e28972ef"
+    },
+    "battle-skill-18413": {
+      "file": "original/battle-skill-18413.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18413.png",
+      "bytes": 19776,
+      "sha256": "d7b07669374d57b1a353887f4ef94026799b0dd7432dc57c72eac2c988bb0eeb"
+    },
+    "battle-skill-18414": {
+      "file": "original/battle-skill-18414.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18414.png",
+      "bytes": 20477,
+      "sha256": "dab825a57a84313012966068f7b4eb28d0d7e2c5e7eea24b2c70d93c7020795d"
+    },
+    "battle-skill-18415": {
+      "file": "original/battle-skill-18415.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18415.png",
+      "bytes": 17602,
+      "sha256": "5235cac12af3c80aad51434cccb33b4f2f32abc5ffe0c167a9001844e1ed4051"
+    },
+    "battle-skill-18416": {
+      "file": "original/battle-skill-18416.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18416.png",
+      "bytes": 21151,
+      "sha256": "63bf36b7de11988123a3776df7d8929ff009d5c90eb4f34d0f3a829ffe681b49"
+    },
+    "battle-skill-18501": {
+      "file": "original/battle-skill-18501.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18501.png",
+      "bytes": 19779,
+      "sha256": "6aa19d63ef640f260068bb291df977406f78c20630181ecade443d2b3ac59eb4"
+    },
+    "battle-skill-18502": {
+      "file": "original/battle-skill-18502.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18502.png",
+      "bytes": 18436,
+      "sha256": "49b7f7c02532f4c6d1c659eafd3501c4aa7afda7b444592e2faa1415fa16c7a2"
+    },
+    "battle-skill-18503": {
+      "file": "original/battle-skill-18503.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18503.png",
+      "bytes": 17068,
+      "sha256": "dc5e70df225da1a4e7fc8b84f0ce9979b9d190ce7818e78c0be2dd1d3ccee423"
+    },
+    "battle-skill-18504": {
+      "file": "original/battle-skill-18504.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18504.png",
+      "bytes": 17170,
+      "sha256": "b74c66d5470bd00bd9208727fb84b7f894018f66ae1599555716eafb4f874758"
+    },
+    "battle-skill-18505": {
+      "file": "original/battle-skill-18505.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18505.png",
+      "bytes": 19387,
+      "sha256": "d63d893935f5c41fcb1fdebdfd94cc910215e0d543764bbd2c811e7081b9ebc6"
+    },
+    "battle-skill-18506": {
+      "file": "original/battle-skill-18506.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18506.png",
+      "bytes": 18719,
+      "sha256": "a5d4e240a6934869b101468c4c6dc5413b3ce94ab09ee56c93aa6ceba0bb886d"
+    },
+    "battle-skill-18514": {
+      "file": "original/battle-skill-18514.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18514.png",
+      "bytes": 19819,
+      "sha256": "f13e6980262f09f5932efa40d56309ef153c7e281bd159d68e30967edc6392e8"
+    },
+    "battle-skill-18515": {
+      "file": "original/battle-skill-18515.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18515.png",
+      "bytes": 20163,
+      "sha256": "f75cad745e58bfe100b220634aaa8569ee6ef23495f2c26351ed06f60d4e5c1d"
+    },
+    "battle-skill-18509": {
+      "file": "original/battle-skill-18509.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18509.png",
+      "bytes": 20288,
+      "sha256": "541eaf38e1faf61c084c5e5fa329d09cc7aecaf99dce1eb57149be25e7bbdeef"
+    },
+    "battle-skill-18510": {
+      "file": "original/battle-skill-18510.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18510.png",
+      "bytes": 19246,
+      "sha256": "5ebbc169736a7bc345e33692966f16a1038fcb37e8d7e9fe91d738c077435ac1"
+    },
+    "battle-skill-18511": {
+      "file": "original/battle-skill-18511.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18511.png",
+      "bytes": 21470,
+      "sha256": "a3e2e6687dd5d15526470df61a0f12e3061736a38d6c5c0b751c224a1458b8d4"
+    },
+    "battle-skill-18512": {
+      "file": "original/battle-skill-18512.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18512.png",
+      "bytes": 15456,
+      "sha256": "bb2b080d7669e445b035efd03cf2e92ce26c0ac8ba06ef1173b9924ce221b9da"
+    },
+    "battle-skill-18513": {
+      "file": "original/battle-skill-18513.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18513.png",
+      "bytes": 20530,
+      "sha256": "aadc1b5e935f42cec05b1f6a0ac8c99561b56b78d2748feede864633ced09b37"
+    },
+    "battle-skill-18507": {
+      "file": "original/battle-skill-18507.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18507.png",
+      "bytes": 18890,
+      "sha256": "aa5f42b9c451b3f8bdaf9cafaec1e2af413fdfcd8773ae98490a3a2ac67c9300"
+    },
+    "battle-skill-18508": {
+      "file": "original/battle-skill-18508.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18508.png",
+      "bytes": 20165,
+      "sha256": "e357f5baa73e631484109ab64bfa758ca1797b80a66adee6a9343cf21ef24298"
+    },
+    "battle-skill-18516": {
+      "file": "original/battle-skill-18516.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18516.png",
+      "bytes": 19096,
+      "sha256": "c67a1af7126dd5d118d1b3a133771548d6fa33d11537607038e3e190a9438cf6"
+    },
+    "battle-skill-18609": {
+      "file": "original/battle-skill-18609.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18609.png",
+      "bytes": 19654,
+      "sha256": "27345139203235a29e6d24360f2b116f93cb22381d312f18596bb5b00a911949"
+    },
+    "battle-skill-18602": {
+      "file": "original/battle-skill-18602.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18602.png",
+      "bytes": 19359,
+      "sha256": "4eb1f1641a6ab4478dcfe72c2c2013a97098909f76f2ef1bcaa6d413dc050e99"
+    },
+    "battle-skill-18603": {
+      "file": "original/battle-skill-18603.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18603.png",
+      "bytes": 18731,
+      "sha256": "4ed7c3a9d966b0571e0e895d7e8f7147ef57498892ee36a932b27a6478684870"
+    },
+    "battle-skill-18604": {
+      "file": "original/battle-skill-18604.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18604.png",
+      "bytes": 21131,
+      "sha256": "13f3ef113d45113477d53982ac3a29d7785486872b7ec51b16d9da197a250fac"
+    },
+    "battle-skill-18605": {
+      "file": "original/battle-skill-18605.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18605.png",
+      "bytes": 19132,
+      "sha256": "ba87eb59718aa17c238dbdc2b39e56d8406f7f15fb51b1523e169a708a25bf71"
+    },
+    "battle-skill-18611": {
+      "file": "original/battle-skill-18611.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18611.png",
+      "bytes": 20519,
+      "sha256": "6c2e83287b464609f1bba71e9ca0c523f93184c88719d71108d27ca72af3d6b8"
+    },
+    "battle-skill-18607": {
+      "file": "original/battle-skill-18607.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18607.png",
+      "bytes": 19074,
+      "sha256": "c64ffdb73eff610663ff303202e3c5b040ae731b62b1df74e85d1cc692ce4349"
+    },
+    "battle-skill-18608": {
+      "file": "original/battle-skill-18608.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18608.png",
+      "bytes": 17694,
+      "sha256": "3a3bb361bb1d833bfb5a21dfeeb6a4efbd0be6c3ba6aff92cc1be31abfe61f5d"
+    },
+    "battle-skill-18601": {
+      "file": "original/battle-skill-18601.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18601.png",
+      "bytes": 20281,
+      "sha256": "585d6b2bc779a3418ea54a6499fca97ae5fa9b4e36db35dbbed579f74d3f04fe"
+    },
+    "battle-skill-18610": {
+      "file": "original/battle-skill-18610.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18610.png",
+      "bytes": 20403,
+      "sha256": "55c19f46fa8dc3c5f8a08ea2bbd3139fc24cdb0cd0d1aa68e08f13a080edb378"
+    },
+    "battle-skill-18606": {
+      "file": "original/battle-skill-18606.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18606.png",
+      "bytes": 22895,
+      "sha256": "3999c589b84754235394ed2e2fd3cf711e991326919943d134c0f8c566d24f57"
+    },
+    "battle-skill-18612": {
+      "file": "original/battle-skill-18612.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18612.png",
+      "bytes": 21834,
+      "sha256": "eb77a7c0ecd4a2855a111b50588827e5c2b7cab609a842920fae39499cb53abd"
+    },
+    "battle-skill-18613": {
+      "file": "original/battle-skill-18613.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18613.png",
+      "bytes": 15521,
+      "sha256": "422c43ae749a1cd290e5e6822082f4885c50645928d9fcb951783b4fd1fa2112"
+    },
+    "battle-skill-18614": {
+      "file": "original/battle-skill-18614.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18614.png",
+      "bytes": 17932,
+      "sha256": "cba4fe69ecc814b60eb7398677964a5aded31993d2809f8f913fbb97d7a34536"
+    },
+    "battle-skill-18615": {
+      "file": "original/battle-skill-18615.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18615.png",
+      "bytes": 16578,
+      "sha256": "3247d72cb6defc752c54c7d5fa42fc3285e0f55e152493d7137a9f588548f9a4"
+    },
+    "battle-skill-18616": {
+      "file": "original/battle-skill-18616.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18616.png",
+      "bytes": 18509,
+      "sha256": "c767eb0fb7b0d507109d84aabea2daf83d5a3c3daa555a16ad5edaca21dfae0d"
+    },
+    "battle-skill-18712": {
+      "file": "original/battle-skill-18712.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18712.png",
+      "bytes": 20430,
+      "sha256": "f99deb722c863883bbe7a4aca57727df439e64c4fa47a2fd0a9850defa4c7524"
+    },
+    "battle-skill-18713": {
+      "file": "original/battle-skill-18713.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18713.png",
+      "bytes": 19973,
+      "sha256": "c1192a8520af1e4a2bc8b9623577e7168ce40c1e7a95766d4167fb868c072334"
+    },
+    "battle-skill-18703": {
+      "file": "original/battle-skill-18703.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18703.png",
+      "bytes": 19768,
+      "sha256": "9a9db133b8913f97e282474ab42f38038f4a01bdfb19c345e8ab2dc94936e6de"
+    },
+    "battle-skill-18704": {
+      "file": "original/battle-skill-18704.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18704.png",
+      "bytes": 21736,
+      "sha256": "f368e735dd3dd582fd88d82646019489bfcfbd5bbf1429ff1e550f4687f860cf"
+    },
+    "battle-skill-18705": {
+      "file": "original/battle-skill-18705.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18705.png",
+      "bytes": 19988,
+      "sha256": "316ad50ecb881d812662bd17a5477b7aa75dd52189bd31dee0db93cc20c92c3d"
+    },
+    "battle-skill-18706": {
+      "file": "original/battle-skill-18706.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18706.png",
+      "bytes": 21860,
+      "sha256": "27e81ae3dceb98189f18e869d23ac887bd1b6d43e71f643d1ed113c04a4fb77f"
+    },
+    "battle-skill-18707": {
+      "file": "original/battle-skill-18707.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18707.png",
+      "bytes": 17626,
+      "sha256": "597d9a48ca8720320d35378eb9004f70b10f78b3f5ca28de98a453ecc7af2589"
+    },
+    "battle-skill-18708": {
+      "file": "original/battle-skill-18708.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18708.png",
+      "bytes": 18534,
+      "sha256": "0ef42d27f54c26adb160ef561f82514d3025236a5a66175bc09113a76fe8477c"
+    },
+    "battle-skill-18709": {
+      "file": "original/battle-skill-18709.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18709.png",
+      "bytes": 20030,
+      "sha256": "3681c3373aad104a18b0a9e426b3ffc27b1494e34c5e1c6759178c58fb9e2bfb"
+    },
+    "battle-skill-18717": {
+      "file": "original/battle-skill-18717.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18717.png",
+      "bytes": 19566,
+      "sha256": "b237b1f2ffcd8f43e1a2efbde6399b3813a01ba04c83109d4b1a5f92ea84fd30"
+    },
+    "battle-skill-18711": {
+      "file": "original/battle-skill-18711.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18711.png",
+      "bytes": 20036,
+      "sha256": "845897a816c131fd9385efdccce333ba0a584c6733b6d893074e2cabe8967fea"
+    },
+    "battle-skill-18701": {
+      "file": "original/battle-skill-18701.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18701.png",
+      "bytes": 19083,
+      "sha256": "e7b92fb47394cea5ed9d7ab1e904a2273c53cced4fb9b297e3593a23851870cc"
+    },
+    "battle-skill-18702": {
+      "file": "original/battle-skill-18702.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18702.png",
+      "bytes": 18230,
+      "sha256": "5674a61875887b7c91a4bbde9459276747753b1f41d69cd1f297a5c031cc42df"
+    },
+    "battle-skill-18714": {
+      "file": "original/battle-skill-18714.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18714.png",
+      "bytes": 19441,
+      "sha256": "f8266a479cbad3bf34a9ec7a1f805083a4b0e2df06a62b8c96be067916691c28"
+    },
+    "battle-skill-18715": {
+      "file": "original/battle-skill-18715.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18715.png",
+      "bytes": 19644,
+      "sha256": "62b9cb4d6b802becfcc07bd4aa742065d117af4d55675ad4ad0800ffec0e5e84"
+    },
+    "battle-skill-18716": {
+      "file": "original/battle-skill-18716.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18716.png",
+      "bytes": 19955,
+      "sha256": "dcea8db013ee0c7c372ab43dc42fc8cdec4ab7562d7cd5b4527ab0ee01b504b9"
+    },
+    "battle-skill-18710": {
+      "file": "original/battle-skill-18710.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18710.png",
+      "bytes": 19593,
+      "sha256": "564d2da936a2065df33642eb00d7529dcb83c5904c849edb4419e31da9256614"
+    },
+    "battle-skill-18718": {
+      "file": "original/battle-skill-18718.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18718.png",
+      "bytes": 21043,
+      "sha256": "9fca47330176bbfe3f16b47a3e069b47b07292a2977d2887b54ff7053830a87b"
+    },
+    "battle-skill-18719": {
+      "file": "original/battle-skill-18719.png",
+      "width": 100,
+      "height": 100,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18719.png",
+      "bytes": 23827,
+      "sha256": "efca84c290aaa0a3c990bb9ca815b8769212cda20e9bbefa9b2109eeb3c3c16d"
+    },
+    "copper": {
+      "file": "original/copper.png",
+      "width": 140,
+      "height": 140,
+      "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/item/140x140/710316.png",
+      "bytes": 31266,
+      "sha256": "36575ad9623a58fa06e7ec82d3990f16a3de5f81bb88c109186da25ebb4beae1"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.atlas",
+      "bytes": 109135,
+      "sha256": "5d02b3520f518beaeedd7e9ec965eab1e65acda2f715c0fca9c9f7e9c8d34b8f"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/cards/normal/card.png",
+      "bytes": 4447777,
+      "sha256": "16e7509e46588c47ea0f11e615db04627abe9a9077f7f7e0b50f20aa6cf4b49d"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/newStyleWindow/newStyleGameOverBg.png",
+      "bytes": 557320,
+      "sha256": "855385359f14bec1da5a8c798a903618919dcca1b205a1442deaf176502b273d"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/newStyleBaseUI/newStyleBaseUI.atlas",
+      "bytes": 183395,
+      "sha256": "3d67fed37ef0499fa061335bb464329a0da01efc50ed2e50559afb90f0e945eb"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/newStyleBaseUI/newStyleBaseUI.png",
+      "bytes": 2672334,
+      "sha256": "ac32426f861ac7d0356fb4f290a4046a73fb6af7926b4635d857502f8d87ee3e"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarketBg.png",
+      "bytes": 1103060,
+      "sha256": "138f9e6c8ce947452d4365de8001defa9833d43adf74fa96b19ee57a899f0ed8"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarket.atlas",
+      "bytes": 8928,
+      "sha256": "0b341ceb73739eb0e0de290159ca3d8b9e0b924f2cb498f34fe47e776de3d50d"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMarket.png",
+      "bytes": 1325799,
+      "sha256": "bc24cf7c0b0d31efdec9c309787465ec88afefb377c716a953bde43d1372729b"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzHall.atlas",
+      "bytes": 9324,
+      "sha256": "925d7d1221018a951c7e3cb5c394caa1f31044334dada769c8eb734414491db3"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzHall.png",
+      "bytes": 280948,
+      "sha256": "1ea80b86f92378c6e130a66efee47103fe31f975353c8bd435225e4c113247fd"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzSelectGeneral.atlas",
+      "bytes": 3926,
+      "sha256": "be695734ad7618e00d1fdd5c934e1a29a6c35fb2146ebfbac757ead557195460"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzSelectGeneral.png",
+      "bytes": 166121,
+      "sha256": "34ca7f53fa134eba8398ad74be494264c209b292ce13e93ba5b934467b37f1a3"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzRewardsBg.png",
+      "bytes": 1139025,
+      "sha256": "e235596a269435573328de19a27e44fd323eb7d0b2431fb44c8fb3b8eaeadd61"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzBase.atlas",
+      "bytes": 20101,
+      "sha256": "eeaf23eb92d24a43a06465a05bcb45f1d52c93bc848b06dafbad876b0dd4990b"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzBase.png",
+      "bytes": 214366,
+      "sha256": "766e32b07b7f313f9066dab04570e52d1ed5a6891e8264d91eba336d89b71ecc"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMap.atlas",
+      "bytes": 8855,
+      "sha256": "faf42da6eb5aff890eeecb923c0bd5f477a76f07346fa40499dc2111ba9b69b4"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMap.png",
+      "bytes": 266469,
+      "sha256": "cf08971ad1f7f21a45f0b359a4a90b6b3a576556108875554a67db323ecaca0c"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fuqinyizhouMapBottomBg.png",
+      "bytes": 375055,
+      "sha256": "37710be6d8513ffda570d6244e437709f359af913f4d5fd519ea82f7d49c5988"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzDifferentSelect.atlas",
+      "bytes": 4410,
+      "sha256": "c921f9d3f78aaa8c96103e153710aa500bdc56374fd761547aba365a6c0058fd"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzDifferentSelect.png",
+      "bytes": 737707,
+      "sha256": "3ad0ce0414419a0da603bef109fb35ae69c179df281de25ded0c24f8c094f4e3"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzArsenal.atlas",
+      "bytes": 15597,
+      "sha256": "c64d8f0c98491138776992e2f5607adff83e2e635d32e234c81024b552ff9e8b"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzArsenal.png",
+      "bytes": 306059,
+      "sha256": "8af0487fb0eedd366588b2ca657914b8c869bc41e8745024538a773e9eff2ac7"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzArsenalBg.png",
+      "bytes": 1256938,
+      "sha256": "d6bf44fc182901533f13ace926bc41386774692e9c8535d5b506813bd6c02473"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzStageDetailBg0.png",
+      "bytes": 489742,
+      "sha256": "f056c1a681e47754fbd2619575cf0159277dd2b34c1bfd7e3a555a552ee69e6f"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzStageDetailBg1.png",
+      "bytes": 468941,
+      "sha256": "86d766838f63d836cc86e8e7204d9d3b230d83e14e43af2aded34c1771a3a445"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fuqinyizhouMap1.png",
+      "bytes": 1983658,
+      "sha256": "8142debd21bcabad78dc0bfe1ad2a53c7787c6e5b3a9f321af3748bfc73310dd"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fuqinyizhouMap2.png",
+      "bytes": 1872187,
+      "sha256": "f212fc8df9ea28b28e806201e1057a55c4bd33f5339da14210437854b34ec239"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fuqinyizhouMap3.png",
+      "bytes": 1800182,
+      "sha256": "bc95da07332503275dcf7fac223261da4012fdbecb6a49eb8d7d45d64e03f490"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fuqinyizhouMap4.png",
+      "bytes": 1942841,
+      "sha256": "95f78a8a4dc6fd7941dfd71cbdc6efbaedf3fbde4ce6949e5b572a85f6e97687"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fuqinyizhouHallBg.png",
+      "bytes": 2243836,
+      "sha256": "a9db2223b92dd4ca23691f798ed421b94f6c6f9e449fc0932fa3f71888721bfb"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzResult.atlas",
+      "bytes": 2628,
+      "sha256": "a5d2445a239d11fea9ff4c41590eed536b74fae1ba9941b691fa99ed95e512d6"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzResult.png",
+      "bytes": 228858,
+      "sha256": "da4eff3b950eab41da4c2566fe3aa0774f71574896b68f41da894b5e2355b14b"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzEventSelect.atlas",
+      "bytes": 1830,
+      "sha256": "e198e38081cb6d4408add2b22176bba9c65e1aaff996443746482b487e7a6f41"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzEventSelect.png",
+      "bytes": 396766,
+      "sha256": "9a29cbff06c1ce92841052872aef805a627c7d04bb70b08729d92653a61ae976"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.atlas",
+      "bytes": 5939,
+      "sha256": "643be04e9f7dc2523683f646eae2fa5ccdbbf2aeb1dab6582253988a86d288cc"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon1.png",
+      "bytes": 408270,
+      "sha256": "395a728fac8d7d785a873a9c5d5e5576c1789964d76402518eba6d2faee4cf1f"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.atlas",
+      "bytes": 5115,
+      "sha256": "6f89d581cb74d632cdfce7a0338a91637320e3cda385f8cb8f7909943f324ce0"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon2.png",
+      "bytes": 519993,
+      "sha256": "53279528f3d99b3d60a06331d9edca48cac72b5768161b1a89e39d8cf7dec756"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.atlas",
+      "bytes": 5111,
+      "sha256": "efb28b16aa474c6f1be1f24638f31b0065d4c0c72441af9705b836d6b81be36f"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon3.png",
+      "bytes": 378428,
+      "sha256": "ceaa16383658325896df1a9e2b3628c78f255fc6945b8ea4bc5646d2842ca8be"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.atlas",
+      "bytes": 6773,
+      "sha256": "f1609d3132f3d2ed9c2f8b69863be45b267d5b13e384c376f050e0ce8b94c38d"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMapIcon4.png",
+      "bytes": 552526,
+      "sha256": "cb8a9e7827c9492209474164aa738dd96ed9aae7a501d53ff2f3be89911f3242"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18301.png",
+      "bytes": 21697,
+      "sha256": "24e614997ab2975157743727965d03343100e9585df561395a5e098b88a6ccd1"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18302.png",
+      "bytes": 21282,
+      "sha256": "b63cbea4c543f3c171c1ad321486e58c607b3c7d125bd2e4aabfbba1946d79fc"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18303.png",
+      "bytes": 24042,
+      "sha256": "fc3f92efbd0411e5581b9bf1435f73e557d2366c9189556783f2872e0eec83ba"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18304.png",
+      "bytes": 23284,
+      "sha256": "cde5319744a4b89d9a6acca83f2c870d7303b522b8215aae9fd5bbb504a21a2a"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18305.png",
+      "bytes": 20153,
+      "sha256": "bb516da069b82bf6d7756c9dd704bcef65cd7ccc763f1d02d375db68567f7821"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18306.png",
+      "bytes": 25032,
+      "sha256": "641ced1724ce77e461c05173287df1992174ce41daad96f6ad67741a597b759d"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18307.png",
+      "bytes": 21231,
+      "sha256": "6d4ee28dbcb4923a5cafacaac4433ccb47b8dcd05e616dc8b838946b8e6c244c"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18308.png",
+      "bytes": 22863,
+      "sha256": "332bd08061df2bd8d57785f0ca3a36504a05f33497020dbc2f80df0f6fb70adf"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18309.png",
+      "bytes": 22398,
+      "sha256": "b5c7db12a3903627be857ec96aa318c7bc0e15af7258bdb2625f11702789019c"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18310.png",
+      "bytes": 20382,
+      "sha256": "d5adb5e72058febb96e6edf361fbd4b29cbad7f1f45c4ea2dd2eebb000ca1047"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18311.png",
+      "bytes": 24568,
+      "sha256": "4994f938aaf9ec80572dc10e9775e728213083a4366c6e2807b2597fe4c6117f"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18312.png",
+      "bytes": 24266,
+      "sha256": "beb1280a74fc5fcdd23742f05cf3adb74adb4c70b2a9ed29885c0445b86a71eb"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18313.png",
+      "bytes": 21661,
+      "sha256": "e7a757c25776bad1bafae5c503617ce4820ab15da6f9748050f7685fd3fcc4ac"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18314.png",
+      "bytes": 23840,
+      "sha256": "ea2fc09fa29bb5cde1b137a412d51436065c0c1f7d56a10b2f8ace8d5c0d583e"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18315.png",
+      "bytes": 21020,
+      "sha256": "f62e6c58308cdbd2734d0d4fff7465c7f5d4076bf8f76db2a23842d5c4777bfa"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18316.png",
+      "bytes": 23579,
+      "sha256": "d1b0a4a5f98cb950840da8659cdf544c46b71d49a7d215d4e1311e9b3eed9a91"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18317.png",
+      "bytes": 19546,
+      "sha256": "8bb8b16d91a1309a1f97b0864be0c802e4fc8a1ecd35b20d669d4c797dbd9bbb"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18318.png",
+      "bytes": 21892,
+      "sha256": "1207495a69ffea4bb69e4954f6a1406a92b5e33899dda906dd7f44a28776cff6"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18319.png",
+      "bytes": 22138,
+      "sha256": "a1d1ed60efc9b724df56453b6b9f18b0b66d881b9aa5af0d8bbb581001a19356"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18320.png",
+      "bytes": 22709,
+      "sha256": "cf96fc4af229666c6624d25d5640ac6d80b0e3d8eca6abc99b1fa6c693bc67e0"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18321.png",
+      "bytes": 22506,
+      "sha256": "9de3c50cc244e0a82a5a439a15cb0be0c607b4b4954529e78d688cb7df537ab3"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18322.png",
+      "bytes": 24616,
+      "sha256": "3c6ca538ce2becc938e57f9fe6993d4299d260aca10d2d4a9dde7807c0c0aafe"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18401.png",
+      "bytes": 21446,
+      "sha256": "e391ea016ad6bc35b7ba4923a814ad0d3ca7b2db5f197e68c003c619760fd4bd"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18402.png",
+      "bytes": 21187,
+      "sha256": "b237bedcae1e12fb16ce14f4ccc44087181b30d7dd4dbf9fb1c7010a37b93723"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18403.png",
+      "bytes": 22669,
+      "sha256": "34b6a2bb399d31f23bd9d49acf83cfb3fb4c6ab5c328d85db520ebcca1151da8"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18404.png",
+      "bytes": 24085,
+      "sha256": "126a548724e09addd16518b0e09479204b727aca54e9b2d0924b830928b0d741"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18405.png",
+      "bytes": 21181,
+      "sha256": "cc40c1a9291589cf5edf3064789632c3893a33382cb8bac2c83d65a3aee3b790"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18406.png",
+      "bytes": 22030,
+      "sha256": "4e7a6f710fb182bdb2447d035a8f951d24c89ce0bd77031680612dcab8a88705"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18407.png",
+      "bytes": 23203,
+      "sha256": "6f64f5862159dc5ae13e2501a8213c1484fe0fc1c6c3a7d930ddc955cc82d3e6"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18408.png",
+      "bytes": 21149,
+      "sha256": "4a8f0e4ebfac9fbc81f3d78282dc686afa39431e9147bbb73e762f1d2d83927a"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18409.png",
+      "bytes": 18500,
+      "sha256": "184acdae5370cdec9d8cd17206b6d18283125040c00cae0a51ddf951a0edd092"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18410.png",
+      "bytes": 22615,
+      "sha256": "ac7e4c78c41b60522e9d78077c802729eb4efffc39e87531b4f768fc0e99c3e2"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18411.png",
+      "bytes": 20157,
+      "sha256": "ae682ad2e74a4bf84465131404881211b9d7dfc9040272b8e7babab36072a94a"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18412.png",
+      "bytes": 23679,
+      "sha256": "c41f120ec12ca0fa7b7e1d4607278e6ee5411453bb5d43a0bc5ad38d9e5ec40a"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18413.png",
+      "bytes": 22473,
+      "sha256": "3536e7b1914b6b544a9d3adebabc831c7ce82e6fcf4db8ff24b51599e776adda"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18414.png",
+      "bytes": 23117,
+      "sha256": "72a9411eb2313036011c1c983df0bbc90234d1b0c7393a89497623f74ae1d39e"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18415.png",
+      "bytes": 20387,
+      "sha256": "134a2f9a73a72444090c5cd506c58c37a138d6708e8abbc74b9db1b88b3e1286"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18416.png",
+      "bytes": 24152,
+      "sha256": "3f96d9822a9d73e96a73ea18a2def3cadd5ab71bb4c452df5f41bd321a2b0b71"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18501.png",
+      "bytes": 22193,
+      "sha256": "a7831ce8b8208175e01fe88c496625e713bab2d5c6dfa9478038ff233d5c471c"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18502.png",
+      "bytes": 21181,
+      "sha256": "844ee1106a4c45c3853ea4173ca7cc93cfff46a29fd396dc8598a9cebfc2f56f"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18503.png",
+      "bytes": 19973,
+      "sha256": "afce26f46e40e4ae871f9fbbce2606e47ab91d98ab87d0d2b541a8e9e1a946e2"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18504.png",
+      "bytes": 20062,
+      "sha256": "79317bfad1809baf19e0959af4c0d9547fb092ec938f297ce9ce2216823df558"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18505.png",
+      "bytes": 21782,
+      "sha256": "97d1b6073e36ccf572334d90b19aff846faa52a0cde6abfbf37619d1ad13458d"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18506.png",
+      "bytes": 21449,
+      "sha256": "e0f9eba9eb703b440791a969091e1e71ba269bd9aa1517120afadfa7003920ce"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18514.png",
+      "bytes": 23084,
+      "sha256": "92b81ba8f91739560340c3547c6d9b62350eee6df41ee317f95d58c1491d5b4d"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18515.png",
+      "bytes": 22764,
+      "sha256": "4775f628f734cb203802ef443685c025aaaea9f3c77d8414e3fee85279df3445"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18509.png",
+      "bytes": 23096,
+      "sha256": "335f90954a37f4bd2775f50c863a2a5a4a03b8aac8eacaabf24db6e9b20dc6f3"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18510.png",
+      "bytes": 22003,
+      "sha256": "1bf9fd8ecb3f04d98a1875dcc88e6b96fcd11a95ab3070fb4fa1c06e8abdf3e0"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18511.png",
+      "bytes": 24018,
+      "sha256": "ea436b636533dedb3b4bd2e8ead6a5abd07efe3d8e0aa2bdb3eb38ab13a1a4b4"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18512.png",
+      "bytes": 18355,
+      "sha256": "18184c418acc24cc5612c10643d2ca310f5796dbbb5c7a1cbfe73241b3050f03"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18513.png",
+      "bytes": 23220,
+      "sha256": "547cbf1bc8d8c201a464a921911f971349cd8561e51aacd7d4d8ab1c5f32ecd6"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18507.png",
+      "bytes": 21815,
+      "sha256": "5bf925a006f6c34661f533a1514820186f60e90dbd8e56b8665c2d485318087f"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18508.png",
+      "bytes": 23051,
+      "sha256": "d94770a40668a362e26f1fdc48f75ff82f173cb72d0e3d6a5aa1dbc0bcb5e7bd"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18516.png",
+      "bytes": 22029,
+      "sha256": "d718d1e146dd5e556e795946b8d4faa55c9d2bde944882f6bc529135471b8dc0"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18609.png",
+      "bytes": 22828,
+      "sha256": "4959d78dd076a88d41d3f66c7d6c6c6be9c61e80763aef0c9a7e960c8969a60c"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18602.png",
+      "bytes": 22236,
+      "sha256": "d74c24ff9129d6c69ab904b8727a6232c053f0c552393854c4220ad6f850147f"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18603.png",
+      "bytes": 21805,
+      "sha256": "7de95f1e02bbe2f820c530a795952c7a91846ce3b414f62596e4c6477fc8ed7f"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18604.png",
+      "bytes": 24351,
+      "sha256": "13991c24dc892c72edba583e634501b6fd47f5d32233fe1bb72743ca254ca54e"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18605.png",
+      "bytes": 22172,
+      "sha256": "d56a9ab7adb2b9da3cb4b92174ae9794f2d529a51abe156885cf5649fac8609a"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18611.png",
+      "bytes": 23545,
+      "sha256": "85044d86cba5f16b4c700bb9d2f2fa7f7e2f04a1eb5862ac611affdbe6ad54d9"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18607.png",
+      "bytes": 21973,
+      "sha256": "07eb222b607787ab4c2d0c93cba0562c79d7f7b5b76cd066b1b1108747d103f3"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18608.png",
+      "bytes": 20721,
+      "sha256": "a55061910d8968de6ad5e59d0d8bff50426d51057107e5e10382d90f88baa15d"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18601.png",
+      "bytes": 23370,
+      "sha256": "c663cb4abed9b59b402d1f37801e9a3871b34cd49b78ea92139ffb84ed10fa43"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18610.png",
+      "bytes": 23349,
+      "sha256": "fab783e10793cf526f9bc027b52578c982ee765ea43444ffdeba8b9a9aea31af"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18606.png",
+      "bytes": 25888,
+      "sha256": "9a495481eea2fa356b503c219501d3727b5cf5126def6f3926f3ad8fc7a60e32"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18612.png",
+      "bytes": 24744,
+      "sha256": "facfbded32e6a05b655e8418bffc3e83e7e19b09e13c737aaf9394b869984433"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18613.png",
+      "bytes": 18230,
+      "sha256": "0acb475232c17712f7e0b0b12764c67e5aaa83c11970c8e18c493be43ac82a4c"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18614.png",
+      "bytes": 21050,
+      "sha256": "49beb255434ab6d7d8d4eb4a9be6af7d000bc54c215231fe8bb636eb50b22269"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18615.png",
+      "bytes": 19612,
+      "sha256": "83838fbd714fd871a2e984d4036f7894ed9b184bb38d929ffdce893219928f14"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18616.png",
+      "bytes": 21616,
+      "sha256": "822949092d301b1e1d597efa3b9fbbb61f838a5f73534d03daf57e398ce5b492"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18712.png",
+      "bytes": 23263,
+      "sha256": "bd2c2e338652fc41206872ee61eb9872ba8b5747f6088407859b755c89e7aae6"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18713.png",
+      "bytes": 22836,
+      "sha256": "b0b078fd0b7f0339acaca908a4c6b762521e55f12f1f547439a6883ce53da953"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18703.png",
+      "bytes": 22556,
+      "sha256": "ed4af5ef6697da38b342946ba657c4baa4fc42b77e0969a8c669d88f8641bd72"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18704.png",
+      "bytes": 24399,
+      "sha256": "f5aa9712bf471d781275e3de855a9ab19e1f9c6227eb2de778692c84a9efe78b"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18705.png",
+      "bytes": 22827,
+      "sha256": "2eb9d2a8659be3099311b9765b577cb2a08ae3ca91764c8a35cc3474639ba6f1"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18706.png",
+      "bytes": 24474,
+      "sha256": "39122e8a9afa2f37ce0c5d6bd7aa9a733035548a334e5fb4e7a97b3ef19d11b0"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18707.png",
+      "bytes": 20438,
+      "sha256": "c5fba6d737c33bfffdb7b5e22b92c26f1662dd4c015ea3c89c4cb174d92f07d3"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18708.png",
+      "bytes": 21132,
+      "sha256": "33a4cdf036ebbf07ff903b37d228385d4099ca9dfa91e35f3fbeb782cf70203a"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18709.png",
+      "bytes": 22750,
+      "sha256": "515b3e2120d4ea3408542ae25a22212394421bcb031341cdd0ab7616f55e42cb"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18717.png",
+      "bytes": 22212,
+      "sha256": "4d1b02c377611727cb80cd3f438d2ae0fbf3b2bca08aa0cb9f0545f6a6d19e30"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18711.png",
+      "bytes": 22988,
+      "sha256": "adf857d13fce37a40ba437fbb88649ed97ef3c914f0f316e9b8ebbf18d4d59be"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18701.png",
+      "bytes": 21710,
+      "sha256": "8ab602cd1ce6a57a7446c9a5a08775dffd9759468621a53d3e93be5a92230e4e"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18702.png",
+      "bytes": 21049,
+      "sha256": "d8a4df4502fb530a243c0c8c50ba7ad39b8d6bdf0eaee6861748d3db7e58ce2b"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18714.png",
+      "bytes": 21991,
+      "sha256": "90843414e76cf1b730176c24dd4b28cd41dc29f5d25e378ba1bddd626f0649fb"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18715.png",
+      "bytes": 22609,
+      "sha256": "691e6b639dfbddd62e27fa083702749e1f4e9039cb5c6bbbf3efa9bdf360d43a"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18716.png",
+      "bytes": 22880,
+      "sha256": "6da61f1dc8cf3e8454bb1243a0edfbc42dd5693205d6b246e1bd5085f6be9e7b"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18710.png",
+      "bytes": 22638,
+      "sha256": "ac9ad22d498ff1883c82d6366f0565badf4d35a3b1cc634a795e83e0223d0f3f"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18718.png",
+      "bytes": 23663,
+      "sha256": "0411d6a92fe6f7b63145cca5966b497d1d101b635744e055be63e8f32be04e6b"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/fuqinyizhou/BattleSkill/18719.png",
+      "bytes": 26860,
+      "sha256": "1cd73a780039a69c28c313ff14ab1200333ebf667d1282257e800cf5e1fefecc"
+    },
+    {
+      "url": "https://web.sanguosha.com/10/pc/res/assets/runtime/item/140x140/710316.png",
+      "bytes": 32293,
+      "sha256": "b7ce2d334197e1ad90577c251fa96ec481d7fb2e7ed192d8d1a2f87abdf42a02"
+    }
+  ]
+}

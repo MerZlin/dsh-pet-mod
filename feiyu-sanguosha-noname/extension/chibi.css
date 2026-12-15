@@ -1,0 +1,8 @@
+/* GPL-3.0-only. Doro's four-legged silhouette is landscape; do not crop its face. */
+:is(.avatar, .avatar2, .primary-avatar, .deputy-avatar, .button.character, .button.character > .character)[style*="image/chibi/doro.png"] {
+  /* A transparent portrait must not reveal the engine's fallback silhouette. */
+  background-image: url("image/chibi/doro.png") !important;
+  background-size: contain !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}

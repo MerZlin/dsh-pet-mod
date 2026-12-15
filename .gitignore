@@ -1,2 +1,24 @@
+# Releases & packaged archives (distributed via GitHub Releases)
 *.zip
 *.zip.part
+*.apk
+
+# Python & PyInstaller build outputs
+**/__pycache__/
+*.pyc
+travel-feiyu/desktop/build/
+travel-feiyu/desktop/dist/
+
+# Mobile build & generated Capacitor Android / synced asset copy
+**/node_modules/
+travel-feiyu/mobile/dist/
+travel-feiyu/mobile/out/
+travel-feiyu/mobile/android/
+travel-feiyu/mobile/public/assets/travel/
+
+# Feiyu Sanguosha (noname) upstream & local exports
+feiyu-sanguosha-noname/_upstream/
+feiyu-sanguosha-noname/.cache/
+feiyu-sanguosha-noname/artifacts/
+feiyu-sanguosha-noname/export/
+*.part

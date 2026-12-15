@@ -1,0 +1,19 @@
+{
+  "selected_at": "2026-11-17",
+  "engine": {
+    "repository": "libnoname/noname",
+    "commit": "c73270948d72949aa80009536b9fd5400767d091",
+    "version": "1.11.7",
+    "license": "GPL-3.0-only",
+    "archive": "https://codeload.github.com/libnoname/noname/zip/c73270948d72949aa80009536b9fd5400767d091"
+  },
+  "interface": {
+    "repository": "zziyoo/decadeUI",
+    "commit": "c352c9618dd46ed51d5dc83a0e07bad6ee02e18a",
+    "license": "GPL-3.0",
+    "archive": "https://codeload.github.com/zziyoo/decadeUI/zip/c352c9618dd46ed51d5dc83a0e07bad6ee02e18a"
+  },
+  "scope": "independent_local_offline_derivative",
+  "upstream_sources_in_git": false,
+  "note": "Pinned upstream sources are restored by tools/bootstrap.py; Feiyu changes are tracked separately. Preserve upstream licenses and attribution in every build."
+}

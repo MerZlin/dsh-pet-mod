@@ -1,0 +1,29 @@
+{
+  "feiyu_yjcm_weicaozhang": {
+    "name": "威曹彰",
+    "sex": "male",
+    "group": "wei",
+    "hp": 5,
+    "skills": [
+      "feiyu_yjcm_kuipan",
+      "feiyu_yjcm_ningpao"
+    ],
+    "image": "extension/肥鱼工坊/image/weicaozhang.png",
+    "intro": "功武驰誉。依据《三国杀：一将成名》2026-11-17官方资料实现，技能为溃叛、凝袍。"
+  },
+  "feiyu_blue_fish": {
+    "name": "蓝色大肥鱼",
+    "sex": "female",
+    "group": "shen",
+    "hp": 4,
+    "skills": [
+      "feiyu_baifan",
+      "feiyu_deepthink"
+    ],
+    "image": "extension/肥鱼工坊/image/blue-fish.png",
+    "dieAudios": [
+      "../extension/肥鱼工坊/audio/feiyu_fish_die.mp3"
+    ],
+    "intro": "爱吃白饭，擅长深度思考。用户原创娱乐武将；Q版立绘基于桌宠形象制作，语音来自桌宠Deep!Seek!包。"
+  }
+}

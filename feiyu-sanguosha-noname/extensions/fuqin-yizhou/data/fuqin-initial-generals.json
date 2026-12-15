@@ -1,0 +1,294 @@
+[
+  {
+    "GeneralID": 2044,
+    "Weight": 20,
+    "character": {
+      "CharacterId": 2044,
+      "Name": "丁奉",
+      "exType": 15,
+      "country": 3,
+      "hp": 4,
+      "Spell": [
+        2103,
+        2104
+      ],
+      "gender": 1,
+      "Wake": [
+        -1
+      ]
+    }
+  },
+  {
+    "GeneralID": 293,
+    "Weight": 20,
+    "character": {
+      "CharacterId": 293,
+      "Name": "徐盛",
+      "exType": 10,
+      "country": 3,
+      "hp": 4,
+      "Spell": [
+        414
+      ],
+      "gender": 1,
+      "Wake": [
+        -1
+      ]
+    }
+  },
+  {
+    "GeneralID": 9,
+    "Weight": 20,
+    "character": {
+      "CharacterId": 9,
+      "Name": "甘宁",
+      "exType": 1,
+      "country": 3,
+      "hp": 4,
+      "Spell": [
+        57
+      ],
+      "gender": 1,
+      "Wake": [
+        -1
+      ],
+      "UsedInMini": 1,
+      "MiniInitHp": 4,
+      "MiniMaxHp": 4,
+      "MiniGeneralSpellId": [
+        3619,
+        3620
+      ]
+    }
+  },
+  {
+    "GeneralID": 32,
+    "Weight": 20,
+    "character": {
+      "CharacterId": 32,
+      "Name": "周泰",
+      "exType": 2,
+      "country": 3,
+      "hp": 4,
+      "Spell": [
+        466,
+        467
+      ],
+      "gender": 1,
+      "Wake": [
+        -1
+      ],
+      "UsedInMini": 1,
+      "MiniInitHp": 4,
+      "MiniMaxHp": 4,
+      "MiniGeneralSpellId": [
+        466,
+        467
+      ]
+    }
+  },
+  {
+    "GeneralID": 304,
+    "Weight": 20,
+    "character": {
+      "CharacterId": 304,
+      "Name": "韩当",
+      "exType": 11,
+      "country": 3,
+      "hp": 4,
+      "Spell": [
+        433,
+        434
+      ],
+      "gender": 1,
+      "Wake": [
+        -1
+      ]
+    }
+  },
+  {
+    "GeneralID": 303,
+    "Weight": 20,
+    "character": {
+      "CharacterId": 303,
+      "Name": "程普",
+      "exType": 11,
+      "country": 3,
+      "hp": 4,
+      "Spell": [
+        431,
+        432
+      ],
+      "gender": 1,
+      "Wake": [
+        -1
+      ]
+    }
+  },
+  {
+    "GeneralID": 14,
+    "Weight": 20,
+    "character": {
+      "CharacterId": 14,
+      "Name": "陆逊",
+      "exType": 1,
+      "country": 3,
+      "hp": 3,
+      "Spell": [
+        58,
+        59
+      ],
+      "gender": 1,
+      "Wake": [
+        -1
+      ],
+      "UsedInMini": 1,
+      "MiniInitHp": 3,
+      "MiniMaxHp": 3,
+      "MiniGeneralSpellId": [
+        3533,
+        3612
+      ]
+    }
+  },
+  {
+    "GeneralID": 11,
+    "Weight": 20,
+    "character": {
+      "CharacterId": 11,
+      "Name": "黄盖",
+      "exType": 1,
+      "country": 3,
+      "hp": 4,
+      "Spell": [
+        62
+      ],
+      "gender": 1,
+      "Wake": [
+        -1
+      ],
+      "UsedInMini": 1,
+      "MiniInitHp": 4,
+      "MiniMaxHp": 4,
+      "MiniGeneralSpellId": [
+        710,
+        711
+      ]
+    }
+  },
+  {
+    "GeneralID": 8,
+    "Weight": 20,
+    "character": {
+      "CharacterId": 8,
+      "Name": "孙权",
+      "exType": 1,
+      "country": 3,
+      "hp": 4,
+      "Spell": [
+        53,
+        54
+      ],
+      "gender": 1,
+      "Wake": [
+        -1
+      ],
+      "UsedInMini": 1,
+      "MiniInitHp": 4,
+      "MiniMaxHp": 4,
+      "MiniGeneralSpellId": [
+        689
+      ]
+    }
+  },
+  {
+    "GeneralID": 39,
+    "Weight": 20,
+    "character": {
+      "CharacterId": 39,
+      "Name": "太史慈",
+      "exType": 3,
+      "country": 3,
+      "hp": 4,
+      "Spell": [
+        99
+      ],
+      "gender": 1,
+      "Wake": [
+        -1
+      ],
+      "UsedInMini": 1,
+      "MiniInitHp": 4,
+      "MiniMaxHp": 4,
+      "MiniGeneralSpellId": [
+        3610
+      ]
+    }
+  },
+  {
+    "GeneralID": 438,
+    "Weight": 20,
+    "character": {
+      "CharacterId": 438,
+      "Name": "吕岱",
+      "exType": 22,
+      "country": 3,
+      "hp": 4,
+      "Spell": [
+        813
+      ],
+      "gender": 1,
+      "Wake": [
+        -1
+      ]
+    }
+  },
+  {
+    "GeneralID": 292,
+    "Weight": 20,
+    "character": {
+      "CharacterId": 292,
+      "Name": "凌统",
+      "exType": 10,
+      "country": 3,
+      "hp": 4,
+      "Spell": [
+        409
+      ],
+      "gender": 1,
+      "Wake": [
+        -1
+      ]
+    }
+  },
+  {
+    "GeneralID": 1630,
+    "Weight": 3,
+    "character": {
+      "CharacterId": 1630,
+      "Name": "谋周瑜",
+      "country": 3,
+      "hp": 4,
+      "Spell": [
+        3840,
+        3841
+      ],
+      "gender": 1
+    }
+  },
+  {
+    "GeneralID": 1631,
+    "Weight": 3,
+    "character": {
+      "CharacterId": 1631,
+      "Name": "谋鲁肃",
+      "country": 3,
+      "hp": 3,
+      "Spell": [
+        2559,
+        2560
+      ],
+      "gender": 1
+    }
+  }
+]

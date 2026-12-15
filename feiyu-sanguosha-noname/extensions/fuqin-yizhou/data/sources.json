@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "officialAnnouncement": {
+    "url": "https://x.sanguosha.com/news/20260526_6256_4217.html",
+    "published": "2026-05-27",
+    "modeOpenDate": "2026-05-28",
+    "authority": "official",
+    "supports": [
+      "14将初始将池",
+      "单人军争PVE",
+      "三区域、第二域分支",
+      "额外技能槽2→3→4",
+      "HP跨关保留，战斗中临时maxHP重置",
+      "限定/觉醒/转换/废除状态每关重置",
+      "技能衍生能力不跨关",
+      "初始赠牌入弃牌堆后移出游戏"
+    ]
+  },
+  "sourceDates": {
+    "versionConfTimestamp": "2026-11-17 13:55:23.842",
+    "resourceVersion": "e7ae06ae",
+    "ConfigVersionTag": "105feda0",
+    "zipEntryMtime": [
+      2026,
+      11,
+      16,
+      10,
+      3,
+      16
+    ],
+    "warning": "ZIP配置构建日期不等于玩法上线日期。ModeConf107显示2026-05-28至2026-10-11；该资料不证明11月活动仍开放。"
+  },
+  "sources": [
+    {
+      "name": "Config.sgs",
+      "bytes": 8500675,
+      "sha256": "83d859d878a2ca10351a3159b0b2b35a0b36c232fe02e6012fae92db33f80310",
+      "url": "https://web.sanguosha.com/10/pc/res/config/Config.sgs",
+      "transport": "public HTTPS, no authentication or account session"
+    },
+    {
+      "name": "Config_a.sgs",
+      "bytes": 8500675,
+      "sha256": "0cc39ee4ab235c3b558a0b32e3f579e03325eec8baf9e2c0863e4304c4fa4d9c",
+      "url": "https://web.sanguosha.com/10/pc/res/config/Config_a.sgs",
+      "transport": "public HTTPS, no authentication or account session"
+    },
+    {
+      "name": "sgsGame.sgs",
+      "bytes": 5932167,
+      "sha256": "63e8c45791f360c3076c0722260e49a709d4717c12afff0af859af1f5a8b2257",
+      "url": "https://web.sanguosha.com/10/pc/sgsGame.sgs",
+      "transport": "public HTTPS, no authentication or account session"
+    },
+    {
+      "name": "laya.sgs",
+      "bytes": 526386,
+      "sha256": "7430decb6adc1313d120a24086150027177f743f197ea72c5f6b04e903e237a8",
+      "url": "https://web.sanguosha.com/10/pc/libs/min/laya.sgs",
+      "transport": "public HTTPS, no authentication or account session"
+    },
+    {
+      "name": "resc.wasm",
+      "bytes": 10787,
+      "sha256": "af1c27938880ab5edb4c48bb2279ee7da9c263ab04b8ea62db9d751b5dbf9279",
+      "url": "https://web.sanguosha.com/10/pc/libs/min/resc?v=2020032001",
+      "transport": "public HTTPS, no authentication or account session"
+    },
+    {
+      "name": "fqyzMap.atlas",
+      "bytes": 8855,
+      "sha256": "faf42da6eb5aff890eeecb923c0bd5f477a76f07346fa40499dc2111ba9b69b4",
+      "url": "https://web.sanguosha.com/10/pc/res/assets/modeGame/fuqinyizhou/fqyzMap.atlas",
+      "transport": "public HTTPS, no authentication or account session"
+    },
+    {
+      "name": "FuQinYiZhouConfig.json",
+      "bytes": 178665,
+      "sha256": "5ebafff1a127a65618ddcaa7b1bb809771560a8c6179fa0db42cee25d6791656"
+    },
+    {
+      "name": "Skills.json",
+      "bytes": 1558328,
+      "sha256": "52b3d468d6ba147877c759f3ab747ba02383fa089d22730d045cd65b9f254bad"
+    },
+    {
+      "name": "GeneralCards.json",
+      "bytes": 395351,
+      "sha256": "a77f265aa446dda0610fc9dfa4b007bd314b61baf09b7891a2222268ebefc822"
+    },
+    {
+      "name": "GameGeneralConfig.json",
+      "bytes": 2261784,
+      "sha256": "671c7833138c9fe1fe253bdc41cad9a2993debb863bae0bdd266a2d4c325cdba"
+    },
+    {
+      "name": "GameModeConfig.json",
+      "bytes": 516904,
+      "sha256": "a2d75e82a95eb3dc2b2d8c6f767b36e958296911d0b82105fddac5e4bdba1b2d"
+    },
+    {
+      "name": "GameActivityMouldCustomConfig.json",
+      "bytes": 522514,
+      "sha256": "f4509072f004a1b280d9dfce3fd1a3b0c13c32663f44ee0cd1e19d8ab05f1659"
+    },
+    {
+      "name": "Cards.json",
+      "bytes": 178861,
+      "sha256": "69181c0a5428886252e06fa7c671f09ae2b1e407afce5fc74ea9f94558abe9c0"
+    },
+    {
+      "name": "client-main.min.js",
+      "bytes": 29235625,
+      "sha256": "8e3e950d0b22336396bf842c6318727b5d397e882d7c97a96a22e2272910649a"
+    },
+    {
+      "name": "Config-files.json",
+      "bytes": 24684,
+      "sha256": "b6f3120e746d57880386a51c36793d888dde7be4b2a50d371cb503aedc35ab31"
+    },
+    {
+      "name": "fuqin-combat-config.json",
+      "bytes": 178745,
+      "sha256": "a3a0fa94e28914f2a03e6212418ce5df46a26ff0fe17aa8167e1a560ce054f02"
+    },
+    {
+      "name": "fuqin-enums.json",
+      "bytes": 2973,
+      "sha256": "812f05e1d63b9930126a23784625313017c80e4dcc3cdba0c43e2ccd890d7377"
+    },
+    {
+      "name": "fuqin-skill-texts.json",
+      "bytes": 163181,
+      "sha256": "0b746c9852a72d11a2c58cf9166e662225d6f1f6e8492bc072426c437be348b3"
+    },
+    {
+      "name": "fuqin-initial-generals.json",
+      "bytes": 4844,
+      "sha256": "3945eceb5e9e87c3b257bad6b06190273154ccfc4541b9aa3ec7148d9a0a6b0f"
+    },
+    {
+      "name": "fuqin-enemies.json",
+      "bytes": 153708,
+      "sha256": "9bfbdd3c1c40880a8e16802916b1d1f37fee064c257e43113740797df78a34b4"
+    },
+    {
+      "name": "fuqin-reward-cards.json",
+      "bytes": 33960,
+      "sha256": "64c419a3adeed498a89d64b375f0634561e452a8879ba4f47894f8715d128421"
+    },
+    {
+      "name": "fuqin-army-cards.json",
+      "bytes": 30193,
+      "sha256": "ca6ff04e958c666fe41c2331383f5d2e141ccae94eb5802fc80be7754febc1e3"
+    },
+    {
+      "name": "fuqin-difficulties.json",
+      "bytes": 5000,
+      "sha256": "951ef883ee4f4273ced41d45c8fd450f1b9dc7158041ece59c33aeabd5422a15"
+    },
+    {
+      "name": "fuqin-reference-checks.json",
+      "bytes": 833,
+      "sha256": "28056708864a586d307e274667fc4998f94d4d9abf55e17f6a47ae1cbe359fd3"
+    },
+    {
+      "name": "fuqin-skill-engine-map.json",
+      "bytes": 591033,
+      "sha256": "179de8a2e67d06c660e03743cb8c4dd37a6ac2b71d6d015b2da05ab794a236fe"
+    },
+    {
+      "name": "fuqin-initial-engine-map.json",
+      "bytes": 8887,
+      "sha256": "718df412f9825f99765a3050f617e43238a4559375937e43302036ce8c92b181"
+    },
+    {
+      "name": "fuqin-card-engine-map.json",
+      "bytes": 89386,
+      "sha256": "1072b139b3a9604db70cba5d3774acfa9fccfb9d8a2a86f88784fe08234f0f34"
+    },
+    {
+      "name": "fuqin-adapter-guidance.json",
+      "bytes": 16005,
+      "sha256": "643b4c8148d16f40e40c6150b43303fca51a3bd556f861866c872ce931263903"
+    },
+    {
+      "name": "skill-464-probe.json",
+      "bytes": 8356,
+      "sha256": "89fef1041439f5b91b23fa55517fae447a74a5309c0c3fab91f7762ecc7bbd3a"
+    },
+    {
+      "name": "alternate-decoding-probe.json",
+      "bytes": 274,
+      "sha256": "38a694180a9fbec10ae8cbc2f0336d53e7fd182fab79a1f8b244a7a24d7d6c1a"
+    }
+  ],
+  "knownGaps": [
+    {
+      "skill": 464,
+      "stage": 29,
+      "difficulties": [
+        3,
+        4,
+        5
+      ],
+      "status": "unknown official skill; omitted with in-game disclosure",
+      "probe": "artifacts/fuqin/skill-464-probe.json"
+    },
+    {
+      "stages": [
+        4,
+        18
+      ],
+      "status": "fixed SeatGeneralPool used; preview-only Li Dian / Yan Yan entry conditions unknown"
+    },
+    {
+      "portraits": [
+        "张卫",
+        "泠苞",
+        "邓贤",
+        "杨任"
+      ],
+      "status": "5 NPC entries use the engine generic male guard silhouette; no matching local character art found",
+      "catalog": "fuqin-enemy-portraits.json"
+    }
+  ],
+  "audit": "artifacts/fuqin/content-audit.json"
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "file": "image/weicaozhang.png",
+    "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/general/big/userInfoStatic/1220801.png",
+    "bytes": 689633,
+    "sha256": "1f43199b177a4c6f0bc91f697def8fa8f28ea9d8d5ab367d4683c0d630f9807d",
+    "scope": "local_test_only_original_art_and_voice"
+  },
+  {
+    "file": "audio/feiyu_yjcm_kuipan1.mp3",
+    "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/voice/skin/weicaozhang01/WeiCaoZhang_KuiPan_01.mp3",
+    "bytes": 65014,
+    "sha256": "2d785e745b91a8872e20784a270e6b272a5807034644ba995bce52596f60b127",
+    "scope": "local_test_only_original_art_and_voice"
+  },
+  {
+    "file": "audio/feiyu_yjcm_kuipan2.mp3",
+    "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/voice/skin/weicaozhang01/WeiCaoZhang_KuiPan_02.mp3",
+    "bytes": 74427,
+    "sha256": "3739cfc137c9340d8ce361e41a35eb0c4b5244ac9d7fbfd998989ef262987d6c",
+    "scope": "local_test_only_original_art_and_voice"
+  },
+  {
+    "file": "audio/feiyu_yjcm_ningpao1.mp3",
+    "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/voice/skin/weicaozhang01/WeiCaoZhang_NingPao_01.mp3",
+    "bytes": 83742,
+    "sha256": "7498bb3ca172351b2a86d63a314c8473e5bd31de721a39f624c256c19f577c1f",
+    "scope": "local_test_only_original_art_and_voice"
+  },
+  {
+    "file": "audio/feiyu_yjcm_ningpao2.mp3",
+    "source": "https://web.sanguosha.com/10/pc/res/assets/runtime/voice/skin/weicaozhang01/WeiCaoZhang_NingPao_02.mp3",
+    "bytes": 73018,
+    "sha256": "c022dd213ad979644ae22cebaff0e98cdb69576c91f835e752349ff2307a2b93",
+    "scope": "local_test_only_original_art_and_voice"
+  }
+]

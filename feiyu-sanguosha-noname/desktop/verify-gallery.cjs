@@ -1,0 +1,46 @@
+/* GPL-3.0-only. Real Chromium decoding and native input for the offline gallery. */
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const { app, Menu } = require('electron');
+exports.attach = async (win, output) => {
+  await fs.mkdir(output, { recursive: true });
+  const evaluate = code => win.webContents.executeJavaScript(code, true);
+  const assert = (ok, text) => { if (!ok) throw new Error(text); };
+  const timer = setTimeout(() => app.exit(2), 60000); timer.unref();
+  win.webContents.once('did-finish-load', async () => {
+    try {
+      const menu = Menu.getApplicationMenu().items.find(x => x.label === '武将工坊');
+      assert(menu?.submenu.items.some(x => x.label === 'Q萌群英立绘与技能图鉴'), 'Actual desktop menu includes gallery');
+      await win.loadURL('http://localhost:8089/extension/肥鱼工坊/CHIBI-GALLERY.html');
+      const click = async selector => {
+        const point = await evaluate(`(()=>{const r=document.querySelector(${JSON.stringify(selector)}).getBoundingClientRect();return {x:Math.round(r.x+r.width/2),y:Math.round(r.y+r.height/2)};})()`);
+        win.webContents.sendInputEvent({ type: 'mouseDown', button: 'left', clickCount: 1, ...point });
+        win.webContents.sendInputEvent({ type: 'mouseUp', button: 'left', clickCount: 1, ...point });
+        await evaluate('new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))');
+      };
+      const count = () => evaluate('document.querySelectorAll("article:not([hidden])").length');
+      assert(await count() === 15, 'Default qun has 15 versions');
+      const images = await evaluate(`Promise.all([...document.querySelectorAll('img')].map(async n=>{const image=new Image();image.src=n.src;await image.decode();return {src:n.getAttribute('src'),width:image.naturalWidth,height:image.naturalHeight};}))`);
+      assert(images.length === 31 && images.every(x => x.width > 0), 'All 30 portraits and treasure decode');
+      await fs.writeFile(path.join(output, 'qun.png'), (await win.webContents.capturePage()).toPNG());
+      await click('[data-filter="shen"]'); assert(await count() === 15, 'God toggle has 15');
+      await fs.writeFile(path.join(output, 'shen.png'), (await win.webContents.capturePage()).toPNG());
+      await click('[data-filter="all"]'); assert(await count() === 30, 'All toggle has 30');
+      await click('input'); await win.webContents.insertText('蓝色大肥鱼');
+      assert(await count() === 2, 'Name search has both fish versions');
+      await fs.writeFile(path.join(output, 'fish-search.png'), (await win.webContents.capturePage()).toPNG());
+      win.webContents.sendInputEvent({ type: 'keyDown', keyCode: 'A', modifiers: ['control'] });
+      win.webContents.sendInputEvent({ type: 'keyUp', keyCode: 'A', modifiers: ['control'] });
+      await win.webContents.insertText('抹茶'); assert(await count() === 1, 'Skill search finds one Rana');
+      // Main window minimum width is relaxed only in this isolated verifier.
+      win.setMinimumSize(400, 650); win.setSize(500, 900);
+      await evaluate('new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))');
+      const overflow = await evaluate('document.documentElement.scrollWidth>innerWidth');
+      assert(!overflow, 'Narrow gallery has no horizontal overflow');
+      await fs.writeFile(path.join(output, 'narrow.png'), (await win.webContents.capturePage()).toPNG());
+      const result = { passed: true, versions: 30, decodedImages: images.length, nativeInput: ['shen', 'all', 'fish-name-search', 'skill-search'], noNarrowOverflow: !overflow, images };
+      await fs.writeFile(path.join(output, 'result.json'), JSON.stringify(result, null, 2));
+      console.log('FEIYU_GALLERY ' + JSON.stringify(result)); app.exit(0);
+    } catch (error) { await fs.writeFile(path.join(output, 'failure.txt'), error.stack); console.error(error); app.exit(1); }
+  });
+};

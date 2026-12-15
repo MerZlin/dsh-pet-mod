@@ -1,0 +1,367 @@
+[
+  {
+    "id": 9500,
+    "name": "曹仁",
+    "original": "old_caoren",
+    "src": "image/character/old_caoren.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9501,
+    "name": "于禁",
+    "original": "yujin",
+    "src": "image/character/yujin.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9502,
+    "name": "关羽",
+    "original": "guanyu",
+    "src": "image/character/guanyu.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9503,
+    "name": "张飞",
+    "original": "zhangfei",
+    "src": "image/character/zhangfei.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9504,
+    "name": "张辽",
+    "original": "zhangliao",
+    "src": "image/character/zhangliao.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9505,
+    "name": "李典",
+    "original": "old_re_lidian",
+    "src": "image/character/old_re_lidian.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9506,
+    "name": "张绣",
+    "original": "zhangxiu",
+    "src": "image/character/zhangxiu.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9507,
+    "name": "庞德",
+    "original": "re_pangde",
+    "src": "image/character/re_pangde.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9508,
+    "name": "曹操",
+    "original": "caocao",
+    "src": "image/character/caocao.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9509,
+    "name": "夏侯惇",
+    "original": "xiahoudun",
+    "src": "image/character/xiahoudun.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9510,
+    "name": "程昱",
+    "original": "chengyu",
+    "src": "image/character/chengyu.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9511,
+    "name": "臧霸",
+    "original": "zangba",
+    "src": "image/character/zangba.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9512,
+    "name": "吕虔",
+    "original": "lvqian",
+    "src": "image/character/lvqian.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9513,
+    "name": "曹彰",
+    "original": "caozhang",
+    "src": "image/character/caozhang.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9514,
+    "name": "张郃",
+    "original": "zhanghe",
+    "src": "image/character/zhanghe.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9515,
+    "name": "夏侯渊",
+    "original": "re_xiahouyuan",
+    "src": "image/character/re_xiahouyuan.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9516,
+    "name": "荀彧",
+    "original": "xunyu",
+    "src": "image/character/xunyu.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9517,
+    "name": "阎柔",
+    "original": "yanrou",
+    "src": "image/character/yanrou.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9518,
+    "name": "满宠",
+    "original": "manchong",
+    "src": "image/character/manchong.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9519,
+    "name": "朱灵",
+    "original": "zhuling",
+    "src": "image/character/zhuling.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9520,
+    "name": "段煨",
+    "original": "duanwei",
+    "src": "image/character/duanwei.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9521,
+    "name": "王朗",
+    "original": "wanglang",
+    "src": "image/character/wanglang.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9522,
+    "name": "曹洪",
+    "original": "caohong",
+    "src": "image/character/caohong.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9523,
+    "name": "郝昭",
+    "original": "haozhao",
+    "src": "image/character/haozhao.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9524,
+    "name": "费曜",
+    "original": "feiyao",
+    "src": "image/character/feiyao.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9525,
+    "name": "郭淮",
+    "original": "guohuai",
+    "src": "image/character/guohuai.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9526,
+    "name": "曹丕",
+    "original": "caopi",
+    "src": "image/character/caopi.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9527,
+    "name": "张卫",
+    "src": "image/character/default_silhouette_male.jpg",
+    "error": "Error: no same-person portrait candidate",
+    "kind": "generic-guard"
+  },
+  {
+    "id": 9528,
+    "name": "张鲁",
+    "original": "zhanglu",
+    "src": "image/character/zhanglu.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9529,
+    "name": "张琪瑛",
+    "original": "zhangqiying",
+    "src": "image/character/zhangqiying.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9530,
+    "name": "刘璋",
+    "original": "liuzhang",
+    "src": "image/character/liuzhang.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9531,
+    "name": "张任",
+    "original": "dc_sb_zhangren",
+    "src": "image/character/dc_sb_zhangren.jpg",
+    "error": "EncodingError: The source image cannot be decoded.",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9532,
+    "name": "法正",
+    "original": "xin_fazheng",
+    "src": "image/character/xin_fazheng.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9533,
+    "name": "严颜",
+    "original": "yanyan",
+    "src": "image/character/yanyan.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9534,
+    "name": "刘备",
+    "original": "liubei",
+    "src": "image/character/liubei.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9535,
+    "name": "诸葛亮",
+    "original": "zhugeliang",
+    "src": "image/character/zhugeliang.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9536,
+    "name": "黄权",
+    "original": "dc_huangquan",
+    "src": "image/character/dc_huangquan.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9537,
+    "name": "刘璋",
+    "original": "liuzhang",
+    "src": "image/character/liuzhang.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9538,
+    "name": "李严",
+    "original": "liyan",
+    "src": "image/character/liyan.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9539,
+    "name": "泠苞",
+    "src": "image/character/default_silhouette_male.jpg",
+    "error": "Error: no same-person portrait candidate",
+    "kind": "generic-guard"
+  },
+  {
+    "id": 9540,
+    "name": "邓贤",
+    "src": "image/character/default_silhouette_male.jpg",
+    "error": "Error: no same-person portrait candidate",
+    "kind": "generic-guard"
+  },
+  {
+    "id": 9541,
+    "name": "吴兰",
+    "original": "wulan",
+    "src": "image/character/wulan.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9542,
+    "name": "张松",
+    "original": "zhangsong",
+    "src": "image/character/zhangsong.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9543,
+    "name": "张卫",
+    "src": "image/character/default_silhouette_male.jpg",
+    "error": "Error: no same-person portrait candidate",
+    "kind": "generic-guard"
+  },
+  {
+    "id": 9544,
+    "name": "杨任",
+    "src": "image/character/default_silhouette_male.jpg",
+    "error": "Error: no same-person portrait candidate",
+    "kind": "generic-guard"
+  },
+  {
+    "id": 9545,
+    "name": "王双",
+    "original": "wangshuang",
+    "src": "image/character/wangshuang.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9546,
+    "name": "韩遂",
+    "original": "hansui",
+    "src": "image/character/hansui.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9547,
+    "name": "马超",
+    "original": "machao",
+    "src": "image/character/machao.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9548,
+    "name": "马岱",
+    "original": "old_madai",
+    "src": "image/character/old_madai.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9549,
+    "name": "许褚",
+    "original": "xuzhu",
+    "src": "image/character/xuzhu.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9550,
+    "name": "乐进",
+    "original": "yuejin",
+    "src": "image/character/yuejin.jpg",
+    "kind": "existing-character"
+  },
+  {
+    "id": 9551,
+    "name": "马超",
+    "original": "machao",
+    "src": "image/character/machao.jpg",
+    "kind": "existing-character"
+  }
+]

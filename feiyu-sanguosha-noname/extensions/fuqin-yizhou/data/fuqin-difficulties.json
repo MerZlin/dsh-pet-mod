@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "name": "休闲",
+    "additive": {
+      "drawPhaseAdditionalCards": 0,
+      "additionalShaUses": 0,
+      "turnRecovery": 0,
+      "initialAndMaxHpAddition": 0,
+      "initialHandAddition": 0,
+      "damageAddition": 0
+    },
+    "normalTurnDraw": 2,
+    "normalShaLimit": 1,
+    "bossBadgeSeats": [
+      {
+        "FuQinYiZhouGateCount": 4,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 9,
+        "FunQinYiZhouBossSeatId": 4
+      },
+      {
+        "FuQinYiZhouGateCount": 15,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 18,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 20,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 26,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 31,
+        "FunQinYiZhouBossSeatId": 5
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "普通",
+    "additive": {
+      "drawPhaseAdditionalCards": 0,
+      "additionalShaUses": 0,
+      "turnRecovery": 0,
+      "initialAndMaxHpAddition": 2,
+      "initialHandAddition": 2,
+      "damageAddition": 0
+    },
+    "normalTurnDraw": 2,
+    "normalShaLimit": 1,
+    "bossBadgeSeats": [
+      {
+        "FuQinYiZhouGateCount": 4,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 9,
+        "FunQinYiZhouBossSeatId": 4
+      },
+      {
+        "FuQinYiZhouGateCount": 15,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 18,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 20,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 26,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 31,
+        "FunQinYiZhouBossSeatId": 5
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "困难",
+    "additive": {
+      "drawPhaseAdditionalCards": 1,
+      "additionalShaUses": 1,
+      "turnRecovery": 0,
+      "initialAndMaxHpAddition": 3,
+      "initialHandAddition": 3,
+      "damageAddition": 0
+    },
+    "normalTurnDraw": 3,
+    "normalShaLimit": 2,
+    "bossBadgeSeats": [
+      {
+        "FuQinYiZhouGateCount": 4,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 9,
+        "FunQinYiZhouBossSeatId": 4
+      },
+      {
+        "FuQinYiZhouGateCount": 15,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 18,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 20,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 26,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 31,
+        "FunQinYiZhouBossSeatId": 5
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "噩梦",
+    "additive": {
+      "drawPhaseAdditionalCards": 2,
+      "additionalShaUses": 1,
+      "turnRecovery": 1,
+      "initialAndMaxHpAddition": 5,
+      "initialHandAddition": 5,
+      "damageAddition": 0
+    },
+    "normalTurnDraw": 4,
+    "normalShaLimit": 2,
+    "bossBadgeSeats": [
+      {
+        "FuQinYiZhouGateCount": 4,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 9,
+        "FunQinYiZhouBossSeatId": 4
+      },
+      {
+        "FuQinYiZhouGateCount": 15,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 18,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 20,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 26,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 31,
+        "FunQinYiZhouBossSeatId": 5
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "地狱",
+    "additive": {
+      "drawPhaseAdditionalCards": 3,
+      "additionalShaUses": 1,
+      "turnRecovery": 2,
+      "initialAndMaxHpAddition": 8,
+      "initialHandAddition": 8,
+      "damageAddition": 1
+    },
+    "normalTurnDraw": 5,
+    "normalShaLimit": 2,
+    "bossBadgeSeats": [
+      {
+        "FuQinYiZhouGateCount": 4,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 9,
+        "FunQinYiZhouBossSeatId": 4
+      },
+      {
+        "FuQinYiZhouGateCount": 15,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 18,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 20,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 26,
+        "FunQinYiZhouBossSeatId": 5
+      },
+      {
+        "FuQinYiZhouGateCount": 31,
+        "FunQinYiZhouBossSeatId": 5
+      }
+    ]
+  }
+]

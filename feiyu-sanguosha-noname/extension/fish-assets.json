@@ -1,0 +1,38 @@
+[
+  {
+    "path": "extension/audio/feiyu_baifan1.mp3",
+    "source": "../../assets/sounds/Deep!Seek!/肥鱼笑传1_纯净人声_01.mp3",
+    "sha256": "7764025e564181d521b2ade076502818fd53d370425cb95f0045f4f7d688859d",
+    "bytes": 18851
+  },
+  {
+    "path": "extension/audio/feiyu_baifan2.mp3",
+    "source": "../../assets/sounds/Deep!Seek!/肥鱼笑传2_纯净人声_01.mp3",
+    "sha256": "53cdb41a89534b55a4e7fd81879f2513f4c1ba02a47f1453aba5a385001da02c",
+    "bytes": 35151
+  },
+  {
+    "path": "extension/audio/feiyu_deepthink1.mp3",
+    "source": "../../assets/sounds/Deep!Seek!/Deep.mp3",
+    "sha256": "57fe485fb2f6e5960596518ffc596e6c185a8c3cb50e7a3d24e9d44bcf3691df",
+    "bytes": 46443
+  },
+  {
+    "path": "extension/audio/feiyu_deepthink2.mp3",
+    "source": "../../assets/sounds/Deep!Seek!/Deep↑.mp3",
+    "sha256": "ef890db12bb019d52e08a31ae50125d586390ba3c172d9203f70bb705cad5664",
+    "bytes": 23873
+  },
+  {
+    "path": "extension/audio/feiyu_fish_die.mp3",
+    "source": "../../assets/sounds/Deep!Seek!/肥鱼笑传2_纯净人声_05.mp3",
+    "sha256": "594f127ebbd221969923d5d8fc6dd0f7b0b5436139e8194121e3337a5ae88714",
+    "bytes": 23239
+  },
+  {
+    "path": "extension/image/blue-fish.png",
+    "source": "imagegen; user reference codex-clipboard-970c89a8-71de-471b-94cb-eedd43fe0e1e.png",
+    "sha256": "7b0167965f08df9b7192dae2f914d476d7125fffd235b72434a80afe1b8755ae",
+    "bytes": 1849443
+  }
+]

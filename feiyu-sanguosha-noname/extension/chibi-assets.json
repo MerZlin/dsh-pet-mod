@@ -1,0 +1,246 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-11-18",
+  "images": [
+    {
+      "id": "claude",
+      "file": "image/chibi/claude.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-f2d69fc8-4579-495e-a3ce-2e97e83722a5.png",
+      "sha256": "4ec971059f745516a0b432517e9f4aa6e6407a1d5f84d2a6cc4953f9a70fb2db",
+      "bytes": 1853062,
+      "width": 1124,
+      "height": 1399,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. Claude-chan fan character: long soft orange hair, amber eyes, small orange radial flower hair ornament, black/cream/orange modest scholarly long dress with white sleeves, closed ornate orange hardcover book held to chest, gentle thoughtful smile. Chinese AI gijinka interpretation inspired by the community's orange-haired book girl. Not a company official mascot.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png"
+      ]
+    },
+    {
+      "id": "fish-qun",
+      "file": "image/chibi/fish-qun.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-bb650860-5307-4323-92ac-2992660c3567.png",
+      "sha256": "c9a49de1941fec2a5fd422d2c96bd48a8847b24edfd3e90586a8d0f9db2e301b",
+      "bytes": 1984356,
+      "width": 1125,
+      "height": 1398,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. The same blue-haired blue-eyed whale-apron maid as the style reference, recognizable face, long blue wavy hair, white lace maid headband, blue bow, black and white elegant modest maid dress, whale emblem on apron, little shoes. Change pose: proudly hugging a large round practical silver iron washbasin with both small hands, containing a small mound of white rice; determined cute expression. The iron basin is important. Keep her exact recognizable colors and Q proportions.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png"
+      ]
+    },
+    {
+      "id": "gpt",
+      "file": "image/chibi/gpt.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-3b774901-d53a-41ff-a99a-33589bc1b4f3.png",
+      "sha256": "e05023537886f49a32e9ea8ebbae60268870034cd6089b0322b383a2b4cd541d",
+      "bytes": 2211312,
+      "width": 1122,
+      "height": 1402,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. GPT white dragon girl fan character: fluffy very long pearl-white hair with faint lavender tips, pale lavender eyes, small segmented ivory dragon horns, two tiny folded white dragon wings and a curling pale dragon tail, modest white and lavender frilled dress, small mint intertwined-knot ornaments as geometric motifs, holding a glowing little book of possibilities, confident but sweet. Not green-haired human businesswoman.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png"
+      ]
+    },
+    {
+      "id": "gemini",
+      "file": "image/chibi/gemini.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-70bd79e8-610b-498d-9ad9-a5ab9f7b38a4.png",
+      "sha256": "73200b4687c94526f103e803cc0875c0b76fdf9993bf96d4ce4782a0233284dc",
+      "bytes": 1991234,
+      "width": 1125,
+      "height": 1398,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. Gemini-chan fan character: long blue to violet gradient hair, cute actual cat ears, heterochromatic blue and violet eyes, small four-point star hair ornament, modest navy and ivory star-patterned capelet dress, holding a small silver star and a little glowing four-point star hovering nearby. Lively curious expression. Palette blue-purple and starlight.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png"
+      ]
+    },
+    {
+      "id": "glm",
+      "file": "image/chibi/glm.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-2c117b73-fb9f-45ad-a0ad-2c2c79a18e76.png",
+      "sha256": "6d02d78f81041018b703dee86a34bf69a08bfcec6137bb05f318759cdeb5acd4",
+      "bytes": 2135793,
+      "width": 1125,
+      "height": 1398,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. GLM / Zhipu fan character: long glossy black hair, very large soft dark fennec fox ears with pale inner fur, warm golden eyes, black and white modest scholarly dress with neat bow and purple accent, holding a closed thick black book with a simple silver Z-shaped geometric emblem, a fluffy dark fox tail. Calm shy clever expression.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png"
+      ]
+    },
+    {
+      "id": "qwen",
+      "file": "image/chibi/qwen.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-221b4992-10c7-4e7a-85fb-a013533713f1.png",
+      "sha256": "17cd38291a0601f2a7edda0dadffacc9df88f3eaaa912d0e131fd10f9007be8d",
+      "bytes": 2047036,
+      "width": 1125,
+      "height": 1398,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. Qwen / Tongyi Qianwen fan character: dark indigo long hair with violet gradients, paired round hair ornaments, violet-blue eyes, modest elegant Chinese-style layered white and indigo dress with cloud embroidery, folding fan opened in one hand, little book tucked in the other arm. Warm intelligent expression. Fan and Chinese clothing must remain recognizable.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png"
+      ]
+    },
+    {
+      "id": "doubao",
+      "file": "image/chibi/doubao.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-a0978259-3bfd-4cc1-bed8-9a86089148c7.png",
+      "sha256": "81f8342d63f01ddf8cb021730bf6f59c10c8c07ba9de4c432ae0f71b25de2658",
+      "bytes": 1892319,
+      "width": 1127,
+      "height": 1396,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. Seed / Doubao fan character: blue-violet hair in a high single ponytail, blue eyes, compact blue and white futuristic traveler jacket over a modest dress, white short boots, round cute dumpling mascot keychain on a small satchel, holding a bamboo steamer with round smiling white dumplings. Energetic welcoming smile. Distinct from the blue maid; no maid apron or whale.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png"
+      ]
+    },
+    {
+      "id": "gugu",
+      "file": "image/chibi/gugu.png",
+      "source": "user-uploaded media_1796285594101_cc0033ef.jpg (center front view cropped & exterior white background matted to RGBA)",
+      "sha256": "94bb53920a162b125651cba4fa6005adafbd8ab072868bd25b3c2faf5b217c21",
+      "bytes": 764567,
+      "width": 1125,
+      "height": 1398,
+      "prompt": "Female Endministrator penguin onesie chibi default portrait extracted from user-provided 3-view sheet.",
+      "alternateSkins": [
+        {
+          "id": "male",
+          "label": "男管理员",
+          "file": "skin/gugu/男管理员.png",
+          "sha256": "ce0a4fb1593f2872d7f6d63d0cf0b62309cc4a98447de846e815bd07afe7856b",
+          "bytes": 1570246,
+          "width": 1125,
+          "height": 1398,
+          "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-47a8d4c0-fb86-4315-b020-a1c37ce268aa.png"
+        }
+      ]
+    },
+    {
+      "id": "grok",
+      "file": "image/chibi/grok.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-0bb8f414-6f25-4806-96a5-0fe3eeca2415.png",
+      "sha256": "e03461db78e7747cb57cc8c3aacfb6d85562840965cb87dc3709e88ed804572c",
+      "bytes": 2475374,
+      "width": 1119,
+      "height": 1405,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. Grok fan character: golden blonde twin tails, small dark ribbon ties, red or warm ruby eyes, black modest gothic dress with gold trims and puff sleeves, tiny fang and mischievous smile, carrying a large stylized black-and-gold battle axe safely upright to the side; full axe must fit inside frame. Cute cheeky gothic noble girl, no gore or battle scene.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png"
+      ]
+    },
+    {
+      "id": "doro",
+      "file": "image/chibi/doro.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-7a4ef794-c65c-459c-b63e-1a263b903c3a.png",
+      "sha256": "3aa21a10be5c6c0a9e2aca0cd02496a835505c51efd3bab9aa82d1ca32b09d9e",
+      "bytes": 2279237,
+      "width": 1536,
+      "height": 1024,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. Doro / Dororong fan meme based on NIKKE Dorothy: huge round smug adorable face, pastel pink long hair with little black-and-red ribbon details, purple eyes, tiny smiling mouth. The body is the characteristic small white rounded FOUR-LEGGED blob, two stubby front legs and two stubby rear legs, NOT a human girl's body, no exposed anatomy, no realistic animal fur. Side-three-quarter waddling stance. Keep Doro's iconic simple white blob silhouette, but render hair and face with the same polished cute game-art finish as the style reference.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png"
+      ]
+    },
+    {
+      "id": "tomori",
+      "file": "image/chibi/tomori.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-7626c293-2f43-40fe-b353-9e589bb8d59f.png",
+      "sha256": "d0d36464bc4978936a6893bc980ea03cfb7c16c9a8887d2ced2dc5984c2fae83",
+      "bytes": 1875068,
+      "width": 1024,
+      "height": 1536,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. Takamatsu Tomori / 高松灯 from MyGO!!!!!. Use additional official portrait solely as identity reference: short ash-gray lavender bob, warm amber-pink eyes, gentle shy earnest expression. Modest gray school blazer with white piping, white shirt, green striped tie, pleated gray skirt, socks and shoes. Holding a small microphone in one hand and a tiny smooth blue pebble in the other. Full-body big-head chibi. Preserve her hair and eyes accurately; no text copied from portrait.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png",
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/artifacts/chibi/reference/tomori-official.png"
+      ]
+    },
+    {
+      "id": "anon",
+      "file": "image/chibi/anon.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-eabbd79d-b43a-442d-bacd-ec7eac69d28b.png",
+      "sha256": "c3293803251b8d31bf71febbbcae940a4ced4c92235ed198f33d8837eaa5557b",
+      "bytes": 1950317,
+      "width": 1125,
+      "height": 1398,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. Chihaya Anon / 千早爱音 from MyGO!!!!!. Additional official portrait is identity reference: very long straight pastel-pink hair, gray-blue eyes, cheerful smile. Gray school blazer with white piping, white shirt and green striped tie, modest pleated skirt and shoes. One hand gives a cute peace sign, a small pink electric guitar on a shoulder strap at her side. Full-body chibi; guitar and feet entirely in frame; do not copy portrait text.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png",
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/artifacts/chibi/reference/anon-official.png"
+      ]
+    },
+    {
+      "id": "rana",
+      "file": "image/chibi/rana.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-237ff288-bcc0-4842-8265-fbf476c6b147.png",
+      "sha256": "d8576cdd9066462736f9954c51de9b73f1a70224c627fa705a855cd55c98c93d",
+      "bytes": 1520907,
+      "width": 1036,
+      "height": 1518,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. Kaname Rana / 要乐奈 from MyGO!!!!!. Additional official portrait is identity reference: short silver-white bob with slightly longer side lock, HETEROCHROMIA one warm golden eye and one pale blue eye, catlike quiet curious look. Loose black sweater over a white inner shirt, modest gray skirt, black tights and shoes; a little white electric guitar on a strap and a closed small cup of matcha beside her in one hand. No actual cat ears; keep human character identity. Full-body chibi, no text.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png",
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/artifacts/chibi/reference/rana-official.png"
+      ]
+    },
+    {
+      "id": "taki",
+      "file": "image/chibi/taki.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-1e9dc462-04f9-43bd-b939-9367ba61bda2.png",
+      "sha256": "e6c6aac22910490f2b0a9a136ecd42c8cb6a76e6014a33aaa7e7abd5aa276897",
+      "bytes": 1660735,
+      "width": 1125,
+      "height": 1398,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. Shiina Taki / 椎名立希 from MyGO!!!!!. Additional official portrait is identity reference: long straight dark brown almost black hair, reddish plum eyes, slightly serious but cute protective expression. Modest tan school blazer with navy sailor collar and red ribbon, gray pleated skirt, dark socks and shoes. Holding a pair of wooden drumsticks, small navy snare drum on a slim stand beside her. Entire figure and instrument visible, big-head chibi, no text.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png",
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/artifacts/chibi/reference/taki-official.png"
+      ]
+    },
+    {
+      "id": "soyo",
+      "file": "image/chibi/soyo.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-ef241fc7-de4d-413a-8bf2-1ceeaf180347.png",
+      "sha256": "8498ac28c2267793c9c2b7efa74d0dc162546cce64012dfd40400b3cc9dcf028",
+      "bytes": 1762572,
+      "width": 1125,
+      "height": 1398,
+      "prompt": "Create ONE new polished full-body chibi character illustration for a Chinese card game. Stylized-concept, premium cute anime rendering: huge rounded head about half the total height, tiny body, large sparkling eyes, clean refined edges, soft layered cel shading, detailed hair and modest age-appropriate clothing. Match the big-head proportions and rendering finish of the BLUE-HAIRED MAID style reference, but retain the NEW subject's own unmistakable outfit and identity; do not turn everyone into that maid. Single centered figure with complete head, hair, props and feet visible, generous transparent margins, portrait composition, genuine transparent background, no text, no frame, no watermark, no card UI, no shadow rectangle. Nagasaki Soyo / 长崎爽世 from MyGO!!!!!. Additional official portrait is identity reference: long soft light brown hair curling at ends, gentle pale blue eyes, polite slightly wistful smile. Modest dark navy sailor school uniform with broad white collar and pale gray bow, pleated skirt, socks and shoes. Holding a little cream-colored bass guitar with FOUR strings, carefully with both hands. Full-body big-head chibi, no text.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png",
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/artifacts/chibi/reference/soyo-official.png"
+      ]
+    },
+    {
+      "id": "iron-basin",
+      "file": "image/chibi/iron-basin.png",
+      "source": "C:\\Users\\26102\\.codex\\generated_images\\01a1e9d3-1b3f-7fa2-a903-c7972d40c655\\exec-667fb74d-641d-45de-b336-5a894cebe219.png",
+      "sha256": "d9da9d5e02c989a3307d75c8d028b838796b85866fba8fef87e7ff95724ee2d3",
+      "bytes": 2131952,
+      "width": 1536,
+      "height": 1024,
+      "prompt": "ONE isolated fantasy card-game item icon, no character: a round deep silver-gray IRON WASHBASIN with broad rolled rim, subtle hammered-metal texture and a tiny embossed blue whale emblem on the outer wall. Small serving of white rice inside with two tiny warm steam curls. Premium cute anime painted rendering matching the reference's props, three-quarter top-down angle, thick readable silhouette, metallic highlights, centered and fully visible on true transparent background, no text, no hands, no border, no other objects. This is a treasure equipment card illustration.",
+      "referenceImages": [
+        "E:/Work/dsh-pet-0/games/feiyu_sanguosha_noname/extension/image/blue-fish.png"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "url": "https://genderswapai.com/zh-CN/ai-gijinka/brand-to-character",
+      "note": "AI娘社区形象索引，设计溯源ZipZipPipe；DeepSeek原设上善无形。新图是Q版衍生重绘，不是作者原图或官方厂商品牌形象。"
+    },
+    {
+      "url": "https://anime.bang-dream.com/mygo/character/",
+      "note": "MyGO五位人物发型、瞳色、校服的官方参考；图像仅供身份参考，不将官方原画直接打包。"
+    },
+    {
+      "url": "https://www.chibiwiki.com/characters/doro",
+      "note": "Doro粉发紫瞳四足白团子的同人形象。"
+    },
+    {
+      "url": "https://news.17173.com/content/03142026/163248045.shtml",
+      "note": "咕咕嘎嘎企鹅管理员二创形象来源核对。"
+    }
+  ]
+}

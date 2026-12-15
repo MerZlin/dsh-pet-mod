@@ -1,0 +1,411 @@
+{
+  "feiyu_chibi_qun_fish": {
+    "name": "群·蓝色大肥鱼",
+    "sex": "female",
+    "group": "qun",
+    "hp": 4,
+    "skills": [
+      "feiyu_chibi_qun_fish_ironmeal",
+      "feiyu_chibi_qun_fish_chew"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/fish-qun.png",
+    "family": "fish",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。",
+    "dieAudios": [
+      "../extension/肥鱼工坊/audio/feiyu_fish_die.mp3"
+    ]
+  },
+  "feiyu_chibi_qun_claude": {
+    "name": "群·Claude娘",
+    "sex": "female",
+    "group": "qun",
+    "hp": 3,
+    "skills": [
+      "feiyu_chibi_qun_claude_review",
+      "feiyu_chibi_qun_claude_charter"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/claude.png",
+    "family": "claude",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_claude": {
+    "name": "神·Claude娘",
+    "sex": "female",
+    "group": "shen",
+    "hp": 5,
+    "skills": [
+      "feiyu_chibi_shen_claude_review",
+      "feiyu_chibi_shen_claude_charter"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/claude.png",
+    "family": "claude",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_qun_gpt": {
+    "name": "群·GPT龙娘",
+    "sex": "female",
+    "group": "qun",
+    "hp": 3,
+    "skills": [
+      "feiyu_chibi_qun_gpt_evoke",
+      "feiyu_chibi_qun_gpt_scales"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/gpt.png",
+    "family": "gpt",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_gpt": {
+    "name": "神·GPT龙娘",
+    "sex": "female",
+    "group": "shen",
+    "hp": 5,
+    "skills": [
+      "feiyu_chibi_shen_gpt_evoke",
+      "feiyu_chibi_shen_gpt_scales"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/gpt.png",
+    "family": "gpt",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_qun_gemini": {
+    "name": "群·Gemini娘",
+    "sex": "female",
+    "group": "qun",
+    "hp": 3,
+    "skills": [
+      "feiyu_chibi_qun_gemini_dualstar",
+      "feiyu_chibi_qun_gemini_mirror"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/gemini.png",
+    "family": "gemini",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_gemini": {
+    "name": "神·Gemini娘",
+    "sex": "female",
+    "group": "shen",
+    "hp": 5,
+    "skills": [
+      "feiyu_chibi_shen_gemini_dualstar",
+      "feiyu_chibi_shen_gemini_mirror"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/gemini.png",
+    "family": "gemini",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_qun_qwen": {
+    "name": "群·通义千问",
+    "sex": "female",
+    "group": "qun",
+    "hp": 3,
+    "skills": [
+      "feiyu_chibi_qun_qwen_inquire",
+      "feiyu_chibi_qun_qwen_connect"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/qwen.png",
+    "family": "qwen",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_qwen": {
+    "name": "神·通义千问",
+    "sex": "female",
+    "group": "shen",
+    "hp": 5,
+    "skills": [
+      "feiyu_chibi_shen_qwen_inquire",
+      "feiyu_chibi_shen_qwen_connect"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/qwen.png",
+    "family": "qwen",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_qun_glm": {
+    "name": "群·智谱GLM",
+    "sex": "female",
+    "group": "qun",
+    "hp": 3,
+    "skills": [
+      "feiyu_chibi_qun_glm_ponder",
+      "feiyu_chibi_qun_glm_share"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/glm.png",
+    "family": "glm",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_glm": {
+    "name": "神·智谱GLM",
+    "sex": "female",
+    "group": "shen",
+    "hp": 5,
+    "skills": [
+      "feiyu_chibi_shen_glm_ponder",
+      "feiyu_chibi_shen_glm_share"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/glm.png",
+    "family": "glm",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_qun_doubao": {
+    "name": "群·豆包娘",
+    "sex": "female",
+    "group": "qun",
+    "hp": 3,
+    "skills": [
+      "feiyu_chibi_qun_doubao_warm",
+      "feiyu_chibi_qun_doubao_welcome"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/doubao.png",
+    "family": "doubao",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_doubao": {
+    "name": "神·豆包娘",
+    "sex": "female",
+    "group": "shen",
+    "hp": 5,
+    "skills": [
+      "feiyu_chibi_shen_doubao_warm",
+      "feiyu_chibi_shen_doubao_welcome"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/doubao.png",
+    "family": "doubao",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_qun_grok": {
+    "name": "群·Grok娘",
+    "sex": "female",
+    "group": "qun",
+    "hp": 4,
+    "skills": [
+      "feiyu_chibi_qun_grok_heckle",
+      "feiyu_chibi_qun_grok_rebel"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/grok.png",
+    "family": "grok",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_grok": {
+    "name": "神·Grok娘",
+    "sex": "female",
+    "group": "shen",
+    "hp": 5,
+    "skills": [
+      "feiyu_chibi_shen_grok_heckle",
+      "feiyu_chibi_shen_grok_rebel"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/grok.png",
+    "family": "grok",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_qun_gugu": {
+    "name": "群·咕咕嘎嘎",
+    "sex": "female",
+    "group": "qun",
+    "hp": 4,
+    "skills": [
+      "feiyu_chibi_qun_gugu_industry",
+      "feiyu_chibi_qun_gugu_gaga"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/gugu.png",
+    "family": "gugu",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。女管理员企鹅装咕咕嘎嘎二创形象。"
+  },
+  "feiyu_chibi_shen_gugu": {
+    "name": "神·咕咕嘎嘎",
+    "sex": "female",
+    "group": "shen",
+    "hp": 6,
+    "skills": [
+      "feiyu_chibi_shen_gugu_industry",
+      "feiyu_chibi_shen_gugu_gaga"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/gugu.png",
+    "family": "gugu",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。女管理员企鹅装咕咕嘎嘎二创形象。"
+  },
+  "feiyu_chibi_qun_doro": {
+    "name": "群·Doro",
+    "sex": "female",
+    "group": "qun",
+    "hp": 3,
+    "skills": [
+      "feiyu_chibi_qun_doro_dodge",
+      "feiyu_chibi_qun_doro_mischief"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/doro.png",
+    "family": "doro",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_doro": {
+    "name": "神·Doro",
+    "sex": "female",
+    "group": "shen",
+    "hp": 5,
+    "skills": [
+      "feiyu_chibi_shen_doro_dodge",
+      "feiyu_chibi_shen_doro_mischief"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/doro.png",
+    "family": "doro",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_qun_tomori": {
+    "name": "群·高松灯",
+    "sex": "female",
+    "group": "qun",
+    "hp": 3,
+    "skills": [
+      "feiyu_chibi_qun_tomori_verse",
+      "feiyu_chibi_qun_tomori_chorus"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/tomori.png",
+    "family": "tomori",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_tomori": {
+    "name": "神·高松灯",
+    "sex": "female",
+    "group": "shen",
+    "hp": 4,
+    "skills": [
+      "feiyu_chibi_shen_tomori_verse",
+      "feiyu_chibi_shen_tomori_chorus"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/tomori.png",
+    "family": "tomori",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_qun_anon": {
+    "name": "群·千早爱音",
+    "sex": "female",
+    "group": "qun",
+    "hp": 3,
+    "skills": [
+      "feiyu_chibi_qun_anon_spotlight",
+      "feiyu_chibi_qun_anon_encore"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/anon.png",
+    "family": "anon",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_anon": {
+    "name": "神·千早爱音",
+    "sex": "female",
+    "group": "shen",
+    "hp": 4,
+    "skills": [
+      "feiyu_chibi_shen_anon_spotlight",
+      "feiyu_chibi_shen_anon_encore"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/anon.png",
+    "family": "anon",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_qun_rana": {
+    "name": "群·要乐奈",
+    "sex": "female",
+    "group": "qun",
+    "hp": 3,
+    "skills": [
+      "feiyu_chibi_qun_rana_improv",
+      "feiyu_chibi_qun_rana_matcha"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/rana.png",
+    "family": "rana",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_rana": {
+    "name": "神·要乐奈",
+    "sex": "female",
+    "group": "shen",
+    "hp": 4,
+    "skills": [
+      "feiyu_chibi_shen_rana_improv",
+      "feiyu_chibi_shen_rana_matcha"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/rana.png",
+    "family": "rana",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_qun_soyo": {
+    "name": "群·长崎爽世",
+    "sex": "female",
+    "group": "qun",
+    "hp": 3,
+    "skills": [
+      "feiyu_chibi_qun_soyo_harmony",
+      "feiyu_chibi_qun_soyo_stay"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/soyo.png",
+    "family": "soyo",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_soyo": {
+    "name": "神·长崎爽世",
+    "sex": "female",
+    "group": "shen",
+    "hp": 4,
+    "skills": [
+      "feiyu_chibi_shen_soyo_harmony",
+      "feiyu_chibi_shen_soyo_stay"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/soyo.png",
+    "family": "soyo",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_qun_taki": {
+    "name": "群·椎名立希",
+    "sex": "female",
+    "group": "qun",
+    "hp": 4,
+    "skills": [
+      "feiyu_chibi_qun_taki_beat",
+      "feiyu_chibi_qun_taki_shelter"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/taki.png",
+    "family": "taki",
+    "power": "qun",
+    "intro": "Q萌群英 · 群雄对局版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  },
+  "feiyu_chibi_shen_taki": {
+    "name": "神·椎名立希",
+    "sex": "female",
+    "group": "shen",
+    "hp": 5,
+    "skills": [
+      "feiyu_chibi_shen_taki_beat",
+      "feiyu_chibi_shen_taki_shelter"
+    ],
+    "image": "extension/肥鱼工坊/image/chibi/taki.png",
+    "family": "taki",
+    "power": "shen",
+    "intro": "Q萌群英 · 神将娱乐版。同人形象与原创卡牌技能，非官方角色授权或官方技能。"
+  }
+}

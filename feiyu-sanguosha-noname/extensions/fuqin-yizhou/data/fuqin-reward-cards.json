@@ -1,0 +1,1651 @@
+[
+  {
+    "ConfID": 7801,
+    "Name": "杀",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7801,
+      "CardName": "杀",
+      "Number": 1,
+      "Color": 1,
+      "type": 1,
+      "index": 1
+    },
+    "suit": "heart",
+    "clientClass": "ShaNCard"
+  },
+  {
+    "ConfID": 7802,
+    "Name": "杀",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7802,
+      "CardName": "杀",
+      "Number": 1,
+      "Color": 2,
+      "type": 1,
+      "index": 1
+    },
+    "suit": "diamond",
+    "clientClass": "ShaNCard"
+  },
+  {
+    "ConfID": 7803,
+    "Name": "杀",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7803,
+      "CardName": "杀",
+      "Number": 13,
+      "Color": 2,
+      "type": 1,
+      "index": 1
+    },
+    "suit": "diamond",
+    "clientClass": "ShaNCard"
+  },
+  {
+    "ConfID": 7804,
+    "Name": "杀",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7804,
+      "CardName": "杀",
+      "Number": 1,
+      "Color": 3,
+      "type": 1,
+      "index": 1
+    },
+    "suit": "spade",
+    "clientClass": "ShaNCard"
+  },
+  {
+    "ConfID": 7805,
+    "Name": "杀",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7805,
+      "CardName": "杀",
+      "Number": 1,
+      "Color": 4,
+      "type": 1,
+      "index": 1
+    },
+    "suit": "club",
+    "clientClass": "ShaNCard"
+  },
+  {
+    "ConfID": 7806,
+    "Name": "杀",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7806,
+      "CardName": "杀",
+      "Number": 13,
+      "Color": 4,
+      "type": 1,
+      "index": 1
+    },
+    "suit": "club",
+    "clientClass": "ShaNCard"
+  },
+  {
+    "ConfID": 7807,
+    "Name": "闪",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7807,
+      "CardName": "闪",
+      "Number": 1,
+      "Color": 2,
+      "type": 1,
+      "index": 2
+    },
+    "suit": "diamond",
+    "clientClass": "ShanNCard"
+  },
+  {
+    "ConfID": 7808,
+    "Name": "闪",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7808,
+      "CardName": "闪",
+      "Number": 1,
+      "Color": 1,
+      "type": 1,
+      "index": 2
+    },
+    "suit": "heart",
+    "clientClass": "ShanNCard"
+  },
+  {
+    "ConfID": 7809,
+    "Name": "闪",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7809,
+      "CardName": "闪",
+      "Number": 13,
+      "Color": 1,
+      "type": 1,
+      "index": 2
+    },
+    "suit": "heart",
+    "clientClass": "ShanNCard"
+  },
+  {
+    "ConfID": 7810,
+    "Name": "闪电",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7810,
+      "CardName": "闪电",
+      "SubType": 5,
+      "Number": 13,
+      "Color": 3,
+      "type": 2,
+      "index": 17
+    },
+    "suit": "spade",
+    "clientClass": "ShanDianNCard"
+  },
+  {
+    "ConfID": 7811,
+    "Name": "铁索连环",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7811,
+      "CardName": "铁索连环",
+      "Number": 3,
+      "Color": 4,
+      "type": 2,
+      "index": 21
+    },
+    "suit": "club",
+    "clientClass": "TieSuoLianHuanNCard"
+  },
+  {
+    "ConfID": 7812,
+    "Name": "铁索连环",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7812,
+      "CardName": "铁索连环",
+      "Number": 6,
+      "Color": 4,
+      "type": 2,
+      "index": 21
+    },
+    "suit": "club",
+    "clientClass": "TieSuoLianHuanNCard"
+  },
+  {
+    "ConfID": 7813,
+    "Name": "铁索连环",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7813,
+      "CardName": "铁索连环",
+      "Number": 9,
+      "Color": 4,
+      "type": 2,
+      "index": 21
+    },
+    "suit": "club",
+    "clientClass": "TieSuoLianHuanNCard"
+  },
+  {
+    "ConfID": 7814,
+    "Name": "铁索连环",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7814,
+      "CardName": "铁索连环",
+      "Number": 12,
+      "Color": 4,
+      "type": 2,
+      "index": 21
+    },
+    "suit": "club",
+    "clientClass": "TieSuoLianHuanNCard"
+  },
+  {
+    "ConfID": 7815,
+    "Name": "雌雄双股剑",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7815,
+      "CardName": "雌雄双股剑",
+      "SubType": 1,
+      "Number": 2,
+      "Color": 3,
+      "type": 3,
+      "index": 23
+    },
+    "suit": "spade",
+    "clientClass": "CiXiongShuangGuJianNCard"
+  },
+  {
+    "ConfID": 7816,
+    "Name": "麒麟弓",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7816,
+      "CardName": "麒麟弓",
+      "SubType": 1,
+      "Number": 5,
+      "Color": 1,
+      "type": 3,
+      "index": 30
+    },
+    "suit": "heart",
+    "clientClass": "QiLinGongNCard"
+  },
+  {
+    "ConfID": 7817,
+    "Name": "古锭刀",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7817,
+      "CardName": "古锭刀",
+      "SubType": 1,
+      "Number": 1,
+      "Color": 3,
+      "type": 3,
+      "index": 35
+    },
+    "suit": "spade",
+    "clientClass": "GuDingDaoNCard"
+  },
+  {
+    "ConfID": 7818,
+    "Name": "方天画戟",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7818,
+      "CardName": "方天画戟",
+      "SubType": 1,
+      "Number": 12,
+      "Color": 2,
+      "type": 3,
+      "index": 29
+    },
+    "suit": "diamond",
+    "clientClass": "FangTianHuaJiNCard"
+  },
+  {
+    "ConfID": 7819,
+    "Name": "寒冰剑",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7819,
+      "CardName": "寒冰剑",
+      "SubType": 1,
+      "Number": 2,
+      "Color": 3,
+      "type": 3,
+      "index": 24
+    },
+    "suit": "spade",
+    "clientClass": "HanBingJianNCard"
+  },
+  {
+    "ConfID": 7820,
+    "Name": "朱雀羽扇",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7820,
+      "CardName": "朱雀羽扇",
+      "SubType": 1,
+      "Number": 1,
+      "Color": 2,
+      "type": 3,
+      "index": 36
+    },
+    "suit": "diamond",
+    "clientClass": "ZhuQueYuShanNCard"
+  },
+  {
+    "ConfID": 7821,
+    "Name": "酒",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7821,
+      "CardName": "酒",
+      "Number": 8,
+      "Color": 2,
+      "type": 1,
+      "index": 6
+    },
+    "suit": "diamond",
+    "clientClass": "JiuNCard"
+  },
+  {
+    "ConfID": 7822,
+    "Name": "酒",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7822,
+      "CardName": "酒",
+      "Number": 8,
+      "Color": 3,
+      "type": 1,
+      "index": 6
+    },
+    "suit": "spade",
+    "clientClass": "JiuNCard"
+  },
+  {
+    "ConfID": 7823,
+    "Name": "酒",
+    "FuQinYiZhouQualityType": 1,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7823,
+      "CardName": "酒",
+      "Number": 8,
+      "Color": 4,
+      "type": 1,
+      "index": 6
+    },
+    "suit": "club",
+    "clientClass": "JiuNCard"
+  },
+  {
+    "ConfID": 7824,
+    "Name": "雷杀",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7824,
+      "CardName": "雷杀",
+      "SubType": 7,
+      "Number": 3,
+      "Color": 4,
+      "type": 1,
+      "index": 4
+    },
+    "suit": "club",
+    "clientClass": "LeiShaNCard"
+  },
+  {
+    "ConfID": 7825,
+    "Name": "雷杀",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7825,
+      "CardName": "雷杀",
+      "SubType": 7,
+      "Number": 6,
+      "Color": 3,
+      "type": 1,
+      "index": 4
+    },
+    "suit": "spade",
+    "clientClass": "LeiShaNCard"
+  },
+  {
+    "ConfID": 7826,
+    "Name": "雷杀",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7826,
+      "CardName": "雷杀",
+      "SubType": 7,
+      "Number": 9,
+      "Color": 4,
+      "type": 1,
+      "index": 4
+    },
+    "suit": "club",
+    "clientClass": "LeiShaNCard"
+  },
+  {
+    "ConfID": 7827,
+    "Name": "火杀",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7827,
+      "CardName": "火杀",
+      "SubType": 6,
+      "Number": 6,
+      "Color": 1,
+      "type": 1,
+      "index": 5
+    },
+    "suit": "heart",
+    "clientClass": "HuoShaNCard"
+  },
+  {
+    "ConfID": 7828,
+    "Name": "火杀",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7828,
+      "CardName": "火杀",
+      "SubType": 6,
+      "Number": 6,
+      "Color": 2,
+      "type": 1,
+      "index": 5
+    },
+    "suit": "diamond",
+    "clientClass": "HuoShaNCard"
+  },
+  {
+    "ConfID": 7829,
+    "Name": "桃",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7829,
+      "CardName": "桃",
+      "Number": 1,
+      "Color": 2,
+      "type": 1,
+      "index": 3
+    },
+    "suit": "diamond",
+    "clientClass": "TaoNCard"
+  },
+  {
+    "ConfID": 7830,
+    "Name": "桃",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7830,
+      "CardName": "桃",
+      "Number": 8,
+      "Color": 1,
+      "type": 1,
+      "index": 3
+    },
+    "suit": "heart",
+    "clientClass": "TaoNCard"
+  },
+  {
+    "ConfID": 7831,
+    "Name": "桃",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7831,
+      "CardName": "桃",
+      "Number": 13,
+      "Color": 2,
+      "type": 1,
+      "index": 3
+    },
+    "suit": "diamond",
+    "clientClass": "TaoNCard"
+  },
+  {
+    "ConfID": 7832,
+    "Name": "过河拆桥",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7832,
+      "CardName": "过河拆桥",
+      "Number": 5,
+      "Color": 1,
+      "type": 2,
+      "index": 8
+    },
+    "suit": "heart",
+    "clientClass": "GuoHeChaiQiaoNCard"
+  },
+  {
+    "ConfID": 7833,
+    "Name": "过河拆桥",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7833,
+      "CardName": "过河拆桥",
+      "Number": 5,
+      "Color": 2,
+      "type": 2,
+      "index": 8
+    },
+    "suit": "diamond",
+    "clientClass": "GuoHeChaiQiaoNCard"
+  },
+  {
+    "ConfID": 7834,
+    "Name": "过河拆桥",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7834,
+      "CardName": "过河拆桥",
+      "Number": 5,
+      "Color": 3,
+      "type": 2,
+      "index": 8
+    },
+    "suit": "spade",
+    "clientClass": "GuoHeChaiQiaoNCard"
+  },
+  {
+    "ConfID": 7835,
+    "Name": "过河拆桥",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7835,
+      "CardName": "过河拆桥",
+      "Number": 5,
+      "Color": 4,
+      "type": 2,
+      "index": 8
+    },
+    "suit": "club",
+    "clientClass": "GuoHeChaiQiaoNCard"
+  },
+  {
+    "ConfID": 7836,
+    "Name": "五谷丰登",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7836,
+      "CardName": "五谷丰登",
+      "Number": 1,
+      "Color": 1,
+      "type": 2,
+      "index": 14
+    },
+    "suit": "heart",
+    "clientClass": "WuGuFengDengNCard"
+  },
+  {
+    "ConfID": 7837,
+    "Name": "五谷丰登",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7837,
+      "CardName": "五谷丰登",
+      "Number": 8,
+      "Color": 1,
+      "type": 2,
+      "index": 14
+    },
+    "suit": "heart",
+    "clientClass": "WuGuFengDengNCard"
+  },
+  {
+    "ConfID": 7838,
+    "Name": "决斗",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7838,
+      "CardName": "决斗",
+      "Number": 1,
+      "Color": 4,
+      "type": 2,
+      "index": 7
+    },
+    "suit": "club",
+    "clientClass": "JueDouNCard"
+  },
+  {
+    "ConfID": 7839,
+    "Name": "决斗",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7839,
+      "CardName": "决斗",
+      "Number": 1,
+      "Color": 3,
+      "type": 2,
+      "index": 7
+    },
+    "suit": "spade",
+    "clientClass": "JueDouNCard"
+  },
+  {
+    "ConfID": 7840,
+    "Name": "决斗",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7840,
+      "CardName": "决斗",
+      "Number": 1,
+      "Color": 2,
+      "type": 2,
+      "index": 7
+    },
+    "suit": "diamond",
+    "clientClass": "JueDouNCard"
+  },
+  {
+    "ConfID": 7841,
+    "Name": "决斗",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7841,
+      "CardName": "决斗",
+      "Number": 1,
+      "Color": 1,
+      "type": 2,
+      "index": 7
+    },
+    "suit": "heart",
+    "clientClass": "JueDouNCard"
+  },
+  {
+    "ConfID": 7842,
+    "Name": "桃园结义",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7842,
+      "CardName": "桃园结义",
+      "Number": 3,
+      "Color": 1,
+      "type": 2,
+      "index": 12
+    },
+    "suit": "heart",
+    "clientClass": "TaoYuanJieYiNCard"
+  },
+  {
+    "ConfID": 7843,
+    "Name": "借刀杀人",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7843,
+      "CardName": "借刀杀人",
+      "Number": 13,
+      "Color": 3,
+      "type": 2,
+      "index": 15
+    },
+    "suit": "spade",
+    "clientClass": "JieDaoShaRenNCard"
+  },
+  {
+    "ConfID": 7844,
+    "Name": "火攻",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7844,
+      "CardName": "火攻",
+      "Number": 5,
+      "Color": 1,
+      "type": 2,
+      "index": 19
+    },
+    "suit": "heart",
+    "clientClass": "HuoGongNCard"
+  },
+  {
+    "ConfID": 7845,
+    "Name": "火攻",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7845,
+      "CardName": "火攻",
+      "Number": 6,
+      "Color": 1,
+      "type": 2,
+      "index": 19
+    },
+    "suit": "heart",
+    "clientClass": "HuoGongNCard"
+  },
+  {
+    "ConfID": 7846,
+    "Name": "火攻",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7846,
+      "CardName": "火攻",
+      "Number": 13,
+      "Color": 2,
+      "type": 2,
+      "index": 19
+    },
+    "suit": "diamond",
+    "clientClass": "HuoGongNCard"
+  },
+  {
+    "ConfID": 7847,
+    "Name": "青釭剑",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7847,
+      "CardName": "青釭剑",
+      "SubType": 1,
+      "Number": 6,
+      "Color": 3,
+      "type": 3,
+      "index": 25
+    },
+    "suit": "spade",
+    "clientClass": "QingGangJianNCard"
+  },
+  {
+    "ConfID": 7848,
+    "Name": "藤甲",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7848,
+      "CardName": "藤甲",
+      "SubType": 2,
+      "Number": 2,
+      "Color": 3,
+      "type": 3,
+      "index": 37
+    },
+    "suit": "spade",
+    "clientClass": "TengJiaNCard"
+  },
+  {
+    "ConfID": 7849,
+    "Name": "藤甲",
+    "FuQinYiZhouQualityType": 2,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7849,
+      "CardName": "藤甲",
+      "SubType": 2,
+      "Number": 2,
+      "Color": 4,
+      "type": 3,
+      "index": 37
+    },
+    "suit": "club",
+    "clientClass": "TengJiaNCard"
+  },
+  {
+    "ConfID": 7850,
+    "Name": "木牛流马",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7850,
+      "CardName": "木牛流马",
+      "SubType": 9,
+      "Number": 5,
+      "Color": 2,
+      "type": 3,
+      "index": 0
+    },
+    "suit": "diamond",
+    "clientClass": "MuNiuLiuMaNCard"
+  },
+  {
+    "ConfID": 7851,
+    "Name": "无中生有",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7851,
+      "CardName": "无中生有",
+      "Number": 2,
+      "Color": 1,
+      "type": 2,
+      "index": 13
+    },
+    "suit": "heart",
+    "clientClass": "WuZhongShengYouNCard"
+  },
+  {
+    "ConfID": 7852,
+    "Name": "无中生有",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7852,
+      "CardName": "无中生有",
+      "Number": 4,
+      "Color": 1,
+      "type": 2,
+      "index": 13
+    },
+    "suit": "heart",
+    "clientClass": "WuZhongShengYouNCard"
+  },
+  {
+    "ConfID": 7853,
+    "Name": "无中生有",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7853,
+      "CardName": "无中生有",
+      "Number": 6,
+      "Color": 1,
+      "type": 2,
+      "index": 13
+    },
+    "suit": "heart",
+    "clientClass": "WuZhongShengYouNCard"
+  },
+  {
+    "ConfID": 7854,
+    "Name": "无中生有",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7854,
+      "CardName": "无中生有",
+      "Number": 8,
+      "Color": 1,
+      "type": 2,
+      "index": 13
+    },
+    "suit": "heart",
+    "clientClass": "WuZhongShengYouNCard"
+  },
+  {
+    "ConfID": 7855,
+    "Name": "顺手牵羊",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7855,
+      "CardName": "顺手牵羊",
+      "Number": 5,
+      "Color": 2,
+      "type": 2,
+      "index": 9
+    },
+    "suit": "diamond",
+    "clientClass": "ShunShouQianYangNCard"
+  },
+  {
+    "ConfID": 7856,
+    "Name": "顺手牵羊",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7856,
+      "CardName": "顺手牵羊",
+      "Number": 6,
+      "Color": 2,
+      "type": 2,
+      "index": 9
+    },
+    "suit": "diamond",
+    "clientClass": "ShunShouQianYangNCard"
+  },
+  {
+    "ConfID": 7857,
+    "Name": "顺手牵羊",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7857,
+      "CardName": "顺手牵羊",
+      "Number": 5,
+      "Color": 3,
+      "type": 2,
+      "index": 9
+    },
+    "suit": "spade",
+    "clientClass": "ShunShouQianYangNCard"
+  },
+  {
+    "ConfID": 7858,
+    "Name": "顺手牵羊",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7858,
+      "CardName": "顺手牵羊",
+      "Number": 6,
+      "Color": 3,
+      "type": 2,
+      "index": 9
+    },
+    "suit": "spade",
+    "clientClass": "ShunShouQianYangNCard"
+  },
+  {
+    "ConfID": 7859,
+    "Name": "无懈可击",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7859,
+      "CardName": "无懈可击",
+      "Number": 13,
+      "Color": 4,
+      "type": 2,
+      "index": 18
+    },
+    "suit": "club",
+    "clientClass": "WuXieKeJiNCard"
+  },
+  {
+    "ConfID": 7860,
+    "Name": "无懈可击",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7860,
+      "CardName": "无懈可击",
+      "Number": 13,
+      "Color": 3,
+      "type": 2,
+      "index": 18
+    },
+    "suit": "spade",
+    "clientClass": "WuXieKeJiNCard"
+  },
+  {
+    "ConfID": 7861,
+    "Name": "无懈可击",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7861,
+      "CardName": "无懈可击",
+      "Number": 13,
+      "Color": 2,
+      "type": 2,
+      "index": 18
+    },
+    "suit": "diamond",
+    "clientClass": "WuXieKeJiNCard"
+  },
+  {
+    "ConfID": 7862,
+    "Name": "南蛮入侵",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7862,
+      "CardName": "南蛮入侵",
+      "Number": 13,
+      "Color": 4,
+      "type": 2,
+      "index": 11
+    },
+    "suit": "club",
+    "clientClass": "NanManRuQinNCard"
+  },
+  {
+    "ConfID": 7863,
+    "Name": "南蛮入侵",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7863,
+      "CardName": "南蛮入侵",
+      "Number": 1,
+      "Color": 3,
+      "type": 2,
+      "index": 11
+    },
+    "suit": "spade",
+    "clientClass": "NanManRuQinNCard"
+  },
+  {
+    "ConfID": 7864,
+    "Name": "南蛮入侵",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7864,
+      "CardName": "南蛮入侵",
+      "Number": 13,
+      "Color": 3,
+      "type": 2,
+      "index": 11
+    },
+    "suit": "spade",
+    "clientClass": "NanManRuQinNCard"
+  },
+  {
+    "ConfID": 7865,
+    "Name": "兵粮寸断",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7865,
+      "CardName": "兵粮寸断",
+      "SubType": 5,
+      "Number": 1,
+      "Color": 4,
+      "type": 2,
+      "index": 20
+    },
+    "suit": "club",
+    "clientClass": "BingLiangCunDuanNCard"
+  },
+  {
+    "ConfID": 7866,
+    "Name": "兵粮寸断",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7866,
+      "CardName": "兵粮寸断",
+      "SubType": 5,
+      "Number": 13,
+      "Color": 4,
+      "type": 2,
+      "index": 20
+    },
+    "suit": "club",
+    "clientClass": "BingLiangCunDuanNCard"
+  },
+  {
+    "ConfID": 7867,
+    "Name": "白银狮子",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7867,
+      "CardName": "白银狮子",
+      "SubType": 2,
+      "Number": 1,
+      "Color": 4,
+      "type": 3,
+      "index": 38
+    },
+    "suit": "club",
+    "clientClass": "BaiYinShiZiNCard"
+  },
+  {
+    "ConfID": 7868,
+    "Name": "贯石斧",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7868,
+      "CardName": "贯石斧",
+      "SubType": 1,
+      "Number": 5,
+      "Color": 2,
+      "type": 3,
+      "index": 28
+    },
+    "suit": "diamond",
+    "clientClass": "GuanShiFuNCard"
+  },
+  {
+    "ConfID": 7869,
+    "Name": "八卦阵",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7869,
+      "CardName": "八卦阵",
+      "SubType": 2,
+      "Number": 2,
+      "Color": 4,
+      "type": 3,
+      "index": 31
+    },
+    "suit": "club",
+    "clientClass": "BaGuaZhenNCard"
+  },
+  {
+    "ConfID": 7870,
+    "Name": "八卦阵",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7870,
+      "CardName": "八卦阵",
+      "SubType": 2,
+      "Number": 2,
+      "Color": 3,
+      "type": 3,
+      "index": 31
+    },
+    "suit": "spade",
+    "clientClass": "BaGuaZhenNCard"
+  },
+  {
+    "ConfID": 7871,
+    "Name": "仁王盾",
+    "FuQinYiZhouQualityType": 3,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7871,
+      "CardName": "仁王盾",
+      "SubType": 2,
+      "Number": 2,
+      "Color": 4,
+      "type": 3,
+      "index": 32
+    },
+    "suit": "club",
+    "clientClass": "RenWangDunNCard"
+  },
+  {
+    "ConfID": 7872,
+    "Name": "万箭齐发",
+    "FuQinYiZhouQualityType": 4,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7872,
+      "CardName": "万箭齐发",
+      "Number": 1,
+      "Color": 2,
+      "type": 2,
+      "index": 10
+    },
+    "suit": "diamond",
+    "clientClass": "WanJianQiFaNCard"
+  },
+  {
+    "ConfID": 7873,
+    "Name": "万箭齐发",
+    "FuQinYiZhouQualityType": 4,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7873,
+      "CardName": "万箭齐发",
+      "Number": 13,
+      "Color": 2,
+      "type": 2,
+      "index": 10
+    },
+    "suit": "diamond",
+    "clientClass": "WanJianQiFaNCard"
+  },
+  {
+    "ConfID": 7874,
+    "Name": "诸葛连弩",
+    "FuQinYiZhouQualityType": 4,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7874,
+      "CardName": "诸葛连弩",
+      "SubType": 1,
+      "Number": 2,
+      "Color": 4,
+      "type": 3,
+      "index": 22
+    },
+    "suit": "club",
+    "clientClass": "ZhuGeLianNuNCard"
+  },
+  {
+    "ConfID": 7875,
+    "Name": "诸葛连弩",
+    "FuQinYiZhouQualityType": 4,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7875,
+      "CardName": "诸葛连弩",
+      "SubType": 1,
+      "Number": 3,
+      "Color": 2,
+      "type": 3,
+      "index": 22
+    },
+    "suit": "diamond",
+    "clientClass": "ZhuGeLianNuNCard"
+  },
+  {
+    "ConfID": 7876,
+    "Name": "乐不思蜀",
+    "FuQinYiZhouQualityType": 4,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7876,
+      "CardName": "乐不思蜀",
+      "SubType": 5,
+      "Number": 8,
+      "Color": 1,
+      "type": 2,
+      "index": 16
+    },
+    "suit": "heart",
+    "clientClass": "LeBuSiShuNCard"
+  },
+  {
+    "ConfID": 7877,
+    "Name": "乐不思蜀",
+    "FuQinYiZhouQualityType": 4,
+    "IsBaseCard": 1,
+    "card": {
+      "CardID": 7877,
+      "CardName": "乐不思蜀",
+      "SubType": 5,
+      "Number": 8,
+      "Color": 2,
+      "type": 2,
+      "index": 16
+    },
+    "suit": "diamond",
+    "clientClass": "LeBuSiShuNCard"
+  },
+  {
+    "ConfID": 8001,
+    "Name": "三尖两刃刀",
+    "FuQinYiZhouQualityType": 2,
+    "card": {
+      "CardID": 8001,
+      "CardName": "三尖两刃刀",
+      "SubType": 1,
+      "Number": 12,
+      "Color": 2,
+      "type": 3,
+      "index": 0
+    },
+    "suit": "diamond",
+    "clientClass": "SanJianLiangRenDaoNCard"
+  },
+  {
+    "ConfID": 8002,
+    "Name": "水淹七军",
+    "FuQinYiZhouQualityType": 2,
+    "card": {
+      "CardID": 8002,
+      "CardName": "水淹七军",
+      "Number": 4,
+      "Color": 2,
+      "type": 2,
+      "index": 0
+    },
+    "suit": "diamond",
+    "clientClass": "ShuiYanQiJunBLCXNCard"
+  },
+  {
+    "ConfID": 8003,
+    "Name": "水淹七军",
+    "FuQinYiZhouQualityType": 2,
+    "card": {
+      "CardID": 8003,
+      "CardName": "水淹七军",
+      "Number": 4,
+      "Color": 4,
+      "type": 2,
+      "index": 0
+    },
+    "suit": "club",
+    "clientClass": "ShuiYanQiJunBLCXNCard"
+  },
+  {
+    "ConfID": 8004,
+    "Name": "落井下石",
+    "FuQinYiZhouQualityType": 2,
+    "card": {
+      "CardID": 8004,
+      "CardName": "落井下石",
+      "Number": 4,
+      "Color": 1,
+      "type": 2,
+      "index": 0
+    },
+    "suit": "heart",
+    "clientClass": "LuoJinXiaShiBLCXNCard"
+  },
+  {
+    "ConfID": 8005,
+    "Name": "落井下石",
+    "FuQinYiZhouQualityType": 2,
+    "card": {
+      "CardID": 8005,
+      "CardName": "落井下石",
+      "Number": 4,
+      "Color": 3,
+      "type": 2,
+      "index": 0
+    },
+    "suit": "spade",
+    "clientClass": "LuoJinXiaShiBLCXNCard"
+  },
+  {
+    "ConfID": 8006,
+    "Name": "青龙偃月刀",
+    "FuQinYiZhouQualityType": 2,
+    "card": {
+      "CardID": 8006,
+      "CardName": "青龙偃月刀",
+      "SubType": 1,
+      "Number": 5,
+      "Color": 3,
+      "type": 3,
+      "index": 26
+    },
+    "suit": "spade",
+    "clientClass": "QingLongYanYueDaoNCard"
+  },
+  {
+    "ConfID": 8007,
+    "Name": "丈八蛇矛",
+    "FuQinYiZhouQualityType": 2,
+    "card": {
+      "CardID": 8007,
+      "CardName": "丈八蛇矛",
+      "SubType": 1,
+      "Number": 12,
+      "Color": 3,
+      "type": 3,
+      "index": 0
+    },
+    "suit": "spade",
+    "clientClass": "ZhangBaSheMaoNCard"
+  },
+  {
+    "ConfID": 8008,
+    "Name": "李代桃僵",
+    "FuQinYiZhouQualityType": 3,
+    "card": {
+      "CardID": 8008,
+      "CardName": "李代桃僵",
+      "Number": 1,
+      "Color": 3,
+      "type": 2,
+      "index": 0
+    },
+    "suit": "spade",
+    "clientClass": "LiDaiTaoJiangNCard"
+  },
+  {
+    "ConfID": 8009,
+    "Name": "李代桃僵",
+    "FuQinYiZhouQualityType": 3,
+    "card": {
+      "CardID": 8009,
+      "CardName": "李代桃僵",
+      "Number": 12,
+      "Color": 3,
+      "type": 2,
+      "index": 0
+    },
+    "suit": "spade",
+    "clientClass": "LiDaiTaoJiangNCard"
+  },
+  {
+    "ConfID": 8010,
+    "Name": "斗转星移",
+    "FuQinYiZhouQualityType": 3,
+    "card": {
+      "CardID": 8010,
+      "CardName": "斗转星移",
+      "Number": 1,
+      "Color": 2,
+      "type": 2,
+      "index": 0
+    },
+    "suit": "diamond",
+    "clientClass": "DouZhuanXingYiNCard"
+  },
+  {
+    "ConfID": 8011,
+    "Name": "斗转星移",
+    "FuQinYiZhouQualityType": 3,
+    "card": {
+      "CardID": 8011,
+      "CardName": "斗转星移",
+      "Number": 12,
+      "Color": 2,
+      "type": 2,
+      "index": 0
+    },
+    "suit": "diamond",
+    "clientClass": "DouZhuanXingYiNCard"
+  },
+  {
+    "ConfID": 8012,
+    "Name": "草船借箭",
+    "FuQinYiZhouQualityType": 3,
+    "card": {
+      "CardID": 8012,
+      "CardName": "草船借箭",
+      "Number": 11,
+      "Color": 4,
+      "type": 2,
+      "index": 0
+    },
+    "suit": "club",
+    "clientClass": "CaoChuanJieJianNCard"
+  },
+  {
+    "ConfID": 8013,
+    "Name": "草船借箭",
+    "FuQinYiZhouQualityType": 3,
+    "card": {
+      "CardID": 8013,
+      "CardName": "草船借箭",
+      "Number": 12,
+      "Color": 4,
+      "type": 2,
+      "index": 0
+    },
+    "suit": "club",
+    "clientClass": "CaoChuanJieJianNCard"
+  },
+  {
+    "ConfID": 8014,
+    "Name": "涯角枪",
+    "FuQinYiZhouQualityType": 3,
+    "card": {
+      "CardID": 8014,
+      "CardName": "涯角枪",
+      "SubType": 1,
+      "Number": 5,
+      "Color": 2,
+      "type": 3,
+      "index": 0
+    },
+    "suit": "diamond",
+    "clientClass": "YaJiaoQiangNCard"
+  },
+  {
+    "ConfID": 8015,
+    "Name": "项羽刀",
+    "FuQinYiZhouQualityType": 3,
+    "card": {
+      "CardID": 8015,
+      "CardName": "项羽刀",
+      "SubType": 1,
+      "Number": 1,
+      "Color": 3,
+      "type": 3,
+      "index": 0
+    },
+    "suit": "spade",
+    "clientClass": "XiangYuDaoNCard"
+  },
+  {
+    "ConfID": 8016,
+    "Name": "红缎枪",
+    "FuQinYiZhouQualityType": 4,
+    "card": {
+      "CardID": 8016,
+      "CardName": "红缎枪",
+      "SubType": 1,
+      "Number": 1,
+      "Color": 1,
+      "type": 3,
+      "index": 28
+    },
+    "suit": "heart",
+    "clientClass": "HongDuanQiangNCard"
+  },
+  {
+    "ConfID": 8017,
+    "Name": "烈淬刀",
+    "FuQinYiZhouQualityType": 4,
+    "card": {
+      "CardID": 8017,
+      "CardName": "烈淬刀",
+      "SubType": 1,
+      "Number": 1,
+      "Color": 2,
+      "type": 3,
+      "index": 28
+    },
+    "suit": "diamond",
+    "clientClass": "LieCuiDaoNCard"
+  },
+  {
+    "ConfID": 8018,
+    "Name": "水波剑",
+    "FuQinYiZhouQualityType": 4,
+    "card": {
+      "CardID": 8018,
+      "CardName": "水波剑",
+      "SubType": 1,
+      "Number": 1,
+      "Color": 4,
+      "type": 3,
+      "index": 28
+    },
+    "suit": "club",
+    "clientClass": "ShuiBoJianNCard"
+  },
+  {
+    "ConfID": 8019,
+    "Name": "混毒弯匕",
+    "FuQinYiZhouQualityType": 4,
+    "card": {
+      "CardID": 8019,
+      "CardName": "混毒弯匕",
+      "SubType": 1,
+      "Number": 1,
+      "Color": 3,
+      "type": 3,
+      "index": 28
+    },
+    "suit": "spade",
+    "clientClass": "HunDuWangBiNCard"
+  },
+  {
+    "ConfID": 8020,
+    "Name": "天雷刃",
+    "FuQinYiZhouQualityType": 4,
+    "card": {
+      "CardID": 8020,
+      "CardName": "天雷刃",
+      "SubType": 1,
+      "Number": 1,
+      "Color": 3,
+      "type": 3,
+      "index": 28
+    },
+    "suit": "spade",
+    "clientClass": "TianLeiRenNCard"
+  },
+  {
+    "ConfID": 8021,
+    "Name": "伏魔金刚杵",
+    "FuQinYiZhouQualityType": 4,
+    "card": {
+      "CardID": 8021,
+      "CardName": "伏魔金刚杵",
+      "SubType": 1,
+      "Number": 13,
+      "Color": 3,
+      "type": 3,
+      "index": 0
+    },
+    "suit": "spade",
+    "clientClass": "FuMoJinGangNCard"
+  },
+  {
+    "ConfID": 8022,
+    "Name": "飞将神威剑",
+    "FuQinYiZhouQualityType": 4,
+    "card": {
+      "CardID": 8022,
+      "CardName": "飞将神威剑",
+      "SubType": 1,
+      "Number": 13,
+      "Color": 1,
+      "type": 3,
+      "index": 0
+    },
+    "suit": "heart",
+    "clientClass": "FeiJiangShenWeiNCard"
+  },
+  {
+    "ConfID": 8023,
+    "Name": "无双修罗戟",
+    "FuQinYiZhouQualityType": 4,
+    "card": {
+      "CardID": 8023,
+      "CardName": "无双修罗戟",
+      "SubType": 1,
+      "Number": 13,
+      "Color": 2,
+      "type": 3,
+      "index": 0
+    },
+    "suit": "diamond",
+    "clientClass": "WuShuangXiuLuoNCard"
+  },
+  {
+    "ConfID": 8024,
+    "Name": "红莲紫金冠",
+    "FuQinYiZhouQualityType": 4,
+    "card": {
+      "CardID": 8024,
+      "CardName": "红莲紫金冠",
+      "SubType": 9,
+      "Number": 1,
+      "Color": 1,
+      "type": 3,
+      "index": 0
+    },
+    "suit": "heart",
+    "clientClass": "HongLianZiJinNCard"
+  },
+  {
+    "ConfID": 8025,
+    "Name": "幽火摄魄令",
+    "FuQinYiZhouQualityType": 4,
+    "card": {
+      "CardID": 8025,
+      "CardName": "幽火摄魄令",
+      "SubType": 9,
+      "Number": 13,
+      "Color": 4,
+      "type": 3,
+      "index": 0
+    },
+    "suit": "club",
+    "clientClass": "YouHuoShePoNCard"
+  }
+]

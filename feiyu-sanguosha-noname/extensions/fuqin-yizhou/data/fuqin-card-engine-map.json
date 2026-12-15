@@ -1,0 +1,2758 @@
+[
+  {
+    "id": 7801,
+    "name": "杀",
+    "quality": 1,
+    "suit": "heart",
+    "number": 1,
+    "officialSkillIds": [
+      1
+    ],
+    "officialDesc": "你的出牌阶段，对除你外，你攻击范围内的一名角色使用，效果是对该角色造成1点伤害",
+    "officialAttackRange": null,
+    "engineId": "sha",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对你攻击范围内的一名角色使用。其须使用一张【闪】，否则你对其造成1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "sha",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7802,
+    "name": "杀",
+    "quality": 1,
+    "suit": "diamond",
+    "number": 1,
+    "officialSkillIds": [
+      1
+    ],
+    "officialDesc": "你的出牌阶段，对除你外，你攻击范围内的一名角色使用，效果是对该角色造成1点伤害",
+    "officialAttackRange": null,
+    "engineId": "sha",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对你攻击范围内的一名角色使用。其须使用一张【闪】，否则你对其造成1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "sha",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7803,
+    "name": "杀",
+    "quality": 1,
+    "suit": "diamond",
+    "number": 13,
+    "officialSkillIds": [
+      1
+    ],
+    "officialDesc": "你的出牌阶段，对除你外，你攻击范围内的一名角色使用，效果是对该角色造成1点伤害",
+    "officialAttackRange": null,
+    "engineId": "sha",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对你攻击范围内的一名角色使用。其须使用一张【闪】，否则你对其造成1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "sha",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7804,
+    "name": "杀",
+    "quality": 1,
+    "suit": "spade",
+    "number": 1,
+    "officialSkillIds": [
+      1
+    ],
+    "officialDesc": "你的出牌阶段，对除你外，你攻击范围内的一名角色使用，效果是对该角色造成1点伤害",
+    "officialAttackRange": null,
+    "engineId": "sha",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对你攻击范围内的一名角色使用。其须使用一张【闪】，否则你对其造成1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "sha",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7805,
+    "name": "杀",
+    "quality": 1,
+    "suit": "club",
+    "number": 1,
+    "officialSkillIds": [
+      1
+    ],
+    "officialDesc": "你的出牌阶段，对除你外，你攻击范围内的一名角色使用，效果是对该角色造成1点伤害",
+    "officialAttackRange": null,
+    "engineId": "sha",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对你攻击范围内的一名角色使用。其须使用一张【闪】，否则你对其造成1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "sha",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7806,
+    "name": "杀",
+    "quality": 1,
+    "suit": "club",
+    "number": 13,
+    "officialSkillIds": [
+      1
+    ],
+    "officialDesc": "你的出牌阶段，对除你外，你攻击范围内的一名角色使用，效果是对该角色造成1点伤害",
+    "officialAttackRange": null,
+    "engineId": "sha",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对你攻击范围内的一名角色使用。其须使用一张【闪】，否则你对其造成1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "sha",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7807,
+    "name": "闪",
+    "quality": 1,
+    "suit": "diamond",
+    "number": 1,
+    "officialSkillIds": [
+      2
+    ],
+    "officialDesc": "当你受到【杀】或【万箭齐发】的攻击时，你可以使用一张【闪】来抵消【杀】或【万箭齐发】的效果",
+    "officialAttackRange": 0,
+    "engineId": "shan",
+    "engineNature": null,
+    "engineDesc": "抵消一张【杀】。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "shan",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7808,
+    "name": "闪",
+    "quality": 1,
+    "suit": "heart",
+    "number": 1,
+    "officialSkillIds": [
+      2
+    ],
+    "officialDesc": "当你受到【杀】或【万箭齐发】的攻击时，你可以使用一张【闪】来抵消【杀】或【万箭齐发】的效果",
+    "officialAttackRange": 0,
+    "engineId": "shan",
+    "engineNature": null,
+    "engineDesc": "抵消一张【杀】。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "shan",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7809,
+    "name": "闪",
+    "quality": 1,
+    "suit": "heart",
+    "number": 13,
+    "officialSkillIds": [
+      2
+    ],
+    "officialDesc": "当你受到【杀】或【万箭齐发】的攻击时，你可以使用一张【闪】来抵消【杀】或【万箭齐发】的效果",
+    "officialAttackRange": 0,
+    "engineId": "shan",
+    "engineNature": null,
+    "engineDesc": "抵消一张【杀】。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "shan",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7810,
+    "name": "闪电",
+    "quality": 1,
+    "suit": "spade",
+    "number": 13,
+    "officialSkillIds": [
+      11
+    ],
+    "officialDesc": "出牌阶段，对你使用。将【闪电】放置于你的判定区里。若判定结果为黑桃2~9，则目标角色受到3点雷电伤害。若判定不为此结果，将之移动到下家的判定区里",
+    "officialAttackRange": 0,
+    "engineId": "shandian",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对自己使用。若判定结果为黑桃2~9，则目标角色受到3点雷电伤害。若判定不为黑桃2~9，将之移动到下家的判定区里。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "shandian",
+      "file": "card/standard.js",
+      "type": "delay",
+      "enable": "function",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7811,
+    "name": "铁索连环",
+    "quality": 1,
+    "suit": "club",
+    "number": 3,
+    "officialSkillIds": [
+      85
+    ],
+    "officialDesc": "出牌阶段，选择一至两名角色。分别横置或重置其武将牌（被横置武将牌的角色处于“连环状态”）。重铸：出牌阶段，你可以将此牌置入弃牌堆，然后摸一张牌",
+    "officialAttackRange": 0,
+    "engineId": "tiesuo",
+    "engineNature": null,
+    "engineDesc": "此牌可被重铸。出牌阶段，对至多两名角色使用。目标角色横置。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "tiesuo",
+      "file": "card/extra.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7812,
+    "name": "铁索连环",
+    "quality": 1,
+    "suit": "club",
+    "number": 6,
+    "officialSkillIds": [
+      85
+    ],
+    "officialDesc": "出牌阶段，选择一至两名角色。分别横置或重置其武将牌（被横置武将牌的角色处于“连环状态”）。重铸：出牌阶段，你可以将此牌置入弃牌堆，然后摸一张牌",
+    "officialAttackRange": 0,
+    "engineId": "tiesuo",
+    "engineNature": null,
+    "engineDesc": "此牌可被重铸。出牌阶段，对至多两名角色使用。目标角色横置。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "tiesuo",
+      "file": "card/extra.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7813,
+    "name": "铁索连环",
+    "quality": 1,
+    "suit": "club",
+    "number": 9,
+    "officialSkillIds": [
+      85
+    ],
+    "officialDesc": "出牌阶段，选择一至两名角色。分别横置或重置其武将牌（被横置武将牌的角色处于“连环状态”）。重铸：出牌阶段，你可以将此牌置入弃牌堆，然后摸一张牌",
+    "officialAttackRange": 0,
+    "engineId": "tiesuo",
+    "engineNature": null,
+    "engineDesc": "此牌可被重铸。出牌阶段，对至多两名角色使用。目标角色横置。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "tiesuo",
+      "file": "card/extra.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7814,
+    "name": "铁索连环",
+    "quality": 1,
+    "suit": "club",
+    "number": 12,
+    "officialSkillIds": [
+      85
+    ],
+    "officialDesc": "出牌阶段，选择一至两名角色。分别横置或重置其武将牌（被横置武将牌的角色处于“连环状态”）。重铸：出牌阶段，你可以将此牌置入弃牌堆，然后摸一张牌",
+    "officialAttackRange": 0,
+    "engineId": "tiesuo",
+    "engineNature": null,
+    "engineDesc": "此牌可被重铸。出牌阶段，对至多两名角色使用。目标角色横置。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "tiesuo",
+      "file": "card/extra.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7815,
+    "name": "雌雄双股剑",
+    "quality": 1,
+    "suit": "spade",
+    "number": 2,
+    "officialSkillIds": [
+      24
+    ],
+    "officialDesc": "攻击范围为2的武器；武器技能：当你使用【杀】指定一名异性角色为目标后，你可以令其选择一项：弃一张手牌；或令你摸一张牌",
+    "officialAttackRange": 2,
+    "engineId": "cixiong",
+    "engineNature": null,
+    "engineDesc": "当你使用【杀】指定一名异性的目标角色后，你可以令其选择一项：1.弃置一张手牌；2.令你摸一张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "cixiong",
+      "file": "card/standard.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "distance": {
+        "attackFrom": -1
+      },
+      "skills": [
+        "cixiong_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7816,
+    "name": "麒麟弓",
+    "quality": 1,
+    "suit": "heart",
+    "number": 5,
+    "officialSkillIds": [
+      30
+    ],
+    "officialDesc": "攻击范围为5的武器；武器技能：当你使用【杀】对目标角色造成伤害时，你可以弃置其装备区里的一张坐骑牌",
+    "officialAttackRange": 5,
+    "engineId": "qilin",
+    "engineNature": null,
+    "engineDesc": "当你使用【杀】对目标角色造成伤害时，你可以弃置其装备区里的一张坐骑牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "qilin",
+      "file": "card/standard.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "distance": {
+        "attackFrom": -4
+      },
+      "skills": [
+        "qilin_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7817,
+    "name": "古锭刀",
+    "quality": 1,
+    "suit": "spade",
+    "number": 1,
+    "officialSkillIds": [
+      86
+    ],
+    "officialDesc": "攻击范围为2的武器。武器技能：锁定技，当你使用的【杀】造成伤害时，若指定目标没有手牌，则该伤害+1",
+    "officialAttackRange": 2,
+    "engineId": "guding",
+    "engineNature": null,
+    "engineDesc": "锁定技，当你因执行【杀】的效果而对目标角色造成伤害时，若其没有手牌，则此伤害+1。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "guding",
+      "file": "card/extra.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "distance": {
+        "attackFrom": -1
+      },
+      "skills": [
+        "guding_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7818,
+    "name": "方天画戟",
+    "quality": 1,
+    "suit": "diamond",
+    "number": 12,
+    "officialSkillIds": [
+      29
+    ],
+    "officialDesc": "攻击范围为4的武器；武器技能：当你使用【杀】时，且此【杀】是你最后的手牌，你可以额外指定至多两个目标",
+    "officialAttackRange": 4,
+    "engineId": "fangtian",
+    "engineNature": null,
+    "engineDesc": "你使用的【杀】若是你最后的手牌，你可以额外选择至多两个目标。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "fangtian",
+      "file": "card/standard.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "distance": {
+        "attackFrom": -3
+      },
+      "skills": [
+        "fangtian_skill",
+        "fangtian_guozhan"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7819,
+    "name": "寒冰剑",
+    "quality": 1,
+    "suit": "spade",
+    "number": 2,
+    "officialSkillIds": [
+      201
+    ],
+    "officialDesc": "攻击距离为2的武器；武器技能：当你使用【杀】对目标角色造成伤害时，若该角色有牌，你可以防止此伤害，改为依次弃置其两张牌",
+    "officialAttackRange": 2,
+    "engineId": "hanbing",
+    "engineNature": null,
+    "engineDesc": "当你因执行【杀】的效果而造成伤害时，若目标角色有能被弃置的牌，则你可以防止此伤害，然后依次弃置目标角色的两张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "hanbing",
+      "file": "card/standard.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "distance": {
+        "attackFrom": -1
+      },
+      "skills": [
+        "hanbing_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7820,
+    "name": "朱雀羽扇",
+    "quality": 1,
+    "suit": "diamond",
+    "number": 1,
+    "officialSkillIds": [
+      87
+    ],
+    "officialDesc": "攻击范围为4的武器；武器技能：你可以将你的任一普通【杀】当作具火焰伤害的【杀】来使用",
+    "officialAttackRange": 4,
+    "engineId": "zhuque",
+    "engineNature": null,
+    "engineDesc": "当你声明使用普【杀】后，你可以为此【杀】赋予火属性。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "zhuque",
+      "file": "card/extra.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "distance": {
+        "attackFrom": -3
+      },
+      "skills": [
+        "zhuque_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7821,
+    "name": "酒",
+    "quality": 1,
+    "suit": "diamond",
+    "number": 8,
+    "officialSkillIds": [
+      82
+    ],
+    "officialDesc": "出牌阶段，对自己使用，令自己的下一张使用的【杀】造成的伤害+1（每回合限使用1次）；任何时候，当自己进入濒死阶段时，对自己使用，立即回复1点体力值",
+    "officialAttackRange": 0,
+    "engineId": "jiu",
+    "engineNature": null,
+    "engineDesc": "①每回合限一次。出牌阶段，对你自己使用。本回合目标角色使用的下一张【杀】的伤害值基数+1。②当你处于濒死状态时，对你自己使用。目标角色回复1点体力。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "jiu",
+      "file": "card/extra.js",
+      "type": "basic",
+      "enable": "function",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7822,
+    "name": "酒",
+    "quality": 1,
+    "suit": "spade",
+    "number": 8,
+    "officialSkillIds": [
+      82
+    ],
+    "officialDesc": "出牌阶段，对自己使用，令自己的下一张使用的【杀】造成的伤害+1（每回合限使用1次）；任何时候，当自己进入濒死阶段时，对自己使用，立即回复1点体力值",
+    "officialAttackRange": 0,
+    "engineId": "jiu",
+    "engineNature": null,
+    "engineDesc": "①每回合限一次。出牌阶段，对你自己使用。本回合目标角色使用的下一张【杀】的伤害值基数+1。②当你处于濒死状态时，对你自己使用。目标角色回复1点体力。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "jiu",
+      "file": "card/extra.js",
+      "type": "basic",
+      "enable": "function",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7823,
+    "name": "酒",
+    "quality": 1,
+    "suit": "club",
+    "number": 8,
+    "officialSkillIds": [
+      82
+    ],
+    "officialDesc": "出牌阶段，对自己使用，令自己的下一张使用的【杀】造成的伤害+1（每回合限使用1次）；任何时候，当自己进入濒死阶段时，对自己使用，立即回复1点体力值",
+    "officialAttackRange": 0,
+    "engineId": "jiu",
+    "engineNature": null,
+    "engineDesc": "①每回合限一次。出牌阶段，对你自己使用。本回合目标角色使用的下一张【杀】的伤害值基数+1。②当你处于濒死状态时，对你自己使用。目标角色回复1点体力。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "jiu",
+      "file": "card/extra.js",
+      "type": "basic",
+      "enable": "function",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7824,
+    "name": "雷杀",
+    "quality": 2,
+    "suit": "club",
+    "number": 3,
+    "officialSkillIds": [
+      1
+    ],
+    "officialDesc": "你的出牌阶段，对除你外，你攻击范围内的一名角色使用，效果是对该角色造成1点伤害",
+    "officialAttackRange": null,
+    "engineId": "sha",
+    "engineNature": "thunder",
+    "engineDesc": "出牌阶段，对你攻击范围内的一名角色使用。其须使用一张【闪】，否则你对其造成1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "sha",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7825,
+    "name": "雷杀",
+    "quality": 2,
+    "suit": "spade",
+    "number": 6,
+    "officialSkillIds": [
+      1
+    ],
+    "officialDesc": "你的出牌阶段，对除你外，你攻击范围内的一名角色使用，效果是对该角色造成1点伤害",
+    "officialAttackRange": null,
+    "engineId": "sha",
+    "engineNature": "thunder",
+    "engineDesc": "出牌阶段，对你攻击范围内的一名角色使用。其须使用一张【闪】，否则你对其造成1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "sha",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7826,
+    "name": "雷杀",
+    "quality": 2,
+    "suit": "club",
+    "number": 9,
+    "officialSkillIds": [
+      1
+    ],
+    "officialDesc": "你的出牌阶段，对除你外，你攻击范围内的一名角色使用，效果是对该角色造成1点伤害",
+    "officialAttackRange": null,
+    "engineId": "sha",
+    "engineNature": "thunder",
+    "engineDesc": "出牌阶段，对你攻击范围内的一名角色使用。其须使用一张【闪】，否则你对其造成1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "sha",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7827,
+    "name": "火杀",
+    "quality": 2,
+    "suit": "heart",
+    "number": 6,
+    "officialSkillIds": [
+      1
+    ],
+    "officialDesc": "你的出牌阶段，对除你外，你攻击范围内的一名角色使用，效果是对该角色造成1点伤害",
+    "officialAttackRange": null,
+    "engineId": "sha",
+    "engineNature": "fire",
+    "engineDesc": "出牌阶段，对你攻击范围内的一名角色使用。其须使用一张【闪】，否则你对其造成1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "sha",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7828,
+    "name": "火杀",
+    "quality": 2,
+    "suit": "diamond",
+    "number": 6,
+    "officialSkillIds": [
+      1
+    ],
+    "officialDesc": "你的出牌阶段，对除你外，你攻击范围内的一名角色使用，效果是对该角色造成1点伤害",
+    "officialAttackRange": null,
+    "engineId": "sha",
+    "engineNature": "fire",
+    "engineDesc": "出牌阶段，对你攻击范围内的一名角色使用。其须使用一张【闪】，否则你对其造成1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "sha",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7829,
+    "name": "桃",
+    "quality": 2,
+    "suit": "diamond",
+    "number": 1,
+    "officialSkillIds": [
+      3
+    ],
+    "officialDesc": "桃能在两种情况下使用：1、在你的出牌阶段，你可以使用它来回复你的1点体力2、当有角色处于濒死状态时，你可以对该角色使用【桃】，防止该角色的死亡",
+    "officialAttackRange": 0,
+    "engineId": "tao",
+    "engineNature": null,
+    "engineDesc": "①出牌阶段，对自己使用，目标角色回复1点体力。②当有角色处于濒死状态时，对该角色使用。目标角色回复1点体力。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "tao",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "function",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7830,
+    "name": "桃",
+    "quality": 2,
+    "suit": "heart",
+    "number": 8,
+    "officialSkillIds": [
+      3
+    ],
+    "officialDesc": "桃能在两种情况下使用：1、在你的出牌阶段，你可以使用它来回复你的1点体力2、当有角色处于濒死状态时，你可以对该角色使用【桃】，防止该角色的死亡",
+    "officialAttackRange": 0,
+    "engineId": "tao",
+    "engineNature": null,
+    "engineDesc": "①出牌阶段，对自己使用，目标角色回复1点体力。②当有角色处于濒死状态时，对该角色使用。目标角色回复1点体力。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "tao",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "function",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7831,
+    "name": "桃",
+    "quality": 2,
+    "suit": "diamond",
+    "number": 13,
+    "officialSkillIds": [
+      3
+    ],
+    "officialDesc": "桃能在两种情况下使用：1、在你的出牌阶段，你可以使用它来回复你的1点体力2、当有角色处于濒死状态时，你可以对该角色使用【桃】，防止该角色的死亡",
+    "officialAttackRange": 0,
+    "engineId": "tao",
+    "engineNature": null,
+    "engineDesc": "①出牌阶段，对自己使用，目标角色回复1点体力。②当有角色处于濒死状态时，对该角色使用。目标角色回复1点体力。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "tao",
+      "file": "card/standard.js",
+      "type": "basic",
+      "enable": "function",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7832,
+    "name": "过河拆桥",
+    "quality": 2,
+    "suit": "heart",
+    "number": 5,
+    "officialSkillIds": [
+      5
+    ],
+    "officialDesc": "出牌阶段，对一名区域内有牌的其他角色使用。你将其区域内的一张牌弃置",
+    "officialAttackRange": 0,
+    "engineId": "guohe",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对区域里有牌的一名其他角色使用。你弃置其区域里的一张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "guohe",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7833,
+    "name": "过河拆桥",
+    "quality": 2,
+    "suit": "diamond",
+    "number": 5,
+    "officialSkillIds": [
+      5
+    ],
+    "officialDesc": "出牌阶段，对一名区域内有牌的其他角色使用。你将其区域内的一张牌弃置",
+    "officialAttackRange": 0,
+    "engineId": "guohe",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对区域里有牌的一名其他角色使用。你弃置其区域里的一张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "guohe",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7834,
+    "name": "过河拆桥",
+    "quality": 2,
+    "suit": "spade",
+    "number": 5,
+    "officialSkillIds": [
+      5
+    ],
+    "officialDesc": "出牌阶段，对一名区域内有牌的其他角色使用。你将其区域内的一张牌弃置",
+    "officialAttackRange": 0,
+    "engineId": "guohe",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对区域里有牌的一名其他角色使用。你弃置其区域里的一张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "guohe",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7835,
+    "name": "过河拆桥",
+    "quality": 2,
+    "suit": "club",
+    "number": 5,
+    "officialSkillIds": [
+      5
+    ],
+    "officialDesc": "出牌阶段，对一名区域内有牌的其他角色使用。你将其区域内的一张牌弃置",
+    "officialAttackRange": 0,
+    "engineId": "guohe",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对区域里有牌的一名其他角色使用。你弃置其区域里的一张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "guohe",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7836,
+    "name": "五谷丰登",
+    "quality": 2,
+    "suit": "heart",
+    "number": 1,
+    "officialSkillIds": [
+      6
+    ],
+    "officialDesc": "出牌阶段，对所有角色使用。你从牌堆亮出等同于目标角色数量的牌，每名目标角色选择并获得其中的一张",
+    "officialAttackRange": 0,
+    "engineId": "wugu",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对所有角色使用。（选择目标后）你从牌堆顶亮出等同于目标数量的牌，每名目标角色获得这些牌中（剩余的）的任意一张。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "wugu",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7837,
+    "name": "五谷丰登",
+    "quality": 2,
+    "suit": "heart",
+    "number": 8,
+    "officialSkillIds": [
+      6
+    ],
+    "officialDesc": "出牌阶段，对所有角色使用。你从牌堆亮出等同于目标角色数量的牌，每名目标角色选择并获得其中的一张",
+    "officialAttackRange": 0,
+    "engineId": "wugu",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对所有角色使用。（选择目标后）你从牌堆顶亮出等同于目标数量的牌，每名目标角色获得这些牌中（剩余的）的任意一张。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "wugu",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7838,
+    "name": "决斗",
+    "quality": 2,
+    "suit": "club",
+    "number": 1,
+    "officialSkillIds": [
+      8
+    ],
+    "officialDesc": "出牌阶段，对一名其他角色使用。由该角色开始，轮流打出一张【杀】，首先不出【杀】的一方受到另一方造成的一点伤害",
+    "officialAttackRange": 0,
+    "engineId": "juedou",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名其他角色使用。由其开始，其与你轮流打出一张【杀】，直到其中一方未打出【杀】为止。未打出【杀】的一方受到另一方对其造成的1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "juedou",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7839,
+    "name": "决斗",
+    "quality": 2,
+    "suit": "spade",
+    "number": 1,
+    "officialSkillIds": [
+      8
+    ],
+    "officialDesc": "出牌阶段，对一名其他角色使用。由该角色开始，轮流打出一张【杀】，首先不出【杀】的一方受到另一方造成的一点伤害",
+    "officialAttackRange": 0,
+    "engineId": "juedou",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名其他角色使用。由其开始，其与你轮流打出一张【杀】，直到其中一方未打出【杀】为止。未打出【杀】的一方受到另一方对其造成的1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "juedou",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7840,
+    "name": "决斗",
+    "quality": 2,
+    "suit": "diamond",
+    "number": 1,
+    "officialSkillIds": [
+      8
+    ],
+    "officialDesc": "出牌阶段，对一名其他角色使用。由该角色开始，轮流打出一张【杀】，首先不出【杀】的一方受到另一方造成的一点伤害",
+    "officialAttackRange": 0,
+    "engineId": "juedou",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名其他角色使用。由其开始，其与你轮流打出一张【杀】，直到其中一方未打出【杀】为止。未打出【杀】的一方受到另一方对其造成的1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "juedou",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7841,
+    "name": "决斗",
+    "quality": 2,
+    "suit": "heart",
+    "number": 1,
+    "officialSkillIds": [
+      8
+    ],
+    "officialDesc": "出牌阶段，对一名其他角色使用。由该角色开始，轮流打出一张【杀】，首先不出【杀】的一方受到另一方造成的一点伤害",
+    "officialAttackRange": 0,
+    "engineId": "juedou",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名其他角色使用。由其开始，其与你轮流打出一张【杀】，直到其中一方未打出【杀】为止。未打出【杀】的一方受到另一方对其造成的1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "juedou",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7842,
+    "name": "桃园结义",
+    "quality": 2,
+    "suit": "heart",
+    "number": 3,
+    "officialSkillIds": [
+      12
+    ],
+    "officialDesc": "出牌阶段，对所有角色使用。每名目标角色回复1点体力",
+    "officialAttackRange": 0,
+    "engineId": "taoyuan",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对所有角色使用。每名目标角色回复1点体力。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "taoyuan",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7843,
+    "name": "借刀杀人",
+    "quality": 2,
+    "suit": "spade",
+    "number": 13,
+    "officialSkillIds": [
+      14
+    ],
+    "officialDesc": "出牌阶段，对装备区里有武器牌的一名其他角色使用。该角色需对其攻击范围内，由你指定的另一名角色使用一张【杀】，否则将装备区里的武器牌交给你",
+    "officialAttackRange": 0,
+    "engineId": "jiedao",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对装备区里有武器牌且有使用【杀】的目标的一名其他角色使用。令其对你指定的一名角色使用一张【杀】，否则将其装备区里的武器牌交给你。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "jiedao",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7844,
+    "name": "火攻",
+    "quality": 2,
+    "suit": "heart",
+    "number": 5,
+    "officialSkillIds": [
+      83
+    ],
+    "officialDesc": "出牌阶段，对一名有手牌的角色使用。该角色展示一张手牌，然后若你弃置一张与所展示牌相同花色的手牌，则【火攻】对其造成1点火焰伤害",
+    "officialAttackRange": 0,
+    "engineId": "huogong",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名有手牌的角色使用。目标角色展示一张手牌A，然后你可以弃置一张与A花色相同的手牌，对目标造成1点火属性伤害。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "huogong",
+      "file": "card/extra.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7845,
+    "name": "火攻",
+    "quality": 2,
+    "suit": "heart",
+    "number": 6,
+    "officialSkillIds": [
+      83
+    ],
+    "officialDesc": "出牌阶段，对一名有手牌的角色使用。该角色展示一张手牌，然后若你弃置一张与所展示牌相同花色的手牌，则【火攻】对其造成1点火焰伤害",
+    "officialAttackRange": 0,
+    "engineId": "huogong",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名有手牌的角色使用。目标角色展示一张手牌A，然后你可以弃置一张与A花色相同的手牌，对目标造成1点火属性伤害。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "huogong",
+      "file": "card/extra.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7846,
+    "name": "火攻",
+    "quality": 2,
+    "suit": "diamond",
+    "number": 13,
+    "officialSkillIds": [
+      83
+    ],
+    "officialDesc": "出牌阶段，对一名有手牌的角色使用。该角色展示一张手牌，然后若你弃置一张与所展示牌相同花色的手牌，则【火攻】对其造成1点火焰伤害",
+    "officialAttackRange": 0,
+    "engineId": "huogong",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名有手牌的角色使用。目标角色展示一张手牌A，然后你可以弃置一张与A花色相同的手牌，对目标造成1点火属性伤害。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "huogong",
+      "file": "card/extra.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7847,
+    "name": "青釭剑",
+    "quality": 2,
+    "suit": "spade",
+    "number": 6,
+    "officialSkillIds": [
+      25
+    ],
+    "officialDesc": "攻击范围为2的武器；武器技能：锁定技，当你使用【杀】指定一名角色为目标后，无视其防具",
+    "officialAttackRange": 2,
+    "engineId": "qinggang",
+    "engineNature": null,
+    "engineDesc": "锁定技，当你使用【杀】指定一名目标角色后，你令其防具技能无效直到此【杀】被抵消或造成伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "qinggang",
+      "file": "card/standard.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "distance": {
+        "attackFrom": -1
+      },
+      "skills": [
+        "qinggang_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7848,
+    "name": "藤甲",
+    "quality": 2,
+    "suit": "spade",
+    "number": 2,
+    "officialSkillIds": [
+      88
+    ],
+    "officialDesc": "防具效果：锁定技，【南蛮入侵】、【万箭齐发】和普通【杀】对你无效。每次受到火焰伤害时，该伤害+1",
+    "officialAttackRange": 0,
+    "engineId": "tengjia",
+    "engineNature": null,
+    "engineDesc": "锁定技。①【南蛮入侵】、【万箭齐发】和普【杀】对你无效。②当你受到火属性伤害时，此伤害+1。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "tengjia",
+      "file": "card/extra.js",
+      "type": "equip",
+      "subtype": "equip2",
+      "skills": [
+        "tengjia1",
+        "tengjia2",
+        "tengjia3"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7849,
+    "name": "藤甲",
+    "quality": 2,
+    "suit": "club",
+    "number": 2,
+    "officialSkillIds": [
+      88
+    ],
+    "officialDesc": "防具效果：锁定技，【南蛮入侵】、【万箭齐发】和普通【杀】对你无效。每次受到火焰伤害时，该伤害+1",
+    "officialAttackRange": 0,
+    "engineId": "tengjia",
+    "engineNature": null,
+    "engineDesc": "锁定技。①【南蛮入侵】、【万箭齐发】和普【杀】对你无效。②当你受到火属性伤害时，此伤害+1。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "tengjia",
+      "file": "card/extra.js",
+      "type": "equip",
+      "subtype": "equip2",
+      "skills": [
+        "tengjia1",
+        "tengjia2",
+        "tengjia3"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7850,
+    "name": "木牛流马",
+    "quality": 3,
+    "suit": "diamond",
+    "number": 5,
+    "officialSkillIds": [
+      700
+    ],
+    "officialDesc": "出牌阶段限一次，你可以将一张手牌置于此装备牌下。若如此做，你可以将此装备牌移动到一名其他角色的装备区里。你可以将此牌下的牌视为你手牌般使用或打出。",
+    "officialAttackRange": 0,
+    "engineId": "muniu",
+    "engineNature": null,
+    "engineDesc": "①出牌阶段限一次，你可以将一张手牌扣置于你装备区里的【木牛流马】下，然后你可以将【木牛流马】移动到一名其他角色的装备区里。②你可以将【木牛流马】下的牌如手牌般使用或打出。③当你失去装备区的【木牛流马】后，你刷新〖木牛流马①〗的使用次数限制。若此牌不是因置入其他角色的装备区而失去的，则你将【木牛流马】下的所有牌置入弃牌堆。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "muniu",
+      "file": "card/extra.js",
+      "type": "equip",
+      "subtype": "equip5",
+      "skills": [
+        "muniu_skill",
+        "muniu_skill7"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7851,
+    "name": "无中生有",
+    "quality": 3,
+    "suit": "heart",
+    "number": 2,
+    "officialSkillIds": [
+      7
+    ],
+    "officialDesc": "出牌阶段，对你使用。摸两张牌",
+    "officialAttackRange": 0,
+    "engineId": "wuzhong",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对你使用。你摸两张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "wuzhong",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7852,
+    "name": "无中生有",
+    "quality": 3,
+    "suit": "heart",
+    "number": 4,
+    "officialSkillIds": [
+      7
+    ],
+    "officialDesc": "出牌阶段，对你使用。摸两张牌",
+    "officialAttackRange": 0,
+    "engineId": "wuzhong",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对你使用。你摸两张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "wuzhong",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7853,
+    "name": "无中生有",
+    "quality": 3,
+    "suit": "heart",
+    "number": 6,
+    "officialSkillIds": [
+      7
+    ],
+    "officialDesc": "出牌阶段，对你使用。摸两张牌",
+    "officialAttackRange": 0,
+    "engineId": "wuzhong",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对你使用。你摸两张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "wuzhong",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7854,
+    "name": "无中生有",
+    "quality": 3,
+    "suit": "heart",
+    "number": 8,
+    "officialSkillIds": [
+      7
+    ],
+    "officialDesc": "出牌阶段，对你使用。摸两张牌",
+    "officialAttackRange": 0,
+    "engineId": "wuzhong",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对你使用。你摸两张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "wuzhong",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7855,
+    "name": "顺手牵羊",
+    "quality": 3,
+    "suit": "diamond",
+    "number": 5,
+    "officialSkillIds": [
+      4
+    ],
+    "officialDesc": "出牌阶段，对距离为1且区域内有牌的一名其他角色使用。你获得其区域内的一张牌",
+    "officialAttackRange": 0,
+    "engineId": "shunshou",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对距离为1且区域里有牌的一名其他角色使用。你获得其区域里的一张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "shunshou",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7856,
+    "name": "顺手牵羊",
+    "quality": 3,
+    "suit": "diamond",
+    "number": 6,
+    "officialSkillIds": [
+      4
+    ],
+    "officialDesc": "出牌阶段，对距离为1且区域内有牌的一名其他角色使用。你获得其区域内的一张牌",
+    "officialAttackRange": 0,
+    "engineId": "shunshou",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对距离为1且区域里有牌的一名其他角色使用。你获得其区域里的一张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "shunshou",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7857,
+    "name": "顺手牵羊",
+    "quality": 3,
+    "suit": "spade",
+    "number": 5,
+    "officialSkillIds": [
+      4
+    ],
+    "officialDesc": "出牌阶段，对距离为1且区域内有牌的一名其他角色使用。你获得其区域内的一张牌",
+    "officialAttackRange": 0,
+    "engineId": "shunshou",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对距离为1且区域里有牌的一名其他角色使用。你获得其区域里的一张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "shunshou",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7858,
+    "name": "顺手牵羊",
+    "quality": 3,
+    "suit": "spade",
+    "number": 6,
+    "officialSkillIds": [
+      4
+    ],
+    "officialDesc": "出牌阶段，对距离为1且区域内有牌的一名其他角色使用。你获得其区域内的一张牌",
+    "officialAttackRange": 0,
+    "engineId": "shunshou",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对距离为1且区域里有牌的一名其他角色使用。你获得其区域里的一张牌。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "shunshou",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7859,
+    "name": "无懈可击",
+    "quality": 3,
+    "suit": "club",
+    "number": 13,
+    "officialSkillIds": [
+      13
+    ],
+    "officialDesc": "抵消目标锦囊对一名角色或一种势力产生的效果；或抵消另一张【无懈可击】产生的效果",
+    "officialAttackRange": 0,
+    "engineId": "wuxie",
+    "engineNature": null,
+    "engineDesc": "一张锦囊牌生效前，对此牌使用。抵消此牌对一名角色产生的效果，或抵消另一张【无懈可击】产生的效果。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "wuxie",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7860,
+    "name": "无懈可击",
+    "quality": 3,
+    "suit": "spade",
+    "number": 13,
+    "officialSkillIds": [
+      13
+    ],
+    "officialDesc": "抵消目标锦囊对一名角色或一种势力产生的效果；或抵消另一张【无懈可击】产生的效果",
+    "officialAttackRange": 0,
+    "engineId": "wuxie",
+    "engineNature": null,
+    "engineDesc": "一张锦囊牌生效前，对此牌使用。抵消此牌对一名角色产生的效果，或抵消另一张【无懈可击】产生的效果。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "wuxie",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7861,
+    "name": "无懈可击",
+    "quality": 3,
+    "suit": "diamond",
+    "number": 13,
+    "officialSkillIds": [
+      13
+    ],
+    "officialDesc": "抵消目标锦囊对一名角色或一种势力产生的效果；或抵消另一张【无懈可击】产生的效果",
+    "officialAttackRange": 0,
+    "engineId": "wuxie",
+    "engineNature": null,
+    "engineDesc": "一张锦囊牌生效前，对此牌使用。抵消此牌对一名角色产生的效果，或抵消另一张【无懈可击】产生的效果。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "wuxie",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7862,
+    "name": "南蛮入侵",
+    "quality": 3,
+    "suit": "club",
+    "number": 13,
+    "officialSkillIds": [
+      9
+    ],
+    "officialDesc": "出牌阶段，对所有其他角色使用。每名目标角色需打出一张【杀】，否则受到1点伤害",
+    "officialAttackRange": 0,
+    "engineId": "nanman",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对所有其他角色使用。每名目标角色需打出一张【杀】，否则受到1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "nanman",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7863,
+    "name": "南蛮入侵",
+    "quality": 3,
+    "suit": "spade",
+    "number": 1,
+    "officialSkillIds": [
+      9
+    ],
+    "officialDesc": "出牌阶段，对所有其他角色使用。每名目标角色需打出一张【杀】，否则受到1点伤害",
+    "officialAttackRange": 0,
+    "engineId": "nanman",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对所有其他角色使用。每名目标角色需打出一张【杀】，否则受到1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "nanman",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7864,
+    "name": "南蛮入侵",
+    "quality": 3,
+    "suit": "spade",
+    "number": 13,
+    "officialSkillIds": [
+      9
+    ],
+    "officialDesc": "出牌阶段，对所有其他角色使用。每名目标角色需打出一张【杀】，否则受到1点伤害",
+    "officialAttackRange": 0,
+    "engineId": "nanman",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对所有其他角色使用。每名目标角色需打出一张【杀】，否则受到1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "nanman",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7865,
+    "name": "兵粮寸断",
+    "quality": 3,
+    "suit": "club",
+    "number": 1,
+    "officialSkillIds": [
+      84
+    ],
+    "officialDesc": "出牌阶段，对距离为1的一名其他角色使用。将【兵粮寸断】放置于该角色的判定区里，若判定结果不为梅花，跳过其摸牌阶段",
+    "officialAttackRange": 0,
+    "engineId": "bingliang",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名距离为1的其他角色使用。目标角色于其判定阶段进行判定：若判定结果不为梅花，则其跳过下一个摸牌阶段。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "bingliang",
+      "file": "card/extra.js",
+      "type": "delay",
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7866,
+    "name": "兵粮寸断",
+    "quality": 3,
+    "suit": "club",
+    "number": 13,
+    "officialSkillIds": [
+      84
+    ],
+    "officialDesc": "出牌阶段，对距离为1的一名其他角色使用。将【兵粮寸断】放置于该角色的判定区里，若判定结果不为梅花，跳过其摸牌阶段",
+    "officialAttackRange": 0,
+    "engineId": "bingliang",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名距离为1的其他角色使用。目标角色于其判定阶段进行判定：若判定结果不为梅花，则其跳过下一个摸牌阶段。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "bingliang",
+      "file": "card/extra.js",
+      "type": "delay",
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7867,
+    "name": "白银狮子",
+    "quality": 3,
+    "suit": "club",
+    "number": 1,
+    "officialSkillIds": [
+      89
+    ],
+    "officialDesc": "防具效果：锁定技，每次你受到伤害时，最多承受1点伤害（防止多余的伤害）；当你失去装备区里的白银狮子时，你回复1点体力值",
+    "officialAttackRange": 0,
+    "engineId": "baiyin",
+    "engineNature": null,
+    "engineDesc": "锁定技。①当你受到伤害时，若此伤害大于1，则你将伤害值扣减至1点。②当你失去装备区内的【白银狮子】后，你回复1点体力。",
+    "engineSource": "card/extra.js",
+    "engineCard": {
+      "id": "baiyin",
+      "file": "card/extra.js",
+      "type": "equip",
+      "subtype": "equip2",
+      "skills": [
+        "baiyin_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7868,
+    "name": "贯石斧",
+    "quality": 3,
+    "suit": "diamond",
+    "number": 5,
+    "officialSkillIds": [
+      28
+    ],
+    "officialDesc": "攻击范围为3的武器；武器技能：当你使用的【杀】被抵消时，你可以弃置两张牌，则此【杀】依然造成伤害",
+    "officialAttackRange": 3,
+    "engineId": "guanshi",
+    "engineNature": null,
+    "engineDesc": "当你使用的【杀】被目标角色使用的【闪】抵消时，你可以弃置两张牌，令此【杀】依然对其造成伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "guanshi",
+      "file": "card/standard.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "distance": {
+        "attackFrom": -2
+      },
+      "skills": [
+        "guanshi_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7869,
+    "name": "八卦阵",
+    "quality": 3,
+    "suit": "club",
+    "number": 2,
+    "officialSkillIds": [
+      16
+    ],
+    "officialDesc": "每当你需要使用或打出一张【闪】时，你可以进行一次判定：若判定结果为红色，则视为你使用或打出了一张【闪】",
+    "officialAttackRange": 0,
+    "engineId": "bagua",
+    "engineNature": null,
+    "engineDesc": "当你需要使用或打出一张【闪】时，你可以进行判定。若结果为红色，则你视为使用或打出一张【闪】。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "bagua",
+      "file": "card/standard.js",
+      "type": "equip",
+      "subtype": "equip2",
+      "skills": [
+        "bagua_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7870,
+    "name": "八卦阵",
+    "quality": 3,
+    "suit": "spade",
+    "number": 2,
+    "officialSkillIds": [
+      16
+    ],
+    "officialDesc": "每当你需要使用或打出一张【闪】时，你可以进行一次判定：若判定结果为红色，则视为你使用或打出了一张【闪】",
+    "officialAttackRange": 0,
+    "engineId": "bagua",
+    "engineNature": null,
+    "engineDesc": "当你需要使用或打出一张【闪】时，你可以进行判定。若结果为红色，则你视为使用或打出一张【闪】。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "bagua",
+      "file": "card/standard.js",
+      "type": "equip",
+      "subtype": "equip2",
+      "skills": [
+        "bagua_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7871,
+    "name": "仁王盾",
+    "quality": 3,
+    "suit": "club",
+    "number": 2,
+    "officialSkillIds": [
+      200
+    ],
+    "officialDesc": "锁定技，黑色的【杀】对你无效",
+    "officialAttackRange": 0,
+    "engineId": "renwang",
+    "engineNature": null,
+    "engineDesc": "锁定技，黑色【杀】对你无效。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "renwang",
+      "file": "card/standard.js",
+      "type": "equip",
+      "subtype": "equip2",
+      "skills": [
+        "renwang_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7872,
+    "name": "万箭齐发",
+    "quality": 4,
+    "suit": "diamond",
+    "number": 1,
+    "officialSkillIds": [
+      10
+    ],
+    "officialDesc": "出牌阶段，对所有其他角色使用。每名目标角色需打出一张【闪】，否则受到1点伤害",
+    "officialAttackRange": 0,
+    "engineId": "wanjian",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对所有其他角色使用。每名目标角色需打出一张【闪】，否则受到1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "wanjian",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7873,
+    "name": "万箭齐发",
+    "quality": 4,
+    "suit": "diamond",
+    "number": 13,
+    "officialSkillIds": [
+      10
+    ],
+    "officialDesc": "出牌阶段，对所有其他角色使用。每名目标角色需打出一张【闪】，否则受到1点伤害",
+    "officialAttackRange": 0,
+    "engineId": "wanjian",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对所有其他角色使用。每名目标角色需打出一张【闪】，否则受到1点伤害。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "wanjian",
+      "file": "card/standard.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7874,
+    "name": "诸葛连弩",
+    "quality": 4,
+    "suit": "club",
+    "number": 2,
+    "officialSkillIds": [
+      23
+    ],
+    "officialDesc": "攻击范围为1的武器；武器技能：出牌阶段，你可以使用任意数量的【杀】",
+    "officialAttackRange": 1,
+    "engineId": "zhuge",
+    "engineNature": null,
+    "engineDesc": "锁定技，你于出牌阶段内使用【杀】无次数限制。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "zhuge",
+      "file": "card/standard.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "skills": [
+        "zhuge_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7875,
+    "name": "诸葛连弩",
+    "quality": 4,
+    "suit": "diamond",
+    "number": 3,
+    "officialSkillIds": [
+      23
+    ],
+    "officialDesc": "攻击范围为1的武器；武器技能：出牌阶段，你可以使用任意数量的【杀】",
+    "officialAttackRange": 1,
+    "engineId": "zhuge",
+    "engineNature": null,
+    "engineDesc": "锁定技，你于出牌阶段内使用【杀】无次数限制。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "zhuge",
+      "file": "card/standard.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "skills": [
+        "zhuge_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7876,
+    "name": "乐不思蜀",
+    "quality": 4,
+    "suit": "heart",
+    "number": 8,
+    "officialSkillIds": [
+      15
+    ],
+    "officialDesc": "出牌阶段，对一名其他角色使用。将【乐不思蜀】放置于该角色的判定区里，若判定结果不为红桃，则跳过其出牌阶段",
+    "officialAttackRange": 0,
+    "engineId": "lebu",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名其他角色使用。若判定结果不为红桃，跳过其出牌阶段。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "lebu",
+      "file": "card/standard.js",
+      "type": "delay",
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 7877,
+    "name": "乐不思蜀",
+    "quality": 4,
+    "suit": "diamond",
+    "number": 8,
+    "officialSkillIds": [
+      15
+    ],
+    "officialDesc": "出牌阶段，对一名其他角色使用。将【乐不思蜀】放置于该角色的判定区里，若判定结果不为红桃，则跳过其出牌阶段",
+    "officialAttackRange": 0,
+    "engineId": "lebu",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名其他角色使用。若判定结果不为红桃，跳过其出牌阶段。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "lebu",
+      "file": "card/standard.js",
+      "type": "delay",
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 8001,
+    "name": "三尖两刃刀",
+    "quality": 2,
+    "suit": "diamond",
+    "number": 12,
+    "officialSkillIds": [
+      2050
+    ],
+    "officialDesc": "攻击距离为3的武器，武器技能：你使用【杀】对目标角色造成伤害后，可弃置一张手牌并对该角色距离为1的另一名其他角色造成1点伤害",
+    "officialAttackRange": 3,
+    "engineId": "sanjian",
+    "engineNature": null,
+    "engineDesc": "当你因执行【杀】而对A造成伤害后，你可以弃置一张牌并选择一名其他角色B（A至B的距离需为1）。你对B造成1点伤害。",
+    "engineSource": "card/guozhan.js",
+    "engineCard": {
+      "id": "sanjian",
+      "file": "card/guozhan.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "distance": {
+        "attackFrom": -2
+      },
+      "skills": [
+        "sanjian_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "version-difference",
+    "requiresAdapter": true,
+    "note": "Official cost is one hand card; engine permits any card including equipment."
+  },
+  {
+    "id": 8002,
+    "name": "水淹七军",
+    "quality": 2,
+    "suit": "diamond",
+    "number": 4,
+    "officialSkillIds": [
+      9010
+    ],
+    "officialDesc": "出牌阶段，对至多两名角色使用，第一位目标受到一点雷电伤害并弃置一张牌，第二位目标受到一点雷电伤害并摸一张牌。",
+    "officialAttackRange": 0,
+    "engineId": "shuiyanqijunx",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名其他角色使用。目标角色选择一项：⒈弃置装备区里的所有牌（至少一张）。⒉受到你造成的1点雷电伤害。",
+    "engineSource": "card/guozhan.js",
+    "engineCard": {
+      "id": "shuiyanqijunx",
+      "file": "card/guozhan.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "version-difference",
+    "requiresAdapter": true,
+    "note": "Same name has a different effect in the engine; implement the officialSkillIds description independently."
+  },
+  {
+    "id": 8003,
+    "name": "水淹七军",
+    "quality": 2,
+    "suit": "club",
+    "number": 4,
+    "officialSkillIds": [
+      9010
+    ],
+    "officialDesc": "出牌阶段，对至多两名角色使用，第一位目标受到一点雷电伤害并弃置一张牌，第二位目标受到一点雷电伤害并摸一张牌。",
+    "officialAttackRange": 0,
+    "engineId": "shuiyanqijunx",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名其他角色使用。目标角色选择一项：⒈弃置装备区里的所有牌（至少一张）。⒉受到你造成的1点雷电伤害。",
+    "engineSource": "card/guozhan.js",
+    "engineCard": {
+      "id": "shuiyanqijunx",
+      "file": "card/guozhan.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "version-difference",
+    "requiresAdapter": true,
+    "note": "Same name has a different effect in the engine; implement the officialSkillIds description independently."
+  },
+  {
+    "id": 8004,
+    "name": "落井下石",
+    "quality": 2,
+    "suit": "heart",
+    "number": 4,
+    "officialSkillIds": [
+      9011
+    ],
+    "officialDesc": "出牌阶段，对所有受伤的角色使用，目标依次受到一点伤害。",
+    "officialAttackRange": 0,
+    "engineId": "mb_luojingxiashi",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名角色使用，其下次受到伤害后，失去等量体力。",
+    "engineSource": "card/huodong.js",
+    "engineCard": {
+      "id": "mb_luojingxiashi",
+      "file": "card/huodong.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "version-difference",
+    "requiresAdapter": true,
+    "note": "Same name has a different effect in the engine; implement the officialSkillIds description independently."
+  },
+  {
+    "id": 8005,
+    "name": "落井下石",
+    "quality": 2,
+    "suit": "spade",
+    "number": 4,
+    "officialSkillIds": [
+      9011
+    ],
+    "officialDesc": "出牌阶段，对所有受伤的角色使用，目标依次受到一点伤害。",
+    "officialAttackRange": 0,
+    "engineId": "mb_luojingxiashi",
+    "engineNature": null,
+    "engineDesc": "出牌阶段，对一名角色使用，其下次受到伤害后，失去等量体力。",
+    "engineSource": "card/huodong.js",
+    "engineCard": {
+      "id": "mb_luojingxiashi",
+      "file": "card/huodong.js",
+      "type": "trick",
+      "enable": "boolean",
+      "fullskin": true
+    },
+    "confidence": "version-difference",
+    "requiresAdapter": true,
+    "note": "Same name has a different effect in the engine; implement the officialSkillIds description independently."
+  },
+  {
+    "id": 8006,
+    "name": "青龙偃月刀",
+    "quality": 2,
+    "suit": "spade",
+    "number": 5,
+    "officialSkillIds": [
+      26
+    ],
+    "officialDesc": "攻击范围为3的武器；武器技能：当你使用的【杀】被【闪】抵消时，你可以对相同的目标再使用一张【杀】",
+    "officialAttackRange": 3,
+    "engineId": "qinglong",
+    "engineNature": null,
+    "engineDesc": "当你使用的【杀】被目标角色使用的【闪】抵消时，你可以对其使用一张【杀】（无距离限制）。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "qinglong",
+      "file": "card/standard.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "distance": {
+        "attackFrom": -2
+      },
+      "skills": [
+        "qinglong_skill",
+        "qinglong_guozhan"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 8007,
+    "name": "丈八蛇矛",
+    "quality": 2,
+    "suit": "spade",
+    "number": 12,
+    "officialSkillIds": [
+      27
+    ],
+    "officialDesc": "攻击范围为3的武器；武器技能：你可以将两张手牌当【杀】使用或打出",
+    "officialAttackRange": 3,
+    "engineId": "zhangba",
+    "engineNature": null,
+    "engineDesc": "你可以将两张手牌当【杀】使用或打出。",
+    "engineSource": "card/standard.js",
+    "engineCard": {
+      "id": "zhangba",
+      "file": "card/standard.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "distance": {
+        "attackFrom": -2
+      },
+      "skills": [
+        "zhangba_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 8008,
+    "name": "李代桃僵",
+    "quality": 3,
+    "suit": "spade",
+    "number": 1,
+    "officialSkillIds": [
+      902
+    ],
+    "officialDesc": "出牌阶段，对一名其他角色使用。随机分配你和其的手牌",
+    "officialAttackRange": 0,
+    "engineId": null,
+    "engineNature": null,
+    "engineDesc": null,
+    "engineSource": null,
+    "engineCard": null,
+    "confidence": "missing",
+    "requiresAdapter": true,
+    "note": ""
+  },
+  {
+    "id": 8009,
+    "name": "李代桃僵",
+    "quality": 3,
+    "suit": "spade",
+    "number": 12,
+    "officialSkillIds": [
+      902
+    ],
+    "officialDesc": "出牌阶段，对一名其他角色使用。随机分配你和其的手牌",
+    "officialAttackRange": 0,
+    "engineId": null,
+    "engineNature": null,
+    "engineDesc": null,
+    "engineSource": null,
+    "engineCard": null,
+    "confidence": "missing",
+    "requiresAdapter": true,
+    "note": ""
+  },
+  {
+    "id": 8010,
+    "name": "斗转星移",
+    "quality": 3,
+    "suit": "diamond",
+    "number": 1,
+    "officialSkillIds": [
+      900
+    ],
+    "officialDesc": "出牌阶段，对一名其他角色使用。随机分配你和其的体力（至少为1且无法超出上限）。",
+    "officialAttackRange": 0,
+    "engineId": null,
+    "engineNature": null,
+    "engineDesc": null,
+    "engineSource": null,
+    "engineCard": null,
+    "confidence": "missing",
+    "requiresAdapter": true,
+    "note": ""
+  },
+  {
+    "id": 8011,
+    "name": "斗转星移",
+    "quality": 3,
+    "suit": "diamond",
+    "number": 12,
+    "officialSkillIds": [
+      900
+    ],
+    "officialDesc": "出牌阶段，对一名其他角色使用。随机分配你和其的体力（至少为1且无法超出上限）。",
+    "officialAttackRange": 0,
+    "engineId": null,
+    "engineNature": null,
+    "engineDesc": null,
+    "engineSource": null,
+    "engineCard": null,
+    "confidence": "missing",
+    "requiresAdapter": true,
+    "note": ""
+  },
+  {
+    "id": 8012,
+    "name": "草船借箭",
+    "quality": 3,
+    "suit": "club",
+    "number": 11,
+    "officialSkillIds": [
+      1303
+    ],
+    "officialDesc": "当一张【杀】或伤害类锦囊牌对你生效前，对此牌使用。抵消此牌对你的效果，然后在此牌结算结束后，获得之。",
+    "officialAttackRange": 0,
+    "engineId": "caochuan",
+    "engineNature": null,
+    "engineDesc": "当带有「伤害」标签的基本牌或普通锦囊牌对你生效前，对此牌使用。抵消此牌对你产生的效果。当此牌结算完成后，你获得此牌对应的所有实体牌。",
+    "engineSource": "card/zhulu.js",
+    "engineCard": {
+      "id": "caochuan",
+      "file": "card/zhulu.js",
+      "type": "trick",
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": "Engine also permits any damage-tag basic card; currently army basic damage card is Sha, so the configured deck matches."
+  },
+  {
+    "id": 8013,
+    "name": "草船借箭",
+    "quality": 3,
+    "suit": "club",
+    "number": 12,
+    "officialSkillIds": [
+      1303
+    ],
+    "officialDesc": "当一张【杀】或伤害类锦囊牌对你生效前，对此牌使用。抵消此牌对你的效果，然后在此牌结算结束后，获得之。",
+    "officialAttackRange": 0,
+    "engineId": "caochuan",
+    "engineNature": null,
+    "engineDesc": "当带有「伤害」标签的基本牌或普通锦囊牌对你生效前，对此牌使用。抵消此牌对你产生的效果。当此牌结算完成后，你获得此牌对应的所有实体牌。",
+    "engineSource": "card/zhulu.js",
+    "engineCard": {
+      "id": "caochuan",
+      "file": "card/zhulu.js",
+      "type": "trick",
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": "Engine also permits any damage-tag basic card; currently army basic damage card is Sha, so the configured deck matches."
+  },
+  {
+    "id": 8014,
+    "name": "涯角枪",
+    "quality": 3,
+    "suit": "diamond",
+    "number": 5,
+    "officialSkillIds": [
+      1306
+    ],
+    "officialDesc": "当你于回合外使用黑色牌时，若此牌是你本回合第一次使用黑色牌，则当此牌结算结束后，你可以获得之。",
+    "officialAttackRange": 3,
+    "engineId": "yajiaoqiang",
+    "engineNature": null,
+    "engineDesc": "当你于一名其他角色的回合内第一次使用的黑色牌结算完成后，你可以获得此牌对应的所有实体牌。",
+    "engineSource": "card/zhulu.js",
+    "engineCard": {
+      "id": "yajiaoqiang",
+      "file": "card/zhulu.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "distance": {
+        "attackFrom": -2
+      },
+      "skills": [
+        "yajiaoqiang_skill"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": "Engine requires another character turn, official says outside own turn; verify extra action/out-of-turn usage semantics."
+  },
+  {
+    "id": 8015,
+    "name": "项羽刀",
+    "quality": 3,
+    "suit": "spade",
+    "number": 1,
+    "officialSkillIds": [
+      3101
+    ],
+    "officialDesc": "当你使用【杀】指定目标后，你可以获得其一张牌。",
+    "officialAttackRange": 2,
+    "engineId": null,
+    "engineNature": null,
+    "engineDesc": null,
+    "engineSource": null,
+    "engineCard": null,
+    "confidence": "missing",
+    "requiresAdapter": true,
+    "note": ""
+  },
+  {
+    "id": 8016,
+    "name": "红缎枪",
+    "quality": 4,
+    "suit": "heart",
+    "number": 1,
+    "officialSkillIds": [
+      872
+    ],
+    "officialDesc": "每回合限一次，当你使用【杀】造成伤害后，你可以进行一次判定，若结果为红色，你回复1点体力。若结果为黑色，你摸两张牌。",
+    "officialAttackRange": 3,
+    "engineId": "pyzhuren_heart",
+    "engineNature": null,
+    "engineDesc": "每回合限一次，当你使用【杀】造成伤害后，你可以进行判定，若结果为：红色，你回复1点体力；黑色：你摸两张牌。",
+    "engineSource": "character/xianding/card.js",
+    "engineCard": {
+      "id": "pyzhuren_heart",
+      "file": "character/xianding/card.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "derivation": "puyuan",
+      "distance": {
+        "attackFrom": -2
+      },
+      "skills": [
+        "pyzhuren_heart"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 8017,
+    "name": "烈淬刀",
+    "quality": 4,
+    "suit": "diamond",
+    "number": 1,
+    "officialSkillIds": [
+      873
+    ],
+    "officialDesc": "你使用【杀】对目标角色造成伤害时，你可以弃置一张牌，令此伤害+1；出牌阶段你可以多使用一张【杀】。",
+    "officialAttackRange": 2,
+    "engineId": "pyzhuren_diamond",
+    "engineNature": null,
+    "engineDesc": "每回合限两次，当你使用【杀】对目标角色造成伤害时，你可以弃置一张牌，令此伤害+1。你使用【杀】的次数上限+1。",
+    "engineSource": "character/xianding/card.js",
+    "engineCard": {
+      "id": "pyzhuren_diamond",
+      "file": "character/xianding/card.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "derivation": "puyuan",
+      "distance": {
+        "attackFrom": -1
+      },
+      "skills": [
+        "pyzhuren_diamond"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "version-difference",
+    "requiresAdapter": true,
+    "note": "Engine pyzhuren_diamond limits damage boost to twice per turn; official 873 has no such limit."
+  },
+  {
+    "id": 8018,
+    "name": "水波剑",
+    "quality": 4,
+    "suit": "club",
+    "number": 1,
+    "officialSkillIds": [
+      874
+    ],
+    "officialDesc": "每回合限两次，你使用普通锦囊牌或【杀】时，你可以多选一个目标。你失去装备区里的【水波剑】时，回复1点体力。",
+    "officialAttackRange": 2,
+    "engineId": "pyzhuren_club",
+    "engineNature": null,
+    "engineDesc": "每回合限两次，当你使用普通锦囊牌或【杀】时，你可以为此牌增加一个目标。当你失去装备区里的【水波剑】后，你回复1点体力。",
+    "engineSource": "character/xianding/card.js",
+    "engineCard": {
+      "id": "pyzhuren_club",
+      "file": "character/xianding/card.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "derivation": "puyuan",
+      "distance": {
+        "attackFrom": -1
+      },
+      "skills": [
+        "pyzhuren_club"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 8019,
+    "name": "混毒弯匕",
+    "quality": 4,
+    "suit": "spade",
+    "number": 1,
+    "officialSkillIds": [
+      875
+    ],
+    "officialDesc": "你使用【杀】指定目标后，你可以令目标角色失去X点体力(X为此武器本回合发动技能次数且最多为5）。",
+    "officialAttackRange": 1,
+    "engineId": "pyzhuren_spade",
+    "engineNature": null,
+    "engineDesc": "当你使用【杀】指定目标后，你可令其失去X点体力（X为此技能本回合内发动过的次数且至多为5）。",
+    "engineSource": "character/xianding/card.js",
+    "engineCard": {
+      "id": "pyzhuren_spade",
+      "file": "character/xianding/card.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "derivation": "puyuan",
+      "skills": [
+        "pyzhuren_spade"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 8020,
+    "name": "天雷刃",
+    "quality": 4,
+    "suit": "spade",
+    "number": 1,
+    "officialSkillIds": [
+      876
+    ],
+    "officialDesc": "你使用【杀】指定目标后，可令其进行一次判定，若结果为黑桃，该角色受到3点雷电伤害；若结果为梅花，该角色受到1点雷电伤害且你回复1点体力并摸一张牌。",
+    "officialAttackRange": 4,
+    "engineId": "pyzhuren_shandian",
+    "engineNature": null,
+    "engineDesc": "当你使用【杀】指定目标后，可令其进行判定，若结果为：黑桃，其受到3点雷属性伤害；梅花，其受到1点雷属性伤害，你回复1点体力并摸一张牌。",
+    "engineSource": "character/xianding/card.js",
+    "engineCard": {
+      "id": "pyzhuren_shandian",
+      "file": "character/xianding/card.js",
+      "type": "equip",
+      "subtype": "equip1",
+      "derivation": "puyuan",
+      "distance": {
+        "attackFrom": -3
+      },
+      "skills": [
+        "pyzhuren_shandian"
+      ],
+      "enable": "undefined",
+      "fullskin": true
+    },
+    "confidence": "semantic-match-candidate",
+    "requiresAdapter": false,
+    "note": ""
+  },
+  {
+    "id": 8021,
+    "name": "伏魔金刚杵",
+    "quality": 4,
+    "suit": "spade",
+    "number": 13,
+    "officialSkillIds": [
+      8441
+    ],
+    "officialDesc": "你使用【杀】指定目标后，令其防具无效。你对有防具的角色造成的伤害+1。此牌离开装备区时，弃置所有敌方角色的防具牌。",
+    "officialAttackRange": 3,
+    "engineId": null,
+    "engineNature": null,
+    "engineDesc": null,
+    "engineSource": null,
+    "engineCard": null,
+    "confidence": "missing",
+    "requiresAdapter": true,
+    "note": ""
+  },
+  {
+    "id": 8022,
+    "name": "飞将神威剑",
+    "quality": 4,
+    "suit": "heart",
+    "number": 13,
+    "officialSkillIds": [
+      8442
+    ],
+    "officialDesc": "你造成的伤害改为流失体力。每当有角色流失1点体力，你摸1张牌。此牌离开装备区时，令一名随机敌方角色流失2点体力。",
+    "officialAttackRange": 2,
+    "engineId": null,
+    "engineNature": null,
+    "engineDesc": null,
+    "engineSource": null,
+    "engineCard": null,
+    "confidence": "missing",
+    "requiresAdapter": true,
+    "note": ""
+  },
+  {
+    "id": 8023,
+    "name": "无双修罗戟",
+    "quality": 4,
+    "suit": "diamond",
+    "number": 13,
+    "officialSkillIds": [
+      8440
+    ],
+    "officialDesc": "你使用【杀】或【决斗】造成伤害后，可对目标的任意名相邻角色各造成1点伤害。此牌离开装备区时，对所有敌方角色造成1点伤害。",
+    "officialAttackRange": 5,
+    "engineId": null,
+    "engineNature": null,
+    "engineDesc": null,
+    "engineSource": null,
+    "engineCard": null,
+    "confidence": "missing",
+    "requiresAdapter": true,
+    "note": ""
+  },
+  {
+    "id": 8024,
+    "name": "红莲紫金冠",
+    "quality": 4,
+    "suit": "heart",
+    "number": 1,
+    "officialSkillIds": [
+      8444
+    ],
+    "officialDesc": "你的回合结束或此牌离开装备区时，可随机弃置所有敌方角色1张牌。其中每有1张基本牌，你摸2张牌；每有1张装备牌，随机一名敌方角色失去1点体力；每有1张锦囊牌，随机获得一名敌方角色的1张牌。",
+    "officialAttackRange": null,
+    "engineId": null,
+    "engineNature": null,
+    "engineDesc": null,
+    "engineSource": null,
+    "engineCard": null,
+    "confidence": "missing",
+    "requiresAdapter": true,
+    "note": ""
+  },
+  {
+    "id": 8025,
+    "name": "幽火摄魄令",
+    "quality": 4,
+    "suit": "club",
+    "number": 13,
+    "officialSkillIds": [
+      8443
+    ],
+    "officialDesc": "你的回合结束或此牌离开装备区时，你可对一名敌方角色造成2点伤害，然后你回复本回合你造成伤害点体力。",
+    "officialAttackRange": null,
+    "engineId": null,
+    "engineNature": null,
+    "engineDesc": null,
+    "engineSource": null,
+    "engineCard": null,
+    "confidence": "missing",
+    "requiresAdapter": true,
+    "note": ""
+  }
+]

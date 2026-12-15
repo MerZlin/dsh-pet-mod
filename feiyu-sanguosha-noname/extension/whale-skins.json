@@ -1,0 +1,2356 @@
+{
+  "version": 1,
+  "name": "鲸鱼娘 COS",
+  "targetGenerals": 66,
+  "targetImages": 76,
+  "generals": [
+    {
+      "id": "dingshangwan",
+      "name": "丁尚涴",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dingshangwan",
+          "label": "原形态",
+          "original": "image/character/dingshangwan.jpg",
+          "status": "approved",
+          "file": "skin/dingshangwan/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "8820f331bb88017a4a96d823c8845b3009d960fb8f7c2d1f432f61fc79208ddc",
+          "bytes": 1096238,
+          "raw_sha256": "5a818a01dddf49572eb0fa7b282204e05278004adff7bb996d0c88f1cb1ba043",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:03.121334+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yue_caozhi",
+      "name": "乐曹植",
+      "exchange": false,
+      "forms": [
+        {
+          "id": "yue_caozhi",
+          "label": "原形态",
+          "original": "image/character/yue_caozhi.jpg",
+          "status": "approved",
+          "file": "skin/yue_caozhi/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "831a6d512543bde12241e78dcdc1ff6dc9a8774a29610e80390b388f5a17633c",
+          "bytes": 1104898,
+          "raw_sha256": "dc2ade41afa02284641ce37d035cd45bd7e2a4e6586c88d5ce632315139eb5a6",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:06.935047+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yudu",
+      "name": "于毒",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "yudu",
+          "label": "原形态",
+          "original": "image/character/yudu.jpg",
+          "status": "approved",
+          "file": "skin/yudu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "87956f6fea8499627c08a259c00ba7c9124537dd95de4647b65fe02638939675",
+          "bytes": 1061497,
+          "raw_sha256": "0028d915bb26fa6792217de62d5edf9a980f1e78061f626b286aeb43986f7b99",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:07.603974+00:00"
+        }
+      ]
+    },
+    {
+      "id": "linghuyu",
+      "name": "令狐愚",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "linghuyu",
+          "label": "原形态",
+          "original": "image/character/linghuyu.jpg",
+          "status": "approved",
+          "file": "skin/linghuyu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "82a22df14737b7195fccaba861427506470d35ba2cda683c6fbe316768d1c3ea",
+          "bytes": 936681,
+          "raw_sha256": "d3c9fbc68cde2245a186fcabfdc4414ad5a5bfd9f37f434d79622bce93e66ae8",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:08.380468+00:00"
+        }
+      ]
+    },
+    {
+      "id": "wufu",
+      "name": "伍孚",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "wufu",
+          "label": "原形态",
+          "original": "image/character/wufu.jpg",
+          "status": "approved",
+          "file": "skin/wufu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "4f724cd728ab4711a050eaf39feb9f562dc6436a00ecf43a5e47fd9245c60743",
+          "bytes": 1000352,
+          "raw_sha256": "9ed3123e432f09eab9b2061303366375e9764f59d633284a5d98e0454ef6e14c",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:09.152366+00:00"
+        }
+      ]
+    },
+    {
+      "id": "quanhuijie",
+      "name": "全惠解",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "quanhuijie",
+          "label": "原形态",
+          "original": "image/character/quanhuijie.jpg",
+          "status": "approved",
+          "file": "skin/quanhuijie/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "73b83ad2c4fe315e94c06e2f7c5bf8e282a955f9f0d471fd62bddca602374584",
+          "bytes": 966505,
+          "raw_sha256": "9a444f83fc1e5fc43a10a991ef6318f338624adcb5bf6bc7d32e5d054dc51722",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:09.932118+00:00"
+        }
+      ]
+    },
+    {
+      "id": "guanzhang",
+      "name": "关兴张苞",
+      "exchange": false,
+      "forms": [
+        {
+          "id": "guanzhang",
+          "label": "原形态",
+          "original": "image/character/guanzhang.jpg",
+          "status": "approved",
+          "file": "skin/guanzhang/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "6739f3e4e36def31d9ce07d4c907bfb80943a35175708bcd14945c2df6b33d5c",
+          "bytes": 1042010,
+          "raw_sha256": "43b454746fb886918cc999392593b90d92a85fe91e6c5aa2cea52f6edc83c9a0",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:03.776142+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_liuye",
+      "name": "刘晔",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_liuye",
+          "label": "原形态",
+          "original": "image/character/dc_liuye.jpg",
+          "status": "approved",
+          "file": "skin/dc_liuye/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "3f110b97fbcac4fe0e1093014c6a2a28d7f9a442ac7325e9390e9c2eca8b486c",
+          "bytes": 980682,
+          "raw_sha256": "77488a88e62086a03434fae9008f7c7539389758956878da2d08cd2eaeeaa3ba",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:10.719388+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yj_simafu",
+      "name": "司马孚",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "yj_simafu",
+          "label": "原形态",
+          "original": "image/character/yj_simafu.jpg",
+          "status": "approved",
+          "file": "skin/yj_simafu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "b8a3fe7df1b10ebf09d3dd991f7291d814b303db9f6cd27badd160e0903ee2bb",
+          "bytes": 1022924,
+          "raw_sha256": "f5cc1bd17f5e02cabf849a1f2f761ba608f9858bdb2cf4d92a7aa8f9ffd8ad2e",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:11.446583+00:00"
+        }
+      ]
+    },
+    {
+      "id": "xiahoumao",
+      "name": "夏侯楙",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "xiahoumao",
+          "label": "原形态",
+          "original": "image/character/xiahoumao.jpg",
+          "status": "approved",
+          "file": "skin/xiahoumao/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "b37a57a5f2097d74ea9d87688517b30310772aedbea10cc786208a375b807740",
+          "bytes": 1137716,
+          "raw_sha256": "a6753ef210a0ae0da13d9cfa89e8ca59733faa0ac824417fef4a6386255f58e8",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:12.036364+00:00"
+        }
+      ]
+    },
+    {
+      "id": "v_liubei",
+      "name": "威刘备",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "v_liubei",
+          "label": "原形态",
+          "original": "image/character/v_liubei.jpg",
+          "status": "approved",
+          "file": "skin/v_liubei/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "64e23fde1ee33cf52ea5390a19ad38dbbaa06a0ef0c8804caba0a35ebbdd5315",
+          "bytes": 1089735,
+          "raw_sha256": "79b772d03cd3067d7619033f56f630a4734e18438dc94936ea74cc4b607f2e75",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:12.730808+00:00"
+        }
+      ]
+    },
+    {
+      "id": "v_lvbu",
+      "name": "威吕布",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "v_lvbu",
+          "label": "原形态",
+          "original": "image/character/v_lvbu.jpg",
+          "status": "approved",
+          "file": "skin/v_lvbu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "117e5679b1670341cf9fd9a76ef49cf2eaf122012cee2a266a8b06544429ced3",
+          "bytes": 1007230,
+          "raw_sha256": "3a2e01f07c88cfb8dc6b692ecc29b145c8635376fee5179dfc2c3755f0397c9c",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:13.468265+00:00"
+        }
+      ]
+    },
+    {
+      "id": "v_sunce",
+      "name": "威孙策",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "v_sunce",
+          "label": "原形态",
+          "original": "image/character/v_sunce.jpg",
+          "status": "approved",
+          "file": "skin/v_sunce/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "e9d68522aa53013da92022af5d0db530b646b80a43e2e64a41416cb69c5e2c85",
+          "bytes": 1079687,
+          "raw_sha256": "d3635dfb0bc5ce5379279e55f70992b5ac2b786dc0e12386228438d68754b32a",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:14.172433+00:00"
+        }
+      ]
+    },
+    {
+      "id": "v_zhangliao",
+      "name": "威张辽",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "v_zhangliao",
+          "label": "原形态",
+          "original": "image/character/v_zhangliao.jpg",
+          "status": "approved",
+          "file": "skin/v_zhangliao/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "d3004d168c0b3a24215e3fcdb2381b617db716b28cfa672e97e79c92bfb415bb",
+          "bytes": 1066031,
+          "raw_sha256": "7b835d17d06e9806b6c4bd9b9bff32c5ec493947fc6c086c01661aab68127693",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:14.895846+00:00"
+        }
+      ]
+    },
+    {
+      "id": "v_caopi",
+      "name": "威曹丕",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "v_caopi",
+          "label": "原形态",
+          "original": "image/character/v_caopi.jpg",
+          "status": "approved",
+          "file": "skin/v_caopi/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "dfc9efc55a12789f42b9f1669098650f8ed0dd0cf49c51caf0ecc2d4040e13ea",
+          "bytes": 1044942,
+          "raw_sha256": "42b0551fb58aa093736e210622fdb523a8d82cbcae29f241e17c600e814b182e",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:15.611807+00:00"
+        }
+      ]
+    },
+    {
+      "id": "feiyu_yjcm_weicaozhang",
+      "name": "威曹彰",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "feiyu_yjcm_weicaozhang",
+          "label": "原形态",
+          "original": "extension/肥鱼工坊/image/weicaozhang.png",
+          "status": "approved",
+          "file": "skin/feiyu_yjcm_weicaozhang/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "2c5bd0973e76bbe6a9358081f4e71d96ce048e3f3eceea3c1d85493339555f4b",
+          "bytes": 1106583,
+          "raw_sha256": "86f5d6fe3946b51534253388918ebd79311fb96c0f4b3e681af8eead974944ab",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:16.298172+00:00"
+        }
+      ]
+    },
+    {
+      "id": "v_caocao",
+      "name": "威曹操",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "v_caocao",
+          "label": "原形态",
+          "original": "image/character/v_caocao.jpg",
+          "status": "approved",
+          "file": "skin/v_caocao/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "53d1663823a0231721faeeeb1024399facb4aedbe45661a6d16858a858513e35",
+          "bytes": 1039850,
+          "raw_sha256": "085dcaf2083acfdae32951af678740817206d37c262905d589666236144f56c0",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:04.402393+00:00"
+        }
+      ]
+    },
+    {
+      "id": "v_dongzhuo",
+      "name": "威董卓",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "v_dongzhuo",
+          "label": "原形态",
+          "original": "image/character/v_dongzhuo.jpg",
+          "status": "approved",
+          "file": "skin/v_dongzhuo/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "32f0c38eea77680a5b4a79cf40beffec6c71bbc5cbf0399da2741cf62ded6bed",
+          "bytes": 1050688,
+          "raw_sha256": "4a3f3ad288b46f821c533263f94e1d22cfd3b7e2a7737d6a323207ebf3f6590a",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:17.001113+00:00"
+        }
+      ]
+    },
+    {
+      "id": "sunli",
+      "name": "孙礼",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "sunli",
+          "label": "原形态",
+          "original": "image/character/sunli.jpg",
+          "status": "approved",
+          "file": "skin/sunli/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "0332862965d8a8715a70833e17153c3ad834c47a75dcd39ccefc666f21046979",
+          "bytes": 947615,
+          "raw_sha256": "f3b5e5e4ba6350e5d412cde3882b2bc7169e1d38a40ec555b253d2c2b51a98d5",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:17.778966+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yj_xuangongzhu",
+      "name": "宣公主",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "yj_xuangongzhu",
+          "label": "原形态",
+          "original": "image/character/yj_xuangongzhu.jpg",
+          "status": "approved",
+          "file": "skin/yj_xuangongzhu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "872d63b31fe9ffc494d4b84de1925ae6c796d9e5fa5d9a13ead413e8e4921ee6",
+          "bytes": 1017331,
+          "raw_sha256": "df41fd3584f9a82c70e9c973e736178e968f38dd0d0a4a3c22acb9873a98fbc3",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:18.508086+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yj_zhanghuan",
+      "name": "张奂",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "yj_zhanghuan",
+          "label": "原形态",
+          "original": "image/character/yj_zhanghuan.jpg",
+          "status": "approved",
+          "file": "skin/yj_zhanghuan/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "041791aac8977bac36c8abb2b34f7ca2e9132dc6535ef05beec9a1472f803f32",
+          "bytes": 989498,
+          "raw_sha256": "b3cdeed0bf2eeda0c1c81ab87585f7af28f1c79d7e1e94c1f3419761ae75e3b4",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:19.232749+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yj_zhangyan",
+      "name": "张燕",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "yj_zhangyan",
+          "label": "原形态",
+          "original": "image/character/yj_zhangyan.jpg",
+          "status": "approved",
+          "file": "skin/yj_zhangyan/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "25e017e85e8f64f145b6972cad5db365b5d9ff8cfe3faa334e84893dc11c4ddc",
+          "bytes": 925029,
+          "raw_sha256": "84fb827a5b46d2b2783450ca4e8544d9d30c7bcfb3892ea4bde0fe64f4a3a19e",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:20.024890+00:00"
+        }
+      ]
+    },
+    {
+      "id": "xukun",
+      "name": "徐琨",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "xukun",
+          "label": "原形态",
+          "original": "image/character/xukun.jpg",
+          "status": "approved",
+          "file": "skin/xukun/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "668b637a036374aad9a34081deb7c3d2062ed2ecc75b67e5b8d26dedc81935be",
+          "bytes": 1056452,
+          "raw_sha256": "353a95e81d8bca687d7a8ecc4ee3d93ddd17182e2392365ad52db8babbb3b0d8",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:20.729400+00:00"
+        }
+      ]
+    },
+    {
+      "id": "liwan",
+      "name": "李婉",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "liwan",
+          "label": "原形态",
+          "original": "image/character/liwan.jpg",
+          "status": "approved",
+          "file": "skin/liwan/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "825b925980e55c4af0fafa5463305e9da6ce10527098696839876cb3de6037df",
+          "bytes": 964155,
+          "raw_sha256": "fbcbd0767495e6636ef5f7fb6a482d65489d9071c432408df702ddfb084818d8",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:21.494303+00:00"
+        }
+      ]
+    },
+    {
+      "id": "wu_guanyu",
+      "name": "武关羽",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "wu_guanyu",
+          "label": "原形态",
+          "original": "image/character/wu_guanyu.jpg",
+          "status": "approved",
+          "file": "skin/wu_guanyu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "3da3d6701f3178881487d08837effb8e676cf5e0c90c34b6906b956f373c57db",
+          "bytes": 1143066,
+          "raw_sha256": "7fed04bb75db9616907b46e22d6c12204e70f198415114c7e50914c5b53cc1f8",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:04.971498+00:00"
+        }
+      ]
+    },
+    {
+      "id": "wuanguo",
+      "name": "武安国",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "wuanguo",
+          "label": "原形态",
+          "original": "image/character/wuanguo.jpg",
+          "status": "approved",
+          "file": "skin/wuanguo/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "2c45a5507c7181791eca64d8da1ba2e39a4a7682e079e30ee598600ee8b886b2",
+          "bytes": 1093995,
+          "raw_sha256": "2532db3f68dd3f12c82e949f33c3586696dec96a3050449dc48a6495249694c9",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:22.162328+00:00"
+        }
+      ]
+    },
+    {
+      "id": "wu_zhangfei",
+      "name": "武张飞",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "wu_zhangfei",
+          "label": "原形态",
+          "original": "image/character/wu_zhangfei.jpg",
+          "status": "approved",
+          "file": "skin/wu_zhangfei/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "a1337de252d92862d155e67cddab60c93485d3fd7ac8929b2855336eb2ef9bb7",
+          "bytes": 1111455,
+          "raw_sha256": "5b5d4668adf7ea618c16c075df20f63817e60b0f06e41049edc036c8d7ce22c0",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:22.835087+00:00"
+        }
+      ]
+    },
+    {
+      "id": "wu_huangfusong",
+      "name": "武皇甫嵩",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "wu_huangfusong",
+          "label": "原形态",
+          "original": "image/character/wu_huangfusong.jpg",
+          "status": "approved",
+          "file": "skin/wu_huangfusong/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "d82b8cf889453ca46623148d5ed5879f59544892cbbe928082890b3a46383803",
+          "bytes": 1100625,
+          "raw_sha256": "71ca29aebe199970735985bff5d08ef2ef2d38c6c1e0ebbae377abced90bf149",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:23.493962+00:00"
+        }
+      ]
+    },
+    {
+      "id": "wu_zhugeliang",
+      "name": "武诸葛亮",
+      "exchange": false,
+      "forms": [
+        {
+          "id": "wu_zhugeliang",
+          "label": "原形态",
+          "original": "image/character/wu_zhugeliang.jpg",
+          "status": "approved",
+          "file": "skin/wu_zhugeliang/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "69f6a6058bc9a5bd66eda99e8a43dbfd076101562371d06b1ab5ea0d5d582c61",
+          "bytes": 1112087,
+          "raw_sha256": "b40ac61da9d6b4222489025e73d6135ea59701ccefcab0047a93ea81ac9244af",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:24.107749+00:00"
+        }
+      ]
+    },
+    {
+      "id": "wu_lukang",
+      "name": "武陆抗",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "wu_lukang",
+          "label": "原形态",
+          "original": "image/character/wu_lukang.jpg",
+          "status": "approved",
+          "file": "skin/wu_lukang/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "48da466f094468cc97707a45a35561835a041b6109c6e958ebbb635b9a06e47b",
+          "bytes": 1017523,
+          "raw_sha256": "c1bcc9519e8da0d775cec7c50826551c9727945dbab842fa508b2c145c46a396",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:24.833155+00:00"
+        }
+      ]
+    },
+    {
+      "id": "wu_luxun",
+      "name": "武陆逊",
+      "exchange": false,
+      "forms": [
+        {
+          "id": "wu_luxun",
+          "label": "原形态",
+          "original": "image/character/wu_luxun.jpg",
+          "status": "approved",
+          "file": "skin/wu_luxun/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "c17669e5761211c9a05c98d7b590972fec32ef40b0f99cc321b854eb50d018b2",
+          "bytes": 1017280,
+          "raw_sha256": "5e50866d0a7b3dc9fefa25325fb6d2afddc090a0663809fda07cbd01cd1112c4",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:25.544532+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_shen_guanyu",
+      "name": "神关羽",
+      "exchange": false,
+      "forms": [
+        {
+          "id": "dc_shen_guanyu",
+          "label": "原形态",
+          "original": "image/character/dc_shen_guanyu.jpg",
+          "status": "approved",
+          "file": "skin/dc_shen_guanyu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "db81467eb49cff084cac4b52042aec257dc6964f523b889c2cc09fb346438530",
+          "bytes": 1091121,
+          "raw_sha256": "49d6a5bc6fcd41d8057b1193b2014be3e7c81293d6d6c2e8d497728836673646",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:26.188117+00:00"
+        }
+      ]
+    },
+    {
+      "id": "shen_liubei",
+      "name": "神刘备",
+      "exchange": false,
+      "forms": [
+        {
+          "id": "shen_liubei",
+          "label": "原形态",
+          "original": "image/character/shen_liubei.jpg",
+          "status": "approved",
+          "file": "skin/shen_liubei/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "2011b48dbbdab0f58a7588abbfa0871089dde50f7b77ea6021a26005002f4593",
+          "bytes": 1029460,
+          "raw_sha256": "040167fd83c40233d7b0fbc711ad0deef02f6c54ebba960ea0deca511c18f3fd",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:26.855459+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_shen_huatuo",
+      "name": "神华佗",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_shen_huatuo",
+          "label": "原形态",
+          "original": "image/character/dc_shen_huatuo.jpg",
+          "status": "approved",
+          "file": "skin/dc_shen_huatuo/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "fbda60e0ebfaf2328bddf7164c3e7e8027b639327be3f94c0d174b0ad775f819",
+          "bytes": 1066489,
+          "raw_sha256": "b945883cdbf2acf115312f69c7fa39fac74fee7eea9c6e559d54aa28cd768421",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:27.493066+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_shen_sunquan",
+      "name": "神孙权",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_shen_sunquan",
+          "label": "原形态",
+          "original": "image/character/dc_shen_sunquan.jpg",
+          "status": "approved",
+          "file": "skin/dc_shen_sunquan/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "85bdbd75478673a2e6bf01709a347959da61484f4850cf0fa5a79826d5b05559",
+          "bytes": 1121106,
+          "raw_sha256": "d542084f38ff5f571f59f509232adc90d18354e30d96d01bd8487c8451022078",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:28.095723+00:00"
+        }
+      ]
+    },
+    {
+      "id": "shen_pangtong",
+      "name": "神庞统",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "shen_pangtong",
+          "label": "原形态",
+          "original": "image/character/shen_pangtong.jpg",
+          "status": "approved",
+          "file": "skin/shen_pangtong/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "8c4bf33b26d8a4aa622d45e4453cabeb562aa0d586e5280a535552facffd2815",
+          "bytes": 1064923,
+          "raw_sha256": "ea94475c5de916d6e0f5fbdbdfb0f3f22d44afb3c20f146c7d2e41860e35fd12",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:28.738500+00:00"
+        }
+      ]
+    },
+    {
+      "id": "shen_zhangjiao",
+      "name": "神张角",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "shen_zhangjiao",
+          "label": "原形态",
+          "original": "image/character/shen_zhangjiao.jpg",
+          "status": "approved",
+          "file": "skin/shen_zhangjiao/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "b97fc8fca8a8b4f880e78499d652d9becb56b7271e3977aa09afe41c5ee29da4",
+          "bytes": 1152737,
+          "raw_sha256": "23cf8a921e4771b198e7aec172bd211178b79037311e4fa64c2f941f19bd2efa",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:29.302064+00:00"
+        }
+      ]
+    },
+    {
+      "id": "shen_zhangfei",
+      "name": "神张飞",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "shen_zhangfei",
+          "label": "原形态",
+          "original": "image/character/shen_zhangfei.jpg",
+          "status": "approved",
+          "file": "skin/shen_zhangfei/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "9a4313e83a13e8789b22ec2d8bbd62ab748cac4acdc8c4a97be619aa3b0fd90c",
+          "bytes": 1095468,
+          "raw_sha256": "5a7e6c0aa8aa589fa49f3a587f5ee90285c416f035884897bb25e90302ae598d",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:29.917951+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_shen_caopi",
+      "name": "神曹丕",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_shen_caopi",
+          "label": "原形态",
+          "original": "image/character/dc_shen_caopi.jpg",
+          "status": "approved",
+          "file": "skin/dc_shen_caopi/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "eaa436310a2e836038c21d2834c0f20e4519b387c7c960b013e9a6377353f888",
+          "bytes": 1173713,
+          "raw_sha256": "b93604c90d8af0a38c5376944354bbe33f1d4b2fab22b1f841704a3837b349de",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:30.471016+00:00"
+        }
+      ]
+    },
+    {
+      "id": "shen_xuzhu",
+      "name": "神许褚",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "shen_xuzhu",
+          "label": "原形态",
+          "original": "image/character/shen_xuzhu.jpg",
+          "status": "approved",
+          "file": "skin/shen_xuzhu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "d2f51bdf3596bf6ccb9d95000dea776c9d0311a58d7a5b58fac07d0188156bb5",
+          "bytes": 1135167,
+          "raw_sha256": "52f75b3d06f80b7c1e37f75ae88dc84574b3ce7d44f60e37bfc2d30d1c2fceda",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:31.050165+00:00"
+        }
+      ]
+    },
+    {
+      "id": "shen_dengai",
+      "name": "神邓艾",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "shen_dengai",
+          "label": "原形态",
+          "original": "image/character/shen_dengai.jpg",
+          "status": "approved",
+          "file": "skin/shen_dengai/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "c85ca1d014c9092c0e2fc8d1365e98b6f85a10972fa1f958bb2d4f46238e223e",
+          "bytes": 1142811,
+          "raw_sha256": "4db6948bb2920a4bd1c54b7d8407ba988a02ced9ecafbf08111dcab430010a29",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:31.659769+00:00"
+        }
+      ]
+    },
+    {
+      "id": "shen_zhonghui",
+      "name": "神钟会",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "shen_zhonghui",
+          "label": "原形态",
+          "original": "image/character/shen_zhonghui.jpg",
+          "status": "approved",
+          "file": "skin/shen_zhonghui/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "669bb78c1fcf2eed72f3aab9b46bd96de21b39827402bbb1b090a5440a9b9b1a",
+          "bytes": 1038001,
+          "raw_sha256": "8dd1509ccf635e0dd839ded570980820df2a405c217bae7058a29a22e25d25be",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:32.315796+00:00"
+        }
+      ]
+    },
+    {
+      "id": "shen_machao",
+      "name": "神马超",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "shen_machao",
+          "label": "原形态",
+          "original": "image/character/shen_machao.jpg",
+          "status": "approved",
+          "file": "skin/shen_machao/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "4466f71a873eab357e85552d6d65d67296cbd39ef89c5f05344574db5f0d5e40",
+          "bytes": 1066573,
+          "raw_sha256": "7a5ef543d26ba8779db042632b87f4134c3263795a01f2d3c58c0ded7d977bc6",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:32.948502+00:00"
+        }
+      ]
+    },
+    {
+      "id": "shen_huangzhong",
+      "name": "神黄忠",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "shen_huangzhong",
+          "label": "原形态",
+          "original": "image/character/shen_huangzhong.jpg",
+          "status": "approved",
+          "file": "skin/shen_huangzhong/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "8335b67c50a42b71bb9a06a4e119f071724f64aa0be6b90fe880457c53b2359c",
+          "bytes": 1084894,
+          "raw_sha256": "340fba61a9499011dedf9b274f99c0324e4cb21f1eb6901bc189ee56b7364333",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:33.566471+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yj_sufei",
+      "name": "苏飞",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "yj_sufei",
+          "label": "原形态",
+          "original": "image/character/yj_sufei.jpg",
+          "status": "approved",
+          "file": "skin/yj_sufei/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "68d413ced9a3ddb5df5863d760b0cbddde49b86e437a1dd7785bf7f2167be3fd",
+          "bytes": 1015679,
+          "raw_sha256": "510ca83831b3ad699aab49486346b6550ff9d2be198235a2ade0aa139c3d31fe",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:34.213802+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yj_x_xunxu",
+      "name": "荀勖",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "yj_x_xunxu",
+          "label": "原形态",
+          "original": "image/character/yj_x_xunxu.jpg",
+          "status": "approved",
+          "file": "skin/yj_x_xunxu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "a65aa4c4037db796bcdd79cc34acbc00d640676a67e1c11db410905d98a8bcea",
+          "bytes": 1131372,
+          "raw_sha256": "82e6b7c71deb1bd5be0d70d7dadbb525ef59cbfaaf0aa43b7dd153a5d3931f11",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:34.770092+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fj_peixiu",
+      "name": "裴秀",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "fj_peixiu",
+          "label": "原形态",
+          "original": "image/character/fj_peixiu.jpg",
+          "status": "approved",
+          "file": "skin/fj_peixiu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "0858dfeab48b6d05aa58f3f156e88a38b85bb82c0e95376dc217b2950a6d0dcc",
+          "bytes": 1089897,
+          "raw_sha256": "dea80fba168a9b80dac8c17fe9bc4c96b41e8cd087f0d305e33cf8c8cf07883f",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:35.355088+00:00"
+        }
+      ]
+    },
+    {
+      "id": "zhugeshang",
+      "name": "诸葛尚",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "zhugeshang",
+          "label": "原形态",
+          "original": "image/character/zhugeshang.jpg",
+          "status": "approved",
+          "file": "skin/zhugeshang/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "3e8b13bb7c04ca4e9410af474671aed00037ad6707007a89f73635c446cdd42a",
+          "bytes": 1025051,
+          "raw_sha256": "c5485587ef38332dd594b2c57b7db4e2574c97900d92aae1069a65ad0bed3eae",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:36.001157+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_sb_simayi",
+      "name": "谋司马懿",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_sb_simayi",
+          "label": "明形态",
+          "original": "image/character/dc_sb_simayi.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_simayi/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "6b40d48199fb81e624713f3c4d983c6f22c207976e7d9059046ca368884cb519",
+          "bytes": 1020681,
+          "raw_sha256": "7e5823317e9cf3ef9ba5828e59c6c866ebc26004e11c02e82a9f575783a6817d",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:36.699178+00:00"
+        },
+        {
+          "id": "dc_sb_simayi_shadow",
+          "label": "暗形态",
+          "original": "image/character/dc_sb_simayi_shadow.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_simayi/鲸鱼娘/dc_sb_simayi_shadow.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "28176a929a47cc014e5958f79f7377dc0c56748b7609e9f8cbfa90899bf012a7",
+          "bytes": 971905,
+          "raw_sha256": "4cd3fa9977ff7b3a8fbfdd850cbe8572a6bf784cd4fe248761fb459c6486ce90",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:37.443277+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_sb_zhouyu",
+      "name": "谋周瑜",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_sb_zhouyu",
+          "label": "明形态",
+          "original": "image/character/dc_sb_zhouyu.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_zhouyu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "1be46abd7e0c75daf693953d405753d6f214ae29b7d5b95865273910ff1daada",
+          "bytes": 1163197,
+          "raw_sha256": "ec0b21921e6d147d0513d902df9c5fe6902672760008dadeacfa9257971c9c5a",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:37.981497+00:00"
+        },
+        {
+          "id": "dc_sb_zhouyu_shadow",
+          "label": "暗形态",
+          "original": "image/character/dc_sb_zhouyu_shadow.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_zhouyu/鲸鱼娘/dc_sb_zhouyu_shadow.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "7ef3a3fd87fb3a42d0a676da36a339d36441e9b86f8b940b01e178c8f53075ae",
+          "bytes": 1169275,
+          "raw_sha256": "4c6f0aa9ab7724452cc61fce02ba18a325c9d628680e9a61dbddde99d78e5b0c",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:38.540641+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_sb_jiangwei",
+      "name": "谋姜维",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_sb_jiangwei",
+          "label": "明形态",
+          "original": "image/character/dc_sb_jiangwei.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_jiangwei/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "7b9208d961a2676afcf015dc6e1c0c8664d0768ac1270bd3a2caf300a81cd9e3",
+          "bytes": 957001,
+          "raw_sha256": "20e433717c9184ad32815da7cccdab3260802999350c31fb93ca381e3b647670",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:39.260324+00:00"
+        },
+        {
+          "id": "dc_sb_jiangwei_shadow",
+          "label": "暗形态",
+          "original": "image/character/dc_sb_jiangwei_shadow.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_jiangwei/鲸鱼娘/dc_sb_jiangwei_shadow.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "2b8b15fa23836cdf5a37aa66e792c00e634033c768382f0f72e9f567e9eeb64e",
+          "bytes": 960650,
+          "raw_sha256": "fbacb3692020527e0e5b56e2460403ce70d0f3d0f492a5a8e21388dc2e4a8885",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:39.950826+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_sb_pangtong",
+      "name": "谋庞统",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_sb_pangtong",
+          "label": "明形态",
+          "original": "image/character/dc_sb_pangtong.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_pangtong/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "e4506ffa8fe3ab5d5ae4fc529a5bb65db6efbdf91f40d702ecb9a98f9f0ce404",
+          "bytes": 1028205,
+          "raw_sha256": "3b13a3e3093ac324a790c81e45fe2b0834076cd49efed400a45c22a5edecf698",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:40.591043+00:00"
+        },
+        {
+          "id": "dc_sb_pangtong_shadow",
+          "label": "暗形态",
+          "original": "image/character/dc_sb_pangtong_shadow.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_pangtong/鲸鱼娘/dc_sb_pangtong_shadow.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "292556eb5cfbffdefcbbb9fa41cbeab0cb271a588985bc420617fb0eeea1d1f7",
+          "bytes": 932553,
+          "raw_sha256": "39f08503fd796fc1ff42ecfc494cb1f28d77916d95442bdb81e80fa5d4362871",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:41.307972+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_sb_xunyu",
+      "name": "谋荀彧",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_sb_xunyu",
+          "label": "明形态",
+          "original": "image/character/dc_sb_xunyu.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_xunyu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "4dd4bca00222bff46f84c6860d3c3f63b6a5fd7c0bd91a1a7ae25ef11af311a2",
+          "bytes": 1108936,
+          "raw_sha256": "0aa422151307db26018a3183a19f511ac33009530f2628227c09d50576c2c144",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:41.899572+00:00"
+        },
+        {
+          "id": "dc_sb_xunyu_shadow",
+          "label": "暗形态",
+          "original": "image/character/dc_sb_xunyu_shadow.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_xunyu/鲸鱼娘/dc_sb_xunyu_shadow.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "312cf23d9a91b8f90964f2d3da25738fc008f1f2ec9566587393929173849bff",
+          "bytes": 898158,
+          "raw_sha256": "c602d969b1584c970a2b5c9164ffe7470f61869af72188b1fe717db1921505e5",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:42.644895+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_sb_zhugeliang",
+      "name": "谋诸葛亮",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_sb_zhugeliang",
+          "label": "明形态",
+          "original": "image/character/dc_sb_zhugeliang.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_zhugeliang/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "ffc04fcecf2307ad9c5968ae79227912c01d708ea6872be7c9b808df4d3ae6ba",
+          "bytes": 1100844,
+          "raw_sha256": "80b93abf28efe738071f1ae633649b98de8e7157fe414670a16766c2cac3ae2c",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:05.570763+00:00"
+        },
+        {
+          "id": "dc_sb_zhugeliang_shadow",
+          "label": "暗形态",
+          "original": "image/character/dc_sb_zhugeliang_shadow.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_zhugeliang/鲸鱼娘/dc_sb_zhugeliang_shadow.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "886b5b44ff5b00dc4e8c2f97c35e8ddaa9e0f7af65eea685ad8dc507d3c81114",
+          "bytes": 1032688,
+          "raw_sha256": "f0120460714dd68f3dfbd1a594564094648d371407e929e7f10cd4090c535d91",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:06.258642+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_sb_jiaxu",
+      "name": "谋贾诩",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_sb_jiaxu",
+          "label": "明形态",
+          "original": "image/character/dc_sb_jiaxu.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_jiaxu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "9ab77a7526662a0c73e3f17bf2f48455586ea31bb984284777e8f0cbe0110912",
+          "bytes": 959220,
+          "raw_sha256": "019306b604526151e948ee7e475d4b1269ba69c64c13bb1febf578a1bf16c514",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:43.345835+00:00"
+        },
+        {
+          "id": "dc_sb_jiaxu_shadow",
+          "label": "暗形态",
+          "original": "image/character/dc_sb_jiaxu_shadow.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_jiaxu/鲸鱼娘/dc_sb_jiaxu_shadow.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "c0108edadfbc5c8df001d5df5a62b68f18e6219dc7671c5e52bff8712b08720c",
+          "bytes": 906860,
+          "raw_sha256": "5b0509532a8d3ece0d6e455acdaba64d1f5168a88493de8c87b3f31cb16a62e4",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:44.093223+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yj_sb_guojia",
+      "name": "谋郭嘉",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "yj_sb_guojia",
+          "label": "明形态",
+          "original": "image/character/yj_sb_guojia.jpg",
+          "status": "approved",
+          "file": "skin/yj_sb_guojia/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "b09b24492509562b3ec3a4d7c8b7689efd03a5a6bb336493833ae917ac2c05f1",
+          "bytes": 1052317,
+          "raw_sha256": "5e71c402f7bf82091dc116824bdf2841a7c8829fcfd1463ba977fb23caaaa263",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:44.470127+00:00"
+        },
+        {
+          "id": "yj_sb_guojia_shadow",
+          "label": "暗形态",
+          "original": "image/character/yj_sb_guojia_shadow.jpg",
+          "status": "approved",
+          "file": "skin/yj_sb_guojia/鲸鱼娘/yj_sb_guojia_shadow.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "ff9675711f6335ab18f0b793aa0940a00af2feb672f16adb597c80854ab66fd9",
+          "bytes": 1049844,
+          "raw_sha256": "e38b5dfeaa2576ec2b811806d6e98e998da072fc4590412d912a3497daa355bd",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:44.843294+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_sb_luxun",
+      "name": "谋陆逊",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_sb_luxun",
+          "label": "明形态",
+          "original": "image/character/dc_sb_luxun.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_luxun/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "28d3e39f79538b9bbe8e58bd2e2cb0d02dd1c6c804150d88f23198bf435a3c6b",
+          "bytes": 865821,
+          "raw_sha256": "dfd0554c2600e88664cf644ac9d5724aae7c8522ce8733dab6e1d3cd0fe452f3",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:45.214760+00:00"
+        },
+        {
+          "id": "dc_sb_luxun_shadow",
+          "label": "暗形态",
+          "original": "image/character/dc_sb_luxun_shadow.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_luxun/鲸鱼娘/dc_sb_luxun_shadow.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "460946097385ad6908e004ad190c82f47111621859f397aca03b720954c72f26",
+          "bytes": 926652,
+          "raw_sha256": "63e1838ec9e08558e9c0572dda70e76acc4ed908646068caf0bfae68eb68c694",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:45.587554+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_sb_lusu",
+      "name": "谋鲁肃",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_sb_lusu",
+          "label": "明形态",
+          "original": "image/character/dc_sb_lusu.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_lusu/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "dd308ac6fba07a705308592c3567e6a2b7d4c2c22ba83f2dd9b1bd1e07454489",
+          "bytes": 1042519,
+          "raw_sha256": "de8abf78698f859f33b9e2911ca308acd36cff44d73fb0c3b44eefdcd2c65135",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:45.915505+00:00"
+        },
+        {
+          "id": "dc_sb_lusu_shadow",
+          "label": "暗形态",
+          "original": "image/character/dc_sb_lusu_shadow.jpg",
+          "status": "pending",
+          "file": null,
+          "position": [
+            50,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc_sb_huanggai",
+      "name": "谋黄盖",
+      "exchange": false,
+      "forms": [
+        {
+          "id": "dc_sb_huanggai",
+          "label": "原形态",
+          "original": "image/character/dc_sb_huanggai.jpg",
+          "status": "approved",
+          "file": "skin/dc_sb_huanggai/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "90beb6ddccac16098418a45675e8e88b7066b78ed4801738b82f4688e680e92e",
+          "bytes": 907182,
+          "raw_sha256": "e4e41e0c4fc289927d02896d0c291374178195bb41351e979fd6e39d9459057f",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:46.269066+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yj_qiaozhou",
+      "name": "谯周",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "yj_qiaozhou",
+          "label": "原形态",
+          "original": "image/character/yj_qiaozhou.jpg",
+          "status": "approved",
+          "file": "skin/yj_qiaozhou/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "35d2c3ec46cadd15aacbb3c52f9a748d04ea0ee884f1736e1117007f8d279902",
+          "bytes": 998495,
+          "raw_sha256": "75a6f99ef75c3fb7bbc8bcce3be1989d1f9a784eb7abc45c1ad4a883f70c8fe5",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:46.666836+00:00"
+        }
+      ]
+    },
+    {
+      "id": "feiyao",
+      "name": "费曜",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "feiyao",
+          "label": "原形态",
+          "original": "image/character/feiyao.jpg",
+          "status": "approved",
+          "file": "skin/feiyao/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "171605a2fbd39f13acf559039fdb5eca3c0d974b065d02a316d6216838e09864",
+          "bytes": 839767,
+          "raw_sha256": "8481a47a06cedac52c68426162ab08a5eb7d1f07b0b36e30fa32d9d021296cf4",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:47.051661+00:00"
+        }
+      ]
+    },
+    {
+      "id": "kebineng",
+      "name": "轲比能",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "kebineng",
+          "label": "原形态",
+          "original": "image/character/kebineng.jpg",
+          "status": "approved",
+          "file": "skin/kebineng/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "2f9900d1fc6bbec28d2bdeba3e93dcefa498b348abe07d307e9a1fab5eaf4aca",
+          "bytes": 886948,
+          "raw_sha256": "cae6f2ec6be4e9f41c22a7426215bdcfa4228b84b71e2be0dec7a679b68cba76",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:47.485353+00:00"
+        }
+      ]
+    },
+    {
+      "id": "lukai",
+      "name": "陆凯",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "lukai",
+          "label": "原形态",
+          "original": "image/character/lukai.jpg",
+          "status": "approved",
+          "file": "skin/lukai/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "a964e431d82141b5f52a7baa1a21bf566f1daf4ba2b32f7aec15939e1dd8d93b",
+          "bytes": 830545,
+          "raw_sha256": "51e1135e8ba0779a583e6b05c69a6f3092cade3802a995378be4bbf334188370",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:47.873115+00:00"
+        }
+      ]
+    },
+    {
+      "id": "chenshi",
+      "name": "陈式",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "chenshi",
+          "label": "原形态",
+          "original": "image/character/chenshi.jpg",
+          "status": "approved",
+          "file": "skin/chenshi/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "ff66adaee43287de1832d56c14d3495d44ca19646649811ff7ef18c8ce46639c",
+          "bytes": 793964,
+          "raw_sha256": "b3976a90a13543a59ff7e3ab26705271262c614dac376e59f0e5123d7bee3acb",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:48.229797+00:00"
+        }
+      ]
+    },
+    {
+      "id": "hanlong",
+      "name": "韩龙",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "hanlong",
+          "label": "原形态",
+          "original": "image/character/hanlong.jpg",
+          "status": "approved",
+          "file": "skin/hanlong/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "447ebf3d4102cba116b7e2172bb226b38feb5bd89b24d5b2e13b838e526164be",
+          "bytes": 806188,
+          "raw_sha256": "4711e72f565c5bcd166b1bc368d16835742347a97593eb359fc98409f2bbfcbe",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:48.661615+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc_luotong",
+      "name": "骆统",
+      "exchange": true,
+      "forms": [
+        {
+          "id": "dc_luotong",
+          "label": "原形态",
+          "original": "image/character/dc_luotong.jpg",
+          "status": "approved",
+          "file": "skin/dc_luotong/鲸鱼娘.png",
+          "position": [
+            50,
+            25
+          ],
+          "width": 700,
+          "height": 932,
+          "sha256": "67bbe5783cae4f6bccf63b4bfefbfb75fca6cb4dda2d4474bd1800c2e36433d4",
+          "bytes": 1048001,
+          "raw_sha256": "420d3ec85a03b5ac9851dbb21d37badca3af2765407f152554b75489196bdbc2",
+          "source": "gemini-desktop",
+          "review": {
+            "identity": true,
+            "costume": true,
+            "pose": true,
+            "anatomy": true,
+            "composition": true
+          },
+          "reviewed_at": "2026-12-01T15:14:49.030434+00:00"
+        }
+      ]
+    }
+  ]
+}
