@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T14:49:34Z",
+  "generated_at": "2026-12-16T02:35:00Z",
   "items": [
     {
       "id": "shenshen",
@@ -15,7 +15,7 @@
           "size": 132036744,
           "sha256": "c6d17c49e57cdc372d99dbd0f0289f25350382471118e30135c03b4f851305ef",
           "urls": [
-            "https://github.com/MerZlin/Animations/releases/download/packs-v1/shenshen-1.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/packs-v1/shenshen-1.zip"
           ],
           "parts": [
             {
@@ -23,8 +23,8 @@
               "size": 18874368,
               "sha256": "502f1fc0addf02c73d2540db0004df551abe7c8ff087eb71c4be7a925204af5e",
               "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.001",
-                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.001"
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.001",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.001"
               ]
             },
             {
@@ -32,8 +32,8 @@
               "size": 18874368,
               "sha256": "8b6bd0117fb90519b99db33b3a36933149d03d04bf878485f2128862c118cec5",
               "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.002",
-                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.002"
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.002",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.002"
               ]
             },
             {
@@ -41,8 +41,8 @@
               "size": 18874368,
               "sha256": "89ecdadf2250e0bbd5ed71662aa9a60dbb944fbed66536a99ab4208735b3db8a",
               "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.003",
-                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.003"
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.003",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.003"
               ]
             },
             {
@@ -50,8 +50,8 @@
               "size": 18874368,
               "sha256": "5b16d57c82c4c67b70c6f164de1945ce0a3c2e7b715d75b3b9a19c8b7ca13c29",
               "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.004",
-                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.004"
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.004",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.004"
               ]
             },
             {
@@ -59,8 +59,8 @@
               "size": 18874368,
               "sha256": "50b6a52a91b83d35309e0adf723ec421d4ae6a4a74ed5774042cd57bf79fb1c6",
               "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.005",
-                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.005"
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.005",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.005"
               ]
             },
             {
@@ -68,8 +68,8 @@
               "size": 18874368,
               "sha256": "096c420bd233ccb1fd94d0c7462c1a0f41eb0875d96706174d04a8464dc2c767",
               "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.006",
-                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.006"
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.006",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.006"
               ]
             },
             {
@@ -77,8 +77,8 @@
               "size": 18790536,
               "sha256": "d6b191787515d9136c7cc960b02ecef367a6fcbe67119d8b9c26d850f9b3872f",
               "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.007",
-                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.007"
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.007",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.007"
               ]
             }
           ],
@@ -90,7 +90,7 @@
         "官方"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/Animations/releases/tag/packs-v1",
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/packs-v1",
         "quark": "https://pan.quark.cn/s/68fc681ae486"
       },
       "meta": {
@@ -110,7 +110,7 @@
           "size": 1931897,
           "sha256": "8c78037c16817dd1deb52fcdbe4ba2c78099e5c9b5ecf40c419b7a7a531039b0",
           "urls": [
-            "https://github.com/MerZlin/Animations/releases/download/packs-v1/shenshen-test-1.0.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/packs-v1/shenshen-test-1.0.0.zip"
           ]
         }
       ],
@@ -119,7 +119,7 @@
         "测试版"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/Animations/releases/tag/packs-v1"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/packs-v1"
       },
       "meta": {
         "character": "shenshen-test"
@@ -138,7 +138,7 @@
           "size": 19169,
           "sha256": "33eba72eed3a7942947dcc5214962f54424e3b1cd5307f4faeeff1a91e532f49",
           "urls": [
-            "https://github.com/MerZlin/Animations/releases/download/packs-v1/fun.divination-1.0.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/packs-v1/fun.divination-1.0.0.zip"
           ]
         }
       ],
@@ -148,7 +148,7 @@
         "测试版"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/Animations/releases/tag/packs-v1"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/packs-v1"
       },
       "meta": {
         "mod_id": "fun.divination"
@@ -167,7 +167,7 @@
           "size": 317,
           "sha256": "056056d6faa0e76c2487ae0474cf7bb949630755624cc00c56f0c8bdcf04ecbe",
           "urls": [
-            "https://github.com/MerZlin/Animations/releases/download/packs-v1/demo-dlc-1.0.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/packs-v1/demo-dlc-1.0.0.zip"
           ]
         }
       ],
@@ -176,7 +176,7 @@
         "测试版"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/Animations/releases/tag/packs-v1"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/packs-v1"
       },
       "meta": {
         "preserve_paths": [
@@ -246,6 +246,36 @@
         "ram_gb_min": 6,
         "context_size": 8192,
         "reasoning_off": true
+      }
+    },
+    {
+      "id": "fun.travel",
+      "kind": "feature_mod",
+      "name": "旅行肥鱼（功能扩展）",
+      "version": "2.1.0",
+      "summary": "旅行青蛙式桌宠远游与居家小屋玩法：串门 10 位 AI 娘与伙伴、见证事件、小屋家具互动与明信片图鉴。",
+      "released_at": "2026-12-15T16:00:00Z",
+      "files": [
+        {
+          "filename": "fun.travel-2.1.0.zip",
+          "size": 3072915,
+          "sha256": "603925351383b04f5ed62baca7ccb31ea08b1fe2cca3f2bfbe2d7a985c8f924d",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/travel-feiyu-v2.1.0/fun.travel-2.1.0.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.2.0",
+      "tags": [
+        "功能扩展",
+        "小游戏与工具",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/travel-feiyu-v2.1.0"
+      },
+      "meta": {
+        "mod_id": "fun.travel"
       }
     }
   ]
