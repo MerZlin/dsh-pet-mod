@@ -1,0 +1,23 @@
+{
+  "name": "travel-feiyu-mobile",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync-assets": "node scripts/sync-assets.mjs",
+    "dev": "node scripts/sync-assets.mjs && vite",
+    "build": "node scripts/sync-assets.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/engine.test.mjs",
+    "cap:sync": "node scripts/sync-assets.mjs && tsc --noEmit && vite build && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

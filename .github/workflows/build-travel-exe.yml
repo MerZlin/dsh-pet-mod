@@ -1,0 +1,44 @@
+name: Build TravelFeiyu Windows EXE
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Optional GitHub Release tag to attach the Windows ZIP"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  build-exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PySide6 and PyInstaller
+        run: python -m pip install --upgrade pip PySide6 pyinstaller
+      - name: Build standalone Windows EXE
+        shell: pwsh
+        run: |
+          pwsh -NoProfile -ExecutionPolicy Bypass -File travel-feiyu/desktop/build_exe.ps1 -Version 2.1.0
+      - name: Smoke test frozen EXE
+        shell: pwsh
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: |
+          travel-feiyu/desktop/dist/TravelFeiyu/TravelFeiyu.exe --smoke-check smoke.png --data-dir smoke_data
+      - name: Upload Windows EXE ZIP artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: TravelFeiyu-windows-x64-v2.1.0
+          path: travel-feiyu/desktop/dist/TravelFeiyu-windows-x64-v2.1.0.zip
+      - name: Attach ZIP to GitHub Release (if release_tag provided)
+        if: ${{ inputs.release_tag != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload "${{ inputs.release_tag }}" travel-feiyu/desktop/dist/TravelFeiyu-windows-x64-v2.1.0.zip --clobber
