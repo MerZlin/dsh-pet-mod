@@ -1,128 +1,116 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T02:35:00Z",
+  "generated_at": "2026-12-16T17:00:37Z",
   "items": [
     {
-      "id": "shenshen",
-      "kind": "character_pack",
-      "name": "咲恋 · 完整素材包",
-      "version": "1",
-      "summary": "完整高清与标准动画合集（含全套日常、余额与拖动动作）。",
-      "released_at": "2026-12-01T14:49:33Z",
+      "id": "fun.travel",
+      "kind": "feature_mod",
+      "name": "旅行肥鱼（功能扩展）",
+      "version": "2.1.0",
+      "summary": "旅行青蛙式桌宠远游与居家小屋玩法：串门 10 位 AI 娘与伙伴、见证事件、小屋家具互动与明信片图鉴。",
+      "released_at": "2026-12-16T17:00:37Z",
       "files": [
         {
-          "filename": "shenshen-1.zip",
-          "size": 132036744,
-          "sha256": "c6d17c49e57cdc372d99dbd0f0289f25350382471118e30135c03b4f851305ef",
+          "filename": "fun.travel-2.1.0.zip",
+          "size": 3072915,
+          "sha256": "603925351383b04f5ed62baca7ccb31ea08b1fe2cca3f2bfbe2d7a985c8f924d",
           "urls": [
-            "https://github.com/MerZlin/dsh-pet-mod/releases/download/packs-v1/shenshen-1.zip"
-          ],
-          "parts": [
-            {
-              "filename": "shenshen-1.zip.001",
-              "size": 18874368,
-              "sha256": "502f1fc0addf02c73d2540db0004df551abe7c8ff087eb71c4be7a925204af5e",
-              "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.001",
-                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.001"
-              ]
-            },
-            {
-              "filename": "shenshen-1.zip.002",
-              "size": 18874368,
-              "sha256": "8b6bd0117fb90519b99db33b3a36933149d03d04bf878485f2128862c118cec5",
-              "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.002",
-                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.002"
-              ]
-            },
-            {
-              "filename": "shenshen-1.zip.003",
-              "size": 18874368,
-              "sha256": "89ecdadf2250e0bbd5ed71662aa9a60dbb944fbed66536a99ab4208735b3db8a",
-              "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.003",
-                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.003"
-              ]
-            },
-            {
-              "filename": "shenshen-1.zip.004",
-              "size": 18874368,
-              "sha256": "5b16d57c82c4c67b70c6f164de1945ce0a3c2e7b715d75b3b9a19c8b7ca13c29",
-              "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.004",
-                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.004"
-              ]
-            },
-            {
-              "filename": "shenshen-1.zip.005",
-              "size": 18874368,
-              "sha256": "50b6a52a91b83d35309e0adf723ec421d4ae6a4a74ed5774042cd57bf79fb1c6",
-              "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.005",
-                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.005"
-              ]
-            },
-            {
-              "filename": "shenshen-1.zip.006",
-              "size": 18874368,
-              "sha256": "096c420bd233ccb1fd94d0c7462c1a0f41eb0875d96706174d04a8464dc2c767",
-              "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.006",
-                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.006"
-              ]
-            },
-            {
-              "filename": "shenshen-1.zip.007",
-              "size": 18790536,
-              "sha256": "d6b191787515d9136c7cc960b02ecef367a6fcbe67119d8b9c26d850f9b3872f",
-              "urls": [
-                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.007",
-                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@packs-files-v1/packs/shenshen-1.zip.007"
-              ]
-            }
-          ],
-          "prefer_parts": false
-        }
-      ],
-      "tags": [
-        "角色素材",
-        "官方"
-      ],
-      "links": {
-        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/packs-v1",
-        "quark": "https://pan.quark.cn/s/68fc681ae486"
-      },
-      "meta": {
-        "character": "shenshen"
-      }
-    },
-    {
-      "id": "shenshen-test",
-      "kind": "character_pack",
-      "name": "咲恋 · 测试变体（DLC 测试版）",
-      "version": "1.0.0",
-      "summary": "轻量测试角色包（约 1.9 MB），用于实机验证在线更新与一键导入链路。",
-      "released_at": "2026-12-01T14:49:33Z",
-      "files": [
-        {
-          "filename": "shenshen-test-1.0.0.zip",
-          "size": 1931897,
-          "sha256": "8c78037c16817dd1deb52fcdbe4ba2c78099e5c9b5ecf40c419b7a7a531039b0",
-          "urls": [
-            "https://github.com/MerZlin/dsh-pet-mod/releases/download/packs-v1/shenshen-test-1.0.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/travel-feiyu-v2.1.0/fun.travel-2.1.0.zip"
           ]
         }
       ],
+      "min_core_version": ">=0.4.0,<1.0.0",
       "tags": [
-        "角色素材",
-        "测试版"
+        "功能扩展",
+        "小游戏与工具",
+        "官方"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/packs-v1"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/travel-feiyu-v2.1.0"
       },
       "meta": {
-        "character": "shenshen-test"
+        "mod_id": "fun.travel",
+        "capabilities": [
+          "character.read",
+          "animation.request",
+          "speech.present",
+          "notification.present",
+          "settings.read",
+          "network.request",
+          "filesystem.user_data"
+        ]
+      }
+    },
+    {
+      "id": "ai.agent",
+      "kind": "feature_mod",
+      "name": "Agent 联动（功能扩展）",
+      "version": "1.1.0",
+      "summary": "联动 DSH / Claude / Cursor / Codex / OpenCode，实时跟随工作状态并播报进度。",
+      "released_at": "2026-12-16T17:00:37Z",
+      "files": [
+        {
+          "filename": "ai.agent-1.1.0.zip",
+          "size": 30796,
+          "sha256": "b71f0cec1132f69b2afc412de7ed9ce6a8c62d5319ba25525030907f1e2ae5e4",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/official-mods-v1/ai.agent-1.1.0.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.1.0,<1.0.0",
+      "tags": [
+        "功能扩展",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/official-mods-v1"
+      },
+      "meta": {
+        "mod_id": "ai.agent",
+        "capabilities": [
+          "files.read",
+          "settings.read",
+          "settings.write",
+          "sound.play",
+          "speech.present"
+        ]
+      }
+    },
+    {
+      "id": "ai.chat",
+      "kind": "feature_mod",
+      "name": "AI 对话（功能扩展）",
+      "version": "1.6.0",
+      "summary": "人格卡、流式对话、长期记忆与联网检索工具，支持云端或本地 GGUF 模型 API。",
+      "released_at": "2026-12-16T17:00:37Z",
+      "files": [
+        {
+          "filename": "ai.chat-1.6.0.zip",
+          "size": 163361,
+          "sha256": "329f26768fa996428dd8afda545cdb8b0620acf814fa5648471705d471c59422",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/official-mods-v1/ai.chat-1.6.0.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.1.0,<1.0.0",
+      "tags": [
+        "功能扩展",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/official-mods-v1"
+      },
+      "meta": {
+        "mod_id": "ai.chat",
+        "capabilities": [
+          "network.request",
+          "screenshot.capture",
+          "settings.read",
+          "settings.write",
+          "speech.present"
+        ]
       }
     },
     {
@@ -130,58 +118,378 @@
       "kind": "feature_mod",
       "name": "每日抽签（功能扩展）",
       "version": "1.1.0",
-      "summary": "官方示例功能扩展：右键随机抽取每日运势签并播报。",
-      "released_at": "2026-12-01T14:49:33Z",
+      "summary": "右键随机抽取每日运势签并语音播报。",
+      "released_at": "2026-12-16T17:00:37Z",
       "files": [
         {
-          "filename": "fun.divination-1.0.0.zip",
+          "filename": "fun.divination-1.1.0.zip",
           "size": 19169,
           "sha256": "33eba72eed3a7942947dcc5214962f54424e3b1cd5307f4faeeff1a91e532f49",
           "urls": [
-            "https://github.com/MerZlin/dsh-pet-mod/releases/download/packs-v1/fun.divination-1.0.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/official-mods-v1/fun.divination-1.1.0.zip"
           ]
         }
       ],
-      "min_core_version": ">=0.2.0",
+      "min_core_version": ">=0.2.0,<1.0.0",
       "tags": [
         "功能扩展",
-        "测试版"
+        "官方"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/packs-v1"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/official-mods-v1"
       },
       "meta": {
-        "mod_id": "fun.divination"
+        "mod_id": "fun.divination",
+        "capabilities": [
+          "filesystem.user_data",
+          "notification.present",
+          "settings.read",
+          "settings.write",
+          "sound.play",
+          "speech.present"
+        ]
       }
     },
     {
-      "id": "demo-dlc",
-      "kind": "standalone_dlc",
-      "name": "官方 DLC 演示包（测试版）",
-      "version": "1.0.0",
-      "summary": "轻量独立 DLC 样例（验证热下载、受管目录隔离与更新保留 config.json）。",
-      "released_at": "2026-12-01T14:49:34Z",
+      "id": "fun.festival",
+      "kind": "feature_mod",
+      "name": "节日提醒（功能扩展）",
+      "version": "1.1.0",
+      "summary": "农历、二十四节气与传统节日祝福提醒。",
+      "released_at": "2026-12-16T17:00:37Z",
       "files": [
         {
-          "filename": "demo-dlc-1.0.0.zip",
-          "size": 317,
-          "sha256": "056056d6faa0e76c2487ae0474cf7bb949630755624cc00c56f0c8bdcf04ecbe",
+          "filename": "fun.festival-1.1.0.zip",
+          "size": 41454,
+          "sha256": "e37a29347b2e6479698625f108a27432c87c1bcf0c822531d8a3cd5b81f65432",
           "urls": [
-            "https://github.com/MerZlin/dsh-pet-mod/releases/download/packs-v1/demo-dlc-1.0.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/official-mods-v1/fun.festival-1.1.0.zip"
           ]
         }
       ],
+      "min_core_version": ">=0.2.0,<1.0.0",
       "tags": [
-        "小游戏与工具",
-        "测试版"
+        "功能扩展",
+        "官方"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/packs-v1"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/official-mods-v1"
       },
       "meta": {
-        "preserve_paths": [
-          "config.json"
+        "mod_id": "fun.festival",
+        "capabilities": [
+          "filesystem.user_data",
+          "notification.present",
+          "settings.read",
+          "settings.write",
+          "sound.play",
+          "speech.present"
         ]
+      }
+    },
+    {
+      "id": "im.qq",
+      "kind": "feature_mod",
+      "name": "QQ 互通（功能扩展 · Beta）",
+      "version": "0.1.0",
+      "summary": "对接 OneBot 网关（NapCat / Lagrange），让桌宠联动收发 QQ 消息。",
+      "released_at": "2026-12-16T17:00:37Z",
+      "files": [
+        {
+          "filename": "im.qq-0.1.0.zip",
+          "size": 9601,
+          "sha256": "e0d7112148cfca8b2593bbe5a1d4d9df69c46520ace7f23e9de305bd1a4c31d7",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/official-mods-v1/im.qq-0.1.0.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.1.0,<1.0.0",
+      "tags": [
+        "功能扩展",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/official-mods-v1"
+      },
+      "meta": {
+        "mod_id": "im.qq",
+        "capabilities": [
+          "network.request",
+          "notification.present",
+          "settings.read",
+          "settings.write"
+        ]
+      }
+    },
+    {
+      "id": "media.music",
+      "kind": "feature_mod",
+      "name": "音乐信息（功能扩展）",
+      "version": "1.4.0",
+      "summary": "歌词气泡、系统媒体识别（SMTC）、桌面音频律动与「朋友的酒」节拍模式。",
+      "released_at": "2026-12-16T17:00:37Z",
+      "files": [
+        {
+          "filename": "media.music-1.4.0.zip",
+          "size": 102582,
+          "sha256": "b5cb151b634980a1825bc8cf666ab5673629dbb67f93e39d38fc5d903bdfdf35",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/official-mods-v1/media.music-1.4.0.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.1.0,<1.0.0",
+      "tags": [
+        "功能扩展",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/official-mods-v1"
+      },
+      "meta": {
+        "mod_id": "media.music",
+        "capabilities": [
+          "animation.request",
+          "network.request",
+          "process.spawn",
+          "speech.present"
+        ]
+      }
+    },
+    {
+      "id": "reminder.todo",
+      "kind": "feature_mod",
+      "name": "待办清单（功能扩展）",
+      "version": "1.1.0",
+      "summary": "桌宠待办事项管理与到期提醒播报。",
+      "released_at": "2026-12-16T17:00:37Z",
+      "files": [
+        {
+          "filename": "reminder.todo-1.1.0.zip",
+          "size": 8313,
+          "sha256": "d7e7ada10df3195abdd083610acabbe28b875f7d7c4acaceb8499e19f528e127",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/official-mods-v1/reminder.todo-1.1.0.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.2.0,<1.0.0",
+      "tags": [
+        "功能扩展",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/official-mods-v1"
+      },
+      "meta": {
+        "mod_id": "reminder.todo",
+        "capabilities": [
+          "filesystem.user_data",
+          "notification.present",
+          "settings.read",
+          "settings.write",
+          "sound.play",
+          "speech.present"
+        ]
+      }
+    },
+    {
+      "id": "tool.ai-browser",
+      "kind": "feature_mod",
+      "name": "AI 网页（功能扩展）",
+      "version": "2.0.0",
+      "summary": "在 AI 对话窗里内嵌网页版 AI（QtWebView + Edge WebView2），标题栏一键切换。",
+      "released_at": "2026-12-16T17:00:37Z",
+      "files": [
+        {
+          "filename": "tool.ai-browser-2.0.0.zip",
+          "size": 15632,
+          "sha256": "7f6a6fb636e33bde6d0c5e19667f564a0329a366ae80e4e75eace8e42a42841b",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/official-mods-v1/tool.ai-browser-2.0.0.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.4.0,<1.0.0",
+      "tags": [
+        "功能扩展",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/official-mods-v1"
+      },
+      "meta": {
+        "mod_id": "tool.ai-browser",
+        "capabilities": [
+          "network.request",
+          "settings.read",
+          "settings.write",
+          "speech.present"
+        ]
+      }
+    },
+    {
+      "id": "tool.file-reader",
+      "kind": "feature_mod",
+      "name": "文件解读（功能扩展）",
+      "version": "1.0.0",
+      "summary": "选取或拖入文档交由 AI 解读总结（需配置对话 API）。",
+      "released_at": "2026-12-16T17:00:37Z",
+      "files": [
+        {
+          "filename": "tool.file-reader-1.0.0.zip",
+          "size": 7577,
+          "sha256": "d185561599a5b71996c1d159de111ce1c9286ee86201e5d10b2e1830f341d2ae",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/official-mods-v1/tool.file-reader-1.0.0.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.1.0,<1.0.0",
+      "tags": [
+        "功能扩展",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/official-mods-v1"
+      },
+      "meta": {
+        "mod_id": "tool.file-reader",
+        "capabilities": [
+          "files.read",
+          "network.request",
+          "speech.present"
+        ]
+      }
+    },
+    {
+      "id": "tool.ocr",
+      "kind": "feature_mod",
+      "name": "本地 OCR（功能扩展）",
+      "version": "1.0.0",
+      "summary": "截屏框选离线提取屏幕文字并复制到剪贴板。",
+      "released_at": "2026-12-16T17:00:37Z",
+      "files": [
+        {
+          "filename": "tool.ocr-1.0.0.zip",
+          "size": 4908,
+          "sha256": "6676c831230070e533f5fe56e57d4712c1d36262415741de83dc365a700d9ffa",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/official-mods-v1/tool.ocr-1.0.0.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.1.0,<1.0.0",
+      "tags": [
+        "功能扩展",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/official-mods-v1"
+      },
+      "meta": {
+        "mod_id": "tool.ocr",
+        "capabilities": [
+          "screenshot.capture"
+        ]
+      }
+    },
+    {
+      "id": "tool.weather",
+      "kind": "feature_mod",
+      "name": "天气（功能扩展）",
+      "version": "1.0.0",
+      "summary": "实时天气查询与出行语音播报。",
+      "released_at": "2026-12-16T17:00:37Z",
+      "files": [
+        {
+          "filename": "tool.weather-1.0.0.zip",
+          "size": 12835,
+          "sha256": "309a445869837f3641d2258a88abdae92cf6915010b78978f5dfb6f401784795",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/official-mods-v1/tool.weather-1.0.0.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.1.0,<1.0.0",
+      "tags": [
+        "功能扩展",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/official-mods-v1"
+      },
+      "meta": {
+        "mod_id": "tool.weather",
+        "capabilities": [
+          "network.request",
+          "speech.present"
+        ]
+      }
+    },
+    {
+      "id": "voice.chime",
+      "kind": "feature_mod",
+      "name": "整点报时（功能扩展）",
+      "version": "1.1.1",
+      "summary": "整点台词气泡与语音报时。",
+      "released_at": "2026-12-16T17:00:37Z",
+      "files": [
+        {
+          "filename": "voice.chime-1.1.1.zip",
+          "size": 17522,
+          "sha256": "613ef9cc24f11a54fd847a3653f392eb9c6c3e186d0a79ea1d385275041b1bcd",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/official-mods-v1/voice.chime-1.1.1.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.2.0,<1.0.0",
+      "tags": [
+        "功能扩展",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/official-mods-v1"
+      },
+      "meta": {
+        "mod_id": "voice.chime",
+        "capabilities": [
+          "sound.play",
+          "speech.present"
+        ]
+      }
+    },
+    {
+      "id": "travel-feiyu-standalone",
+      "kind": "standalone_dlc",
+      "name": "旅行肥鱼 · 独立桌面版",
+      "version": "2.1.0",
+      "summary": "旅行肥鱼 Windows 独立小游戏版（含完整手绘小屋、22 种食物素材与 30 种奇遇明信片，可直接启动运行）。",
+      "released_at": "2026-12-16T17:00:37Z",
+      "files": [
+        {
+          "filename": "TravelFeiyu-windows-x64-v2.1.0.zip",
+          "size": 73971188,
+          "sha256": "e2efe54707e3c8f6863dca874673e4c96be0e108e425a7fc70a7ec2f43424a1e",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/travel-feiyu-v2.1.0/TravelFeiyu-windows-x64-v2.1.0.zip"
+          ]
+        }
+      ],
+      "platforms": [
+        "win32"
+      ],
+      "tags": [
+        "小游戏与工具",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/travel-feiyu-v2.1.0"
+      },
+      "meta": {
+        "launch_exe": "TravelFeiyu.exe"
       }
     },
     {
@@ -190,7 +498,7 @@
       "name": "llama.cpp 推理运行时（Windows CPU）",
       "version": "b12397",
       "summary": "ggml-org 官方预编译 Windows x64 CPU 推理服务端，首次用本地模型前下载一次即可。",
-      "released_at": "2026-12-01T14:49:34Z",
+      "released_at": "2026-12-16T17:00:37Z",
       "files": [
         {
           "filename": "llama-b12397-bin-win-cpu-x64.zip",
@@ -221,7 +529,7 @@
       "name": "Gemma 4 E4B Instruct（UD-IQ3_XXS 轻量对话）",
       "version": "1.0.0",
       "summary": "约 3.46 GiB，经实机验证可直接在桌面端流畅流式对话；也支持直接绑定本机同名 .gguf。",
-      "released_at": "2026-12-01T14:49:34Z",
+      "released_at": "2026-12-16T17:00:37Z",
       "files": [
         {
           "filename": "gemma-4-E4B-it-UD-IQ3_XXS.gguf",
@@ -246,36 +554,6 @@
         "ram_gb_min": 6,
         "context_size": 8192,
         "reasoning_off": true
-      }
-    },
-    {
-      "id": "fun.travel",
-      "kind": "feature_mod",
-      "name": "旅行肥鱼（功能扩展）",
-      "version": "2.1.0",
-      "summary": "旅行青蛙式桌宠远游与居家小屋玩法：串门 10 位 AI 娘与伙伴、见证事件、小屋家具互动与明信片图鉴。",
-      "released_at": "2026-12-15T16:00:00Z",
-      "files": [
-        {
-          "filename": "fun.travel-2.1.0.zip",
-          "size": 3072915,
-          "sha256": "603925351383b04f5ed62baca7ccb31ea08b1fe2cca3f2bfbe2d7a985c8f924d",
-          "urls": [
-            "https://github.com/MerZlin/dsh-pet-mod/releases/download/travel-feiyu-v2.1.0/fun.travel-2.1.0.zip"
-          ]
-        }
-      ],
-      "min_core_version": ">=0.2.0",
-      "tags": [
-        "功能扩展",
-        "小游戏与工具",
-        "官方"
-      ],
-      "links": {
-        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/travel-feiyu-v2.1.0"
-      },
-      "meta": {
-        "mod_id": "fun.travel"
       }
     }
   ]

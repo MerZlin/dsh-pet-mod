@@ -1,6 +1,6 @@
-# dsh-pet-mod · 大肥鱼桌宠扩展、独立玩法与素材包仓库
+# dsh-pet-mod · 大肥鱼桌宠官方扩展、独立玩法与 DLC 仓库
 
-> 原 `MerZlin/Animations` 仓库升级改名而来，继续向下兼容 [dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop) 桌宠应用内的角色素材与 DLC 下载源（`packs-index.json` / `dlc-index.json` / `Releases → packs-v1` 原样保留）。
+> 原 `MerZlin/Animations` 仓库升级改名而来，现为 [dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop) 桌宠应用内「设置 → 资源与 DLC」的官方正式下载源（保留 `Releases → packs-v1` 托管 `dlc-index.json` 清单入口以向下兼容既有客户端）。
 
 ---
 
@@ -10,36 +10,24 @@
 |---|---|
 | [`travel-feiyu/`](travel-feiyu/) | **旅行肥鱼 v2.1.0**（手绘小屋大厅 + 22 种透明食物素材 + 30 种奇遇明信片 + 10 位 Q 版团子 AI 娘上门做客），同时提供 **PetCore 桌宠 Mod**、**Windows 独立版 `.exe`** 与 **Web / Android `.apk`** 工程 |
 | [`feiyu-sanguosha-noname/`](feiyu-sanguosha-noname/) | **肥鱼三国杀（无名杀独立版）**：含肥鱼工坊 Q 萌群英、抚琴益州 / 海克斯抚琴益州、百战成名、孤城长夜等完整扩展源码、工具链与文档 |
-| `packs/`、`packs-index.json`、`dlc-index.json` | [dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop) 应用内「设置 → 资源与 DLC / 素材包」读取的官方清单与分片索引 |
+| `dlc-index.json`、`packs-index.json` | [dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop) 应用内「设置 → 资源与 DLC」读取的官方正式清单（16 项正式资源，已移除旧测试包与有问题的角色素材包） |
 
 ---
 
-## 快速下载成品
+## 官方正式 Release 资产
 
 前往本仓库的 [Releases](https://github.com/MerZlin/dsh-pet-mod/releases)：
+
 - **`travel-feiyu-v2.1.0`**：
-  - `TravelFeiyu-windows-x64-v2.1.0.zip` — Windows 独立桌面版（解压运行 `TravelFeiyu.exe`，无需安装桌宠或 Python）
+  - `fun.travel-2.1.0.zip` — `dsh-pet-core` 旅行肥鱼功能扩展包
+  - `TravelFeiyu-windows-x64-v2.1.0.zip` — Windows 独立桌面版（解压运行 `TravelFeiyu.exe`，也可在桌宠「资源与 DLC」一键安装启动）
   - `TravelFeiyu-android-v2.1.0.apk` — Android 手机独立版（Web + Capacitor 封装，触屏可滑动连收三叶草）
-  - `fun.travel-2.1.0.zip` — `dsh-pet-core` 桌宠功能扩展包
-- **`packs-v1`**：
-  - `shenshen-1.zip` 等角色完整素材包与 DLC 资产
+- **`official-mods-v1`**：
+  - 全量 12 个官方功能扩展正式包：`ai.agent`、`ai.chat`、`fun.divination`、`fun.festival`、`im.qq`、`media.music`、`reminder.todo`、`tool.ai-browser`、`tool.file-reader`、`tool.ocr`、`tool.weather`、`voice.chime`
+- **`packs-v1`（官方清单索引入口）**：
+  - 仅托管最新 `dlc-index.json` 与向下兼容的 `packs-index.json`；本地模型运行时（`llama.cpp`）与本地模型（`Gemma 4 E4B`）由清单指向对应上游官方源并强制校验 SHA-256。
 
 ---
-
-## 角色素材包索引（原 Animations 兼容说明）
-
-应用内「设置 → 资源与 DLC / 素材包」读取本仓库 `packs-index.json` 与 `dlc-index.json`，从 `Releases → packs-v1` 下载 ZIP 并校验 SHA-256。
-
-在主仓库 `dsh-pet-indesktop` 中发布新素材包：
-
-```powershell
-python scripts/make_animation_pack.py `
-  --source assets/characters/shenshen `
-  --out .scratch/animations-repo `
-  --id shenshen --version 2 --name "咲恋 · 完整素材包"
-
-pwsh -NoProfile -ExecutionPolicy Bypass -File scripts/publish_animation_pack.ps1
-```
 
 ## 许可
 
