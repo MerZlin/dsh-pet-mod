@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T18:13:54Z",
+  "generated_at": "2026-12-16T18:42:11Z",
   "items": [
     {
       "id": "fun.travel",
@@ -566,8 +566,8 @@
       "files": [
         {
           "filename": "fun.bongo-feiyu-1.0.0.zip",
-          "size": 15974431,
-          "sha256": "dfedadec3cc15dd62b49bc74452f1fc4e70bf389512b06ea3336605f576ee9d5",
+          "size": 15974933,
+          "sha256": "fd577023e34a469fce593a67fbfc940b75e1bbaf0fc04496fd11556d6fd8b5f4",
           "urls": [
             "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.0.0/fun.bongo-feiyu-1.0.0.zip"
           ]
@@ -606,8 +606,8 @@
       "files": [
         {
           "filename": "BongoFeiyu-windows-x64-v1.0.0.zip",
-          "size": 15957145,
-          "sha256": "fd5533a5998e3ab83a919cfba42ea4106bddbce78782564dfbb92941bd59a812",
+          "size": 15957648,
+          "sha256": "04dc1f038b4768d28bcc6574abaa429863138eff6e4fc2b4ffdd67d4529fcf2e",
           "urls": [
             "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.0.0/BongoFeiyu-windows-x64-v1.0.0.zip"
           ]

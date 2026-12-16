@@ -12,11 +12,11 @@
             255
         ],
         "offsetX": [
-            -12,
+            8,
             11
         ],
         "offsetY": [
-            -29,
+            -5,
             -65
         ],
         "scalar": [
@@ -31,8 +31,8 @@
             71
         ],
         "hand_offset": [
-            34,
-            52
+            19,
+            37
         ],
         "emoticonKeep": true,
         "emoticonClear": [

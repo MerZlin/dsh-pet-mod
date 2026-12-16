@@ -316,10 +316,10 @@
         <span>显示贝塞尔骨骼调试线</span>
         <input id="chkDebug" type="checkbox">
       </label>
-      <div class="slider-row"><span>hand_offset X</span><input id="slHx" type="range" min="-40" max="80" value="34"><span id="valHx">34</span></div>
-      <div class="slider-row"><span>hand_offset Y</span><input id="slHy" type="range" min="-40" max="80" value="52"><span id="valHy">52</span></div>
-      <div class="slider-row"><span>mouse ox</span><input id="slOx" type="range" min="-60" max="60" value="-12"><span id="valOx">-12</span></div>
-      <div class="slider-row"><span>mouse oy</span><input id="slOy" type="range" min="-60" max="60" value="-29"><span id="valOy">-29</span></div>
+      <div class="slider-row"><span>hand_offset X</span><input id="slHx" type="range" min="-40" max="80" value="19"><span id="valHx">19</span></div>
+      <div class="slider-row"><span>hand_offset Y</span><input id="slHy" type="range" min="-40" max="80" value="37"><span id="valHy">37</span></div>
+      <div class="slider-row"><span>mouse ox</span><input id="slOx" type="range" min="-60" max="60" value="8"><span id="valOx">8</span></div>
+      <div class="slider-row"><span>mouse oy</span><input id="slOy" type="range" min="-60" max="60" value="-5"><span id="valOy">-5</span></div>
       <button id="btnCopyCfg" class="ctrl-btn" style="width:100%;margin-top:10px;">复制校准 JSON 片段</button>
     </div>
   </aside>
@@ -445,10 +445,10 @@
     images: new Map(),
     pressedVK: new Map(), // vk -> timestamp
     virtualVK: new Set(),
-    hx: 34,
-    hy: 52,
-    ox: -12,
-    oy: -29
+    hx: 19,
+    hy: 37,
+    ox: 8,
+    oy: -5
   };
 
   function resolveAssetSrc(relPath) {
