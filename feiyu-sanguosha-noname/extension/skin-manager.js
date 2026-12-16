@@ -1,6 +1,6 @@
 /* GPL-3.0-only. Native skin bridge. Preferences never enter battle/adventure saves. */
 import { lib, game, ui, get, _status } from 'noname';
-import { ASSET_ROOT, SETTINGS_KEY, buildCatalog, readSettings, resolvePortrait, setChoice, setDefault } from './skin-core.mjs';
+import { ASSET_ROOT, SETTINGS_KEY, buildCatalog, filterGenerals, readSettings, resolvePortrait, setChoice, setDefault } from './skin-core.mjs';
 
 export async function installSkinManager(manifest) {
   if (game.feiyuSkins) return game.feiyuSkins;
@@ -10,7 +10,7 @@ export async function installSkinManager(manifest) {
     overrides: lib.config.feiyu_whale_skin_overrides,
   });
   const unavailable = new Set();
-  let wardrobe = null, repaintWardrobe = null;
+  let wardrobe = null, repaintWardrobe = null, lastCheckAssetsMs = 0;
   const nativeSave = game.saveConfig;
   const nativeBackground = HTMLDivElement.prototype.setBackground;
   const nativeApplied = new Map();
@@ -20,26 +20,54 @@ export async function installSkinManager(manifest) {
   const persist = () => nativeSave.call(game, SETTINGS_KEY, settings);
 
   async function checkAssets() {
+    const t0 = performance.now();
     unavailable.clear();
     const pending = [...catalog.forms.values()].filter(r => r.form.status === 'approved' && r.form.file);
-    await Promise.all(Array.from({ length: Math.min(4, pending.length) }, async () => {
+    const nodeRequire = typeof window.require === 'function' ? window.require : null;
+    const appRoot = typeof window.__dirname === 'string' && window.__dirname ? window.__dirname : null;
+    if (nodeRequire && appRoot) {
+      const fs = nodeRequire('node:fs');
+      const nodePath = nodeRequire('node:path');
+      const skinBase = nodePath.join(appRoot, 'extension', '肥鱼工坊');
+      for (const { form } of pending) {
+        try {
+          const st = fs.statSync(nodePath.join(skinBase, form.file));
+          if (!st.isFile() || st.size < 64) unavailable.add(form.id);
+        } catch {
+          unavailable.add(form.id);
+        }
+      }
+      lastCheckAssetsMs = performance.now() - t0;
+      return;
+    }
+    await Promise.all(Array.from({ length: Math.min(8, pending.length) }, async () => {
       while (pending.length) {
         const { form } = pending.pop();
-        const image = new Image();
-        image.src = absolute(ASSET_ROOT + form.file);
-        try { await image.decode(); } catch { unavailable.add(form.id); }
+        try {
+          const res = await fetch(absolute(ASSET_ROOT + form.file), { method: 'HEAD' });
+          if (!res.ok) unavailable.add(form.id);
+        } catch {
+          unavailable.add(form.id);
+        }
       }
     }));
+    lastCheckAssetsMs = performance.now() - t0;
   }
   function applyNative() {
     lib.config.skin ||= {};
-    for (const [id, { general }] of catalog.forms) {
+    for (const [id, { general, form }] of catalog.forms) {
       const result = resolve(id);
-      const tuple = [result.mode === 'whale_cos' ? '鲸鱼娘.png' : ownLabel, result.src];
-      lib.config.skin[id] = tuple;
-      nativeApplied.set(id, tuple);
-      if (lib.character[general.id] && general.forms.some(f => f.status === 'approved')) {
-        lib.character[general.id].skinPath = ASSET_ROOT + 'skin/' + general.id + '/';
+      if (result.ready || form.status === 'approved') {
+        const label = result.mode === 'whale_cos' ? (form.file.split('/').pop() || '鲸鱼娘.png') : ownLabel;
+        const tuple = [label, result.src];
+        lib.config.skin[id] = tuple;
+        nativeApplied.set(id, tuple);
+        if (lib.character[general.id] && general.forms.some(f => f.status === 'approved')) {
+          lib.character[general.id].skinPath = ASSET_ROOT + 'skin/' + general.id + '/';
+        }
+      } else if (nativeApplied.has(id)) {
+        if (lib.config.skin[id] === nativeApplied.get(id)) delete lib.config.skin[id];
+        nativeApplied.delete(id);
       }
     }
   }
@@ -98,6 +126,7 @@ export async function installSkinManager(manifest) {
   const api = {
     getState: () => structuredClone(settings),
     getManifest: () => structuredClone(manifest),
+    getCheckAssetsMs: () => lastCheckAssetsMs,
     resolve, bindImage,
     getStats: () => ({ generals: catalog.generals.size, total: catalog.forms.size,
       ready: [...catalog.forms.keys()].filter(id => resolve(id).ready).length }),
@@ -156,7 +185,7 @@ export async function installSkinManager(manifest) {
     attachPopupPlugin();
     if (wardrobe) { wardrobe.focus(); return; }
     let selected = catalog.forms.get(id)?.general.id || catalog.generals.keys().next().value;
-    let selectedForm = catalog.forms.has(id) ? id : selected, query = '', page = 0;
+    let selectedForm = catalog.forms.has(id) ? id : selected, query = '', packFilter = 'all', statusFilter = 'all', page = 0;
     const previousFocus = document.activeElement;
     const pausedHere = !_status.paused2;
     if (pausedHere) game.pause2();
@@ -182,7 +211,39 @@ export async function installSkinManager(manifest) {
     select.onchange = () => api.setDefault(select.value);
     button(toolbar, '全部鲸鱼娘', () => api.setDefault('whale_cos', true), 'whale-all-cos');
     button(toolbar, '全部原画', () => api.setDefault('original', true), 'whale-all-original');
+    const packSelect = element('select', toolbar, 'whale-filter-select');
+    packSelect.dataset.action = 'whale-pack-filter';
+    packSelect.setAttribute('aria-label', '按武将包筛选');
+    packSelect.onchange = () => { packFilter = packSelect.value; page = 0; paintGrid(); };
+    const statusSelect = element('select', toolbar, 'whale-filter-select');
+    statusSelect.dataset.action = 'whale-status-filter';
+    statusSelect.setAttribute('aria-label', '按就绪状态筛选');
+    for (const [value, label] of [['all', '全部状态'], ['ready', '已就绪'], ['pending', '待绘制']]) {
+      const option = element('option', statusSelect, '', label); option.value = value;
+    }
+    statusSelect.onchange = () => { statusFilter = statusSelect.value; page = 0; paintGrid(); };
     const count = element('span', toolbar, 'whale-count');
+    function paintPackOptions() {
+      const packs = new Map();
+      for (const general of catalog.generals.values()) {
+        const key = general.pack || 'other';
+        const label = general.packName || general.pack || '其他';
+        if (!packs.has(key)) packs.set(key, { key, label, total: 0, ready: 0 });
+        const row = packs.get(key);
+        row.total++;
+        if (general.forms.every(f => f.status === 'approved' && !!f.file && !unavailable.has(f.id))) row.ready++;
+      }
+      packSelect.replaceChildren();
+      const allOpt = element('option', packSelect, '', `全部武将包 (${catalog.generals.size})`);
+      allOpt.value = 'all';
+      for (const row of packs.values()) {
+        const opt = element('option', packSelect, '', `${row.label} (${row.ready}/${row.total})`);
+        opt.value = row.key;
+      }
+      if (!packs.has(packFilter)) packFilter = 'all';
+      packSelect.value = packFilter;
+      statusSelect.value = statusFilter;
+    }
     const main = element('div', panel, 'whale-main');
     const left = element('section', main, 'whale-list');
     const search = element('input', left, 'whale-search');
@@ -229,7 +290,7 @@ export async function installSkinManager(manifest) {
     }
     function paintGrid() {
       grid.replaceChildren(); pages.replaceChildren();
-      const list = [...catalog.generals.values()].filter(g => (g.name + ' ' + g.id).toLowerCase().includes(query));
+      const list = filterGenerals(catalog, { query, pack: packFilter, status: statusFilter, unavailable });
       const last = Math.max(0, Math.ceil(list.length / 10) - 1); page = Math.min(last, page);
       for (const general of list.slice(page * 10, page * 10 + 10)) {
         const b = button(grid, '', () => { selected = general.id; selectedForm = general.id; paintGrid(); paintDetails(); }, 'whale-general-' + general.id, 'whale-general');
@@ -244,7 +305,7 @@ export async function installSkinManager(manifest) {
       button(pages, '下一页', () => { page++; paintGrid(); }, 'whale-next').disabled = page === last;
     }
     search.oninput = () => { query = search.value.trim().toLowerCase(); page = 0; paintGrid(); };
-    repaintWardrobe = () => { paintGrid(); paintDetails(); };
+    repaintWardrobe = () => { paintPackOptions(); paintGrid(); paintDetails(); };
     shell.addEventListener('keydown', event => {
       if (event.key === 'Escape') { const big = shell.querySelector('.whale-lightbox'); if (big) big.remove(); else close(); event.stopPropagation(); }
       if (event.key === 'Tab') {

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildCatalog, readSettings, resolvePortrait, setChoice, setDefault } from '../extension/skin-core.mjs';
+import { buildCatalog, filterGenerals, readSettings, resolvePortrait, setChoice, setDefault } from '../extension/skin-core.mjs';
 
 const manifest = { version: 1, generals: [
   { id: 'dc_sb_zhouyu', name: '谋周瑜', forms: [
@@ -63,4 +63,48 @@ test('catalog refuses duplicate form ownership and nonlocal generated paths', ()
   assert.throws(() => buildCatalog(duplicate));
   const remote = structuredClone(manifest); remote.generals[0].forms[0].file = 'https://example.com/a.png';
   assert.throws(() => buildCatalog(remote));
+  const badExt = structuredClone(manifest); badExt.generals[0].forms[0].file = 'skin/dc_sb_zhouyu/鲸鱼娘.gif';
+  assert.throws(() => buildCatalog(badExt));
+});
+
+test('uppercase IDs, webp skins, sharedFrom aliases and filterGenerals all work', () => {
+  const extended = {
+    version: 1,
+    generals: [
+      { id: 'eu_Macrinus', name: '马克里努斯', pack: 'offline', packName: '线下武将', forms: [
+        { id: 'eu_Macrinus', label: '原形态', original: 'image/character/eu_Macrinus.jpg', status: 'approved', file: 'skin/eu_Macrinus/鲸鱼娘.webp' },
+      ] },
+      { id: 'eu_Ardashir', name: '阿尔达希尔', pack: 'offline', packName: '线下武将', forms: [
+        { id: 'eu_Ardashir', label: '原形态', original: 'image/character/eu_Ardashir.jpg', status: 'pending', file: null },
+      ] },
+      { id: 'caocao', name: '曹操', pack: 'standard', packName: '标准', forms: [
+        { id: 'caocao', label: '原形态', original: 'image/character/caocao.jpg', status: 'approved', file: 'skin/caocao/鲸鱼娘.webp' },
+      ] },
+      { id: 'tw_jsrg_caocao', name: '台服江山曹操', pack: 'tw', packName: '外服武将', forms: [
+        { id: 'tw_jsrg_caocao', label: '原形态', original: 'image/character/caocao.jpg', status: 'approved', file: 'skin/caocao/鲸鱼娘.webp', sharedFrom: 'caocao' },
+      ] },
+      { id: 'dc_sb_lusu', name: '谋鲁肃', pack: 'xianding', packName: '限定专属', forms: [
+        { id: 'dc_sb_lusu', label: '明形态', original: 'image/character/dc_sb_lusu.jpg', status: 'approved', file: 'skin/dc_sb_lusu/鲸鱼娘.png' },
+        { id: 'dc_sb_lusu_shadow', label: '暗形态', original: 'image/character/dc_sb_lusu_shadow.jpg', status: 'pending', file: null },
+      ] },
+    ],
+  };
+  const cat = buildCatalog(extended);
+  const s = readSettings();
+  const mac = resolvePortrait(cat, s, 'eu_Macrinus');
+  assert.equal(mac.mode, 'whale_cos');
+  assert.equal(mac.src, 'extension/肥鱼工坊/skin/eu_Macrinus/鲸鱼娘.webp');
+
+  const alias = resolvePortrait(cat, s, 'tw_jsrg_caocao');
+  assert.equal(alias.mode, 'whale_cos');
+  assert.equal(alias.src, 'extension/肥鱼工坊/skin/caocao/鲸鱼娘.webp');
+  const aliasOrig = resolvePortrait(cat, setChoice(cat, s, 'tw_jsrg_caocao', 'original'), 'tw_jsrg_caocao');
+  assert.equal(aliasOrig.mode, 'original');
+  assert.equal(aliasOrig.src, 'image/character/caocao.jpg');
+
+  assert.deepEqual(filterGenerals(cat, { pack: 'offline' }).map(g => g.id), ['eu_Macrinus', 'eu_Ardashir']);
+  assert.deepEqual(filterGenerals(cat, { status: 'ready' }).map(g => g.id), ['eu_Macrinus', 'caocao', 'tw_jsrg_caocao']);
+  assert.deepEqual(filterGenerals(cat, { status: 'pending' }).map(g => g.id), ['eu_Ardashir', 'dc_sb_lusu']);
+  assert.deepEqual(filterGenerals(cat, { query: '线下' }).map(g => g.id), ['eu_Macrinus', 'eu_Ardashir']);
+  assert.deepEqual(filterGenerals(cat, { status: 'ready', unavailable: new Set(['caocao']) }).map(g => g.id), ['eu_Macrinus', 'tw_jsrg_caocao']);
 });

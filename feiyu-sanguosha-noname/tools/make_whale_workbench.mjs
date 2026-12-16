@@ -42,8 +42,12 @@ let fullCount = 0;
 
 for (let i = 0; i < queue.items.length; i++) {
   const item = queue.items[i];
-  const spec = specs[item.form_id];
-  if (!spec) throw new Error(`Missing visual-specs entry for ${item.form_id}`);
+  const spec = specs[item.form_id] || {
+    costume: `高还原复刻参考图2「${item.name}」服饰甲胄与兵器`,
+    headwear: '保留鲸鱼娘蓝发、呆毛与鲸鱼耳鳍，复刻原画头冠发饰',
+    pose: '按参考图2精准还原姿态、手势与神态气质',
+    bg: '沿用参考图2满幅战场与光影背景',
+  };
   const mf = formMap.get(item.form_id);
   const status = mf?.form?.status || item.status || 'pending';
   const approvedFile = mf?.form?.file || null;
@@ -214,7 +218,7 @@ textarea{width:100%;background:#0c1322;color:#e7f0ff;border:1px solid #2c4166;bo
       </div>
     </div>
     <div>
-      <h1>网页版 Gemini 生图工作台（66 武将 · 76 形态）</h1>
+      <h1>网页版 Gemini 生图工作台（${manifest.targetGenerals || manifest.generals.length} 武将 · ${cards.length} 形态）</h1>
       <p class="sub">用法：在旁边的浏览器标签打开 <strong>gemini.google.com</strong>（建议每个武将开一个<strong>新对话</strong>防串味）→ 拖入左侧「图1 鲸鱼娘」与卡片里的「原版立绘」→ 点「一键复制提示词」发送 → 下载原图保存到 <code>artifacts/whale-cos/raw-inbox/&lt;form_id&gt;.png</code>。</p>
       <div class="controls">
         <button type="button" data-filter="all" aria-pressed="true">全部 (${cards.length})</button>

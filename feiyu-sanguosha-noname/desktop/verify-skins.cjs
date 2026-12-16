@@ -39,16 +39,20 @@ exports.attach = async (win, output, profileRoot) => {
     try {
       win.showInactive(); await ready();
       const startupMs = Date.now() - started;
-      const initial = await evaluate("const {game}=await import('/noname.js');window.__skinProduction=game.feiyuSkins.getManifest();return {state:game.feiyuSkins.getState(),stats:game.feiyuSkins.getStats()};");
+      const initial = await evaluate("const {game}=await import('/noname.js');const m=game.feiyuSkins.getManifest();window.__skinProduction=m;return {state:game.feiyuSkins.getState(),stats:game.feiyuSkins.getStats(),checkAssetsMs:game.feiyuSkins.getCheckAssetsMs?.(),targets:{generals:m.targetGenerals,images:m.targetImages}};");
       assert(initial.state.default === 'whale_cos', 'Clean profile prefers whale COS');
-      assert(initial.stats.total === 76 && initial.stats.generals === 66, 'Production catalog contains 66 generals and 76 exact forms');
+      assert(initial.stats.generals >= 66 && initial.stats.total >= 76 && initial.stats.generals === initial.targets.generals && initial.stats.total === initial.targets.images, 'Production catalog matches full manifest counts');
+      const upperCheck = await evaluate("const {game}=await import('/noname.js');const r=game.feiyuSkins.resolve('eu_Macrinus');return !!r && r.generalId==='eu_Macrinus';");
+      assert(upperCheck, 'Uppercase character ID eu_Macrinus resolves cleanly');
       const menu = Menu.getApplicationMenu().items.find(x => x.label === '武将工坊').submenu.items.find(x => x.label === '鲸鱼娘 COS 换肤');
       assert(!!menu, 'Actual desktop menu exposes the wardrobe');
       const menuStarted = Date.now();
       menu.click(); await until(() => evaluate("return !!document.querySelector('.whale-wardrobe');"));
       const wardrobeMs = Date.now() - menuStarted;
       await capture('01-production-wardrobe');
-      assert(await evaluate("return document.querySelector('.whale-count').textContent.includes('76');"), 'Production page reports actual readiness, including pending art');
+      assert(await evaluate("return document.querySelector('.whale-count').textContent.includes(String(window.__skinProduction.targetImages));"), 'Production page reports actual readiness, including pending art');
+      const filterCheck = await evaluate("const ps=document.querySelector('[data-action=\"whale-pack-filter\"]');const ss=document.querySelector('[data-action=\"whale-status-filter\"]');if(!ps||!ss)return false;ps.value='offline';ps.dispatchEvent(new Event('change'));const hasMac=[...document.querySelectorAll('.whale-general')].length>0;ss.value='ready';ss.dispatchEvent(new Event('change'));ps.value='all';ps.dispatchEvent(new Event('change'));const hasReady=[...document.querySelectorAll('.whale-general')].length>0;ss.value='all';ss.dispatchEvent(new Event('change'));return hasMac && hasReady;");
+      assert(filterCheck, 'Wardrobe pack filter and status filter work cleanly');
       await click('[data-action="whale-all-original"]');
       assert((await state()).default === 'original', 'Native button applies all original');
       await click('[data-action="whale-choice-whale_cos"]');
@@ -60,11 +64,14 @@ exports.attach = async (win, output, profileRoot) => {
       await click('[data-action="whale-form-dc_sb_zhugeliang_shadow"]'); await capture('02-shadow-original-fallback');
       await click('[data-action="whale-close"]');
 
-      // Test renderer behavior with original-art fixtures in a temporary directory, never in production manifest.
+      // Test renderer behavior with original-art PNG + WebP fixtures in a temporary directory, never in production manifest.
       await fs.mkdir(fixtureDir, { recursive: true });
       await fs.copyFile(path.join(appRoot, 'image/character/dc_sb_zhouyu.jpg'), path.join(fixtureDir, 'front.png'));
       await fs.copyFile(path.join(appRoot, 'image/character/dc_sb_zhouyu_shadow.jpg'), path.join(fixtureDir, 'shadow.png'));
-      await evaluate("const {game}=await import('/noname.js');const manifest=game.feiyuSkins.getManifest();const g=manifest.generals.find(g=>g.id==='dc_sb_zhouyu');g.forms.forEach((f,i)=>{f.status='approved';f.file='skin/__verification__/'+(i?'shadow':'front')+'.png';});window.__skinFixture=manifest;await game.feiyuSkins.reloadManifest(manifest);");
+      await fs.copyFile(path.join(appRoot, 'extension/百战成名/ui/bg_setup.webp'), path.join(fixtureDir, 'caocao.webp'));
+      await evaluate("const {game}=await import('/noname.js');const manifest=game.feiyuSkins.getManifest();const g=manifest.generals.find(g=>g.id==='dc_sb_zhouyu');g.forms.forEach((f,i)=>{f.status='approved';f.file='skin/__verification__/'+(i?'shadow':'front')+'.png';});const cc=manifest.generals.find(g=>g.id==='caocao');if(cc){cc.forms[0].status='approved';cc.forms[0].file='skin/__verification__/caocao.webp';}window.__skinFixture=manifest;await game.feiyuSkins.reloadManifest(manifest);");
+      const webpOk = await evaluate("const {game,ui}=await import('/noname.js');const r=game.feiyuSkins.resolve('caocao');const img=document.createElement('img');ui.window.appendChild(img);game.feiyuSkins.bindImage(img,'caocao');await img.decode();const ok=r.mode==='whale_cos'&&r.src.endsWith('.webp')&&img.naturalWidth>0;img.remove();return ok;");
+      assert(webpOk, 'WebP skin fixture decodes and renders via bindImage');
       const formResults = await evaluate("const {game,ui,lib}=await import('/noname.js');const s=game.feiyuSkins;const board=ui.create.div('.whale-test-board',ui.window);window.__skinBoard=board;const p=ui.create.player(board).init('dc_sb_zhouyu','dingshangwan');window.__skinPlayer=p;lib.setIntro(p);p.style.position='relative';p.style.left='0';p.style.top='0';p.style.transform='none';p.changeSkin({characterName:'dc_sb_zhouyu'},'dc_sb_zhouyu_shadow');const before={id:p.skin.name,bg:p.node.avatar.style.backgroundImage,mode:p.node.avatar.dataset.whaleMode,sex:p.sex,skills:p.getSkills()};s.setCharacter('dc_sb_zhouyu','original');const classic={id:p.skin.name,bg:p.node.avatar.style.backgroundImage};s.setCharacter('dc_sb_zhouyu_shadow','whale_cos');return {before,classic,after:{id:p.skin.name,bg:p.node.avatar.style.backgroundImage,mode:p.node.avatar.dataset.whaleMode,sex:p.sex,skills:p.getSkills()},nativeSkin:lib.config.skin.dc_sb_zhouyu_shadow};");
       assert(formResults.before.id === 'dc_sb_zhouyu_shadow' && formResults.before.mode === 'whale_cos', 'Native player.changeSkin selects the distinct shadow fixture');
       assert(formResults.classic.id === formResults.after.id && formResults.classic.bg.includes('dc_sb_zhouyu_shadow.jpg'), 'Restoring original preserves the active shadow form');
@@ -97,9 +104,9 @@ exports.attach = async (win, output, profileRoot) => {
       assert(await evaluate("return [...document.querySelectorAll('.whale-general')].every(n=>{const r=n.getBoundingClientRect(),face=n.querySelector('.character').getBoundingClientRect(),label=n.querySelector('span').getBoundingClientRect();return face.bottom<=label.top+1&&label.bottom<=r.bottom+1;});"), 'Compact portrait and label stay inside each card without overlap');
       await click('[data-action="whale-close"]');
       const metrics = await evaluate("const {game,ui}=await import('/noname.js');const s=game.feiyuSkins;const samples=[];for(let i=0;i<20;i++){const t=performance.now();s.setDefault(i%2?'whale_cos':'original',true);samples.push(performance.now()-t);}s.setDefault('whale_cos',true);const n=ui.create.div();let t=performance.now();for(let i=0;i<10000;i++)n.setBackground('dingshangwan','character');const redrawMs=performance.now()-t;return {switchSamplesMs:samples,redrawSamples:10000,redrawMs,memory:performance.memory?.usedJSHeapSize};");
-      const result = { passed: true, artworkComplete: initial.stats.ready === 76, productionReady: initial.stats.ready, fixtureArt: 'Existing originals copied only for renderer tests; not generated COS art', checks, startupMs, wardrobeOpenMs: wardrobeMs, metrics, processes: app.getAppMetrics(), profileRoot, errors, elapsedMs: Date.now() - started };
+      const result = { passed: true, artworkComplete: initial.stats.ready === initial.targets.images, productionReady: initial.stats.ready, totalGenerals: initial.stats.generals, totalForms: initial.stats.total, checkAssetsMs: initial.checkAssetsMs, fixtureArt: 'Existing originals copied only for renderer tests; not generated COS art', checks, startupMs, wardrobeOpenMs: wardrobeMs, metrics, processes: app.getAppMetrics(), profileRoot, errors, elapsedMs: Date.now() - started };
       await fs.writeFile(path.join(output, 'result.json'), JSON.stringify(result, null, 2));
-      console.log('FEIYU_SKINS ' + JSON.stringify({ passed: true, checks: checks.length, productionReady: initial.stats.ready, metrics }));
+      console.log('FEIYU_SKINS ' + JSON.stringify({ passed: true, checks: checks.length, productionReady: initial.stats.ready, totalForms: initial.stats.total, checkAssetsMs: initial.checkAssetsMs, metrics }));
       succeeded = true;
     } catch (error) {
       await capture('failure').catch(()=>{});
@@ -107,8 +114,8 @@ exports.attach = async (win, output, profileRoot) => {
       await fs.writeFile(path.join(output, 'result.json'), JSON.stringify({ passed:false,current,error:String(error.stack),checks,errors,pageState }, null, 2));
       console.error('FEIYU_SKINS_FAILED ' + String(error.stack));
     } finally {
-      // Exactly the two fixtures owned by this verifier. Never remove a real skin directory.
-      for (const file of ['front.png', 'shadow.png']) await fs.rm(path.join(fixtureDir, file), { force:true });
+      // Exactly the fixtures owned by this verifier. Never remove a real skin directory.
+      for (const file of ['front.png', 'shadow.png', 'caocao.webp']) await fs.rm(path.join(fixtureDir, file), { force:true });
       app.exit(succeeded ? 0 : 1);
     }
   });

@@ -2,7 +2,8 @@
 export const SETTINGS_KEY = 'feiyu_whale_skins_v1';
 export const ASSET_ROOT = 'extension/肥鱼工坊/';
 const modes = new Set(['whale_cos', 'original']);
-const validId = id => typeof id === 'string' && /^[a-z][a-z0-9_]*$/.test(id);
+const validId = id => typeof id === 'string' && /^[a-zA-Z][a-zA-Z0-9_]*$/.test(id);
+const validSkinFile = file => typeof file === 'string' && file.startsWith('skin/') && !file.includes('..') && !/[:\\]/.test(file) && /\.(png|webp)$/i.test(file);
 
 export function buildCatalog(manifest) {
   if (manifest?.version !== 1 || !Array.isArray(manifest.generals)) throw new Error('无效的皮肤清单');
@@ -12,12 +13,30 @@ export function buildCatalog(manifest) {
     generals.set(general.id, general);
     for (const form of general.forms) {
       if (!validId(form.id) || forms.has(form.id) || !form.original) throw new Error('重复或无效的形态');
-      if (form.file && (!form.file.startsWith('skin/') || form.file.includes('..') || /[:\\]/.test(form.file))) throw new Error('皮肤路径必须位于本地 skin 目录');
+      if (form.file && !validSkinFile(form.file)) throw new Error('皮肤路径必须位于本地 skin 目录且为 png/webp');
+      if (form.sharedFrom && !validId(form.sharedFrom)) throw new Error('无效的共享来源 ID');
       forms.set(form.id, { general, form });
     }
     if (!forms.has(general.id)) throw new Error('缺少武将的基础形态');
   }
   return { generals, forms };
+}
+
+export function filterGenerals(catalog, { query = '', pack = 'all', status = 'all', unavailable = new Set() } = {}) {
+  const q = String(query || '').trim().toLowerCase();
+  const result = [];
+  for (const general of catalog.generals.values()) {
+    if (pack && pack !== 'all' && general.pack !== pack) continue;
+    const allReady = general.forms.every(f => f.status === 'approved' && !!f.file && !unavailable.has(f.id));
+    if (status === 'ready' && !allReady) continue;
+    if (status === 'pending' && allReady) continue;
+    if (q) {
+      const hay = `${general.name || ''} ${general.id} ${general.packName || ''} ${general.pack || ''}`.toLowerCase();
+      if (!hay.includes(q)) continue;
+    }
+    result.push(general);
+  }
+  return result;
 }
 
 export function readSettings(value, legacy = {}) {
