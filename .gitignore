@@ -22,3 +22,8 @@ feiyu-sanguosha-noname/.cache/
 feiyu-sanguosha-noname/artifacts/
 feiyu-sanguosha-noname/export/
 *.part
+
+# Bongo Cat Feiyu (runtime binaries are distributed on Releases only)
+bongo-feiyu/.cache/
+bongo-feiyu/dist/
+bongo-feiyu/mod/fun.bongo-feiyu/runtime/

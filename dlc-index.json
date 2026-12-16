@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T17:00:37Z",
+  "generated_at": "2026-12-16T18:13:54Z",
   "items": [
     {
       "id": "fun.travel",
@@ -554,6 +554,77 @@
         "ram_gb_min": 6,
         "context_size": 8192,
         "reasoning_off": true
+      }
+    },
+    {
+      "id": "fun.bongo-feiyu",
+      "kind": "feature_mod",
+      "name": "肥鱼 Bongo Cat（功能扩展）",
+      "version": "1.0.0",
+      "summary": "内置 Bongo Cat Mver 与女仆 DeepSeek 娘（肥鱼）Q版双模式皮肤：支持键鼠追踪与纯键盘双爪拍桌、4 套表情差分（Alt+1~4）与透明桌宠置顶，支持桌宠右键与设置页一键启停切换。",
+      "released_at": "2026-12-16T18:13:54Z",
+      "files": [
+        {
+          "filename": "fun.bongo-feiyu-1.0.0.zip",
+          "size": 15974431,
+          "sha256": "dfedadec3cc15dd62b49bc74452f1fc4e70bf389512b06ea3336605f576ee9d5",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.0.0/fun.bongo-feiyu-1.0.0.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.2.0,<1.0.0",
+      "platforms": [
+        "win32"
+      ],
+      "tags": [
+        "功能扩展",
+        "小游戏与工具",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.0.0"
+      },
+      "meta": {
+        "mod_id": "fun.bongo-feiyu",
+        "capabilities": [
+          "process.spawn",
+          "filesystem.user_data",
+          "notification.present",
+          "settings.read",
+          "settings.write"
+        ]
+      }
+    },
+    {
+      "id": "bongo-feiyu-standalone",
+      "kind": "standalone_dlc",
+      "name": "肥鱼 Bongo Cat · 独立桌面版",
+      "version": "1.0.0",
+      "summary": "解压即用的女仆肥鱼桌宠，支持鲸鱼鼠标跟随、双爪拍键和四组表情，附离线预览与双模式启动脚本。",
+      "released_at": "2026-12-16T18:13:54Z",
+      "files": [
+        {
+          "filename": "BongoFeiyu-windows-x64-v1.0.0.zip",
+          "size": 15957145,
+          "sha256": "fd5533a5998e3ab83a919cfba42ea4106bddbce78782564dfbb92941bd59a812",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.0.0/BongoFeiyu-windows-x64-v1.0.0.zip"
+          ]
+        }
+      ],
+      "platforms": [
+        "win32"
+      ],
+      "tags": [
+        "小游戏与工具",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.0.0"
+      },
+      "meta": {
+        "launch_exe": "Bongo Cat Mver.exe"
       }
     }
   ]

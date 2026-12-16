@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "kind": "feature",
+  "id": "fun.bongo-feiyu",
+  "name": "Bongo Cat Feiyu",
+  "name_zh": "肥鱼 Bongo Cat",
+  "summary_zh": "内置 Bongo Cat Mver 与女仆 DeepSeek 娘（肥鱼）Q版双模式皮肤：支持键鼠追踪与纯键盘双爪拍桌、4 套表情差分（Alt+1~4）与透明桌宠置顶，支持桌宠右键与设置页一键启停切换。",
+  "version": "1.0.0",
+  "api_version": "1",
+  "core_requires": ">=0.2.0,<1.0.0",
+  "author": "dsh-pet",
+  "execution": "host-only",
+  "entrypoint": "host/__init__.py:create_host",
+  "capabilities": [
+    "process.spawn",
+    "filesystem.user_data",
+    "notification.present",
+    "settings.read",
+    "settings.write"
+  ]
+}

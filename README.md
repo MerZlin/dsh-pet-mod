@@ -10,7 +10,8 @@
 |---|---|
 | [`travel-feiyu/`](travel-feiyu/) | **旅行肥鱼 v2.1.0**（手绘小屋大厅 + 22 种透明食物素材 + 30 种奇遇明信片 + 10 位 Q 版团子 AI 娘上门做客），同时提供 **PetCore 桌宠 Mod**、**Windows 独立版 `.exe`** 与 **Web / Android `.apk`** 工程 |
 | [`feiyu-sanguosha-noname/`](feiyu-sanguosha-noname/) | **肥鱼三国杀（无名杀独立版）**：含肥鱼工坊 Q 萌群英、抚琴益州 / 海克斯抚琴益州、百战成名、孤城长夜等完整扩展源码、工具链与文档 |
-| `dlc-index.json`、`packs-index.json` | [dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop) 应用内「设置 → 资源与 DLC」读取的官方正式清单（16 项正式资源，已移除旧测试包与有问题的角色素材包） |
+| [`bongo-feiyu/`](bongo-feiyu/) | **肥鱼 Bongo Cat v1.0.0**：女仆肥鱼 Q 版键鼠与双爪皮肤、PetCore 功能扩展、Windows x64 独立版与交互预览 |
+| `dlc-index.json`、`packs-index.json` | [dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop) 应用内「设置 → 资源与 DLC」读取的官方正式清单（18 项正式资源，已移除旧测试包与有问题的角色素材包） |
 
 ---
 
@@ -22,6 +23,9 @@
   - `fun.travel-2.1.0.zip` — `dsh-pet-core` 旅行肥鱼功能扩展包
   - `TravelFeiyu-windows-x64-v2.1.0.zip` — Windows 独立桌面版（解压运行 `TravelFeiyu.exe`，也可在桌宠「资源与 DLC」一键安装启动）
   - `TravelFeiyu-android-v2.1.0.apk` — Android 手机独立版（Web + Capacitor 封装，触屏可滑动连收三叶草）
+- **[`bongo-feiyu-v1.0.0`](https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.0.0)**
+  - `fun.bongo-feiyu-1.0.0.zip` — PetCore 功能扩展，支持右键和设置页一键启停、切换模式
+  - `BongoFeiyu-windows-x64-v1.0.0.zip` — Windows x64 独立版，含双模式启动脚本与离线预览
 - **`official-mods-v1`**：
   - 全量 12 个官方功能扩展正式包：`ai.agent`、`ai.chat`、`fun.divination`、`fun.festival`、`im.qq`、`media.music`、`reminder.todo`、`tool.ai-browser`、`tool.file-reader`、`tool.ocr`、`tool.weather`、`voice.chime`
 - **`packs-v1`（官方清单索引入口）**：
