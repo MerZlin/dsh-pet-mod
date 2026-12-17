@@ -111,7 +111,7 @@ class BongoFeiyuRuntime:
                     return False
             if launch or restart:
                 # The upstream manifest requests elevation. This copy only needs user rights.
-                env = dict(os.environ, __COMPAT_LAYER="RunAsInvoker")
+                env = dict(os.environ, __COMPAT_LAYER="RunAsInvoker", FEIYU_DLC="1")
                 self.process = subprocess.Popen([str(exe)], cwd=self.runtime_dir, env=env)
         except (OSError, KeyError, ValueError, TypeError) as exc:
             if getattr(exc, "winerror", None) == 4551:

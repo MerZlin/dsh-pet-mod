@@ -162,10 +162,28 @@ static void checkMotion(const Json::Value& cfg) {
     }
 }
 
+static void checkScaleInput(){
+    assert(MIN_SCALE==50 && MAX_SCALE==200);
+    assert(parseScalePercent(L"125")==125);
+    assert(parseScalePercent(L" 75% ")==75);
+    assert(parseScalePercent(L"200")==200);
+    assert(parseScalePercent(L"49")==49);
+    assert(parseScalePercent(L"0")==0);
+    assert(parseScalePercent(L"abc")==-1);
+    assert(parseScalePercent(L"12a")==-1);
+    assert(parseScalePercent(L"")==-1);
+    assert(parseScalePercent(L"12345")==-1);
+    assert(validScale(50) && validScale(200) && !validScale(49) && !validScale(201));
+    assert(hotkeyText(MOD_CONTROL|MOD_ALT,'H')==L"Ctrl+Alt+H");
+    assert(hotkeyText(MOD_CONTROL|MOD_SHIFT|MOD_WIN,'K')==L"Ctrl+Shift+Win+K");
+    assert(hotkeyText(0,0)==L"未设置");
+}
+
 int main(int argc, char** argv){
     checkInputStats();
     checkScaling();
     checkStatsOverlay();
+    checkScaleInput();
     std::vector<uint32_t> pixels(W*H);
     std::ofstream frames("samples.bgra",std::ios::binary);
     for(int mode:{1,2}){

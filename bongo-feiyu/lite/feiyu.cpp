@@ -2,12 +2,15 @@
 #define NOMINMAX
 #include <windows.h>
 #include <windowsx.h>
+#include <commctrl.h>
 #include <shellapi.h>
 #include <json/json.h>
 #include <algorithm>
 #include <array>
 #include <cmath>
 #include <cstdint>
+#include <cstdio>
+#include <cwchar>
 #include <fstream>
 #include <map>
 #include <stdexcept>
@@ -524,13 +527,126 @@ struct Surface {
     ~Surface(){reset(0,0);}
 };
 
-constexpr int scaleOptions[]={75,100,125,150,200};
+constexpr int MIN_SCALE=50, MAX_SCALE=200;
 bool validScale(int value){
-    return std::find(std::begin(scaleOptions),std::end(scaleOptions),value)!=std::end(scaleOptions);
+    return value>=MIN_SCALE && value<=MAX_SCALE;
 }
-constexpr int ID_MODE_STANDARD=201, ID_MODE_KEYBOARD=202, ID_SCALE=203;
+int parseScalePercent(const std::wstring& text){
+    size_t i=0,j=text.size();
+    auto space=[](wchar_t c){return c==L' ' || c==L'\t' || c==L'\r' || c==L'\n';};
+    while(i<j && space(text[i])) ++i;
+    while(j>i && space(text[j-1])) --j;
+    if(j>i && text[j-1]==L'%') --j;
+    while(j>i && space(text[j-1])) --j;
+    if(i>=j || j-i>4) return -1;
+    int value=0;
+    for(size_t k=i;k<j;++k){
+        if(text[k]<L'0' || text[k]>L'9') return -1;
+        value=value*10+int(text[k]-L'0');
+    }
+    return value;
+}
+constexpr int ID_MODE_STANDARD=201, ID_MODE_KEYBOARD=202, ID_SCALE_SLIDER=203;
 constexpr int ID_STATS_SHOW=204, ID_STATS_RESET=205, ID_STATS_COUNT=206, ID_CLOSE=207;
+constexpr int ID_SCALE_EDIT=208, ID_SCALE_UNIT=209, ID_AUTOSTART=210;
+constexpr int ID_HOTKEY_BTN=211, ID_DAILY_LIST=212;
+constexpr int HOTKEY_ID_HIDE=1;
+#ifndef MOD_NOREPEAT
+#define MOD_NOREPEAT 0x4000
+#endif
+const wchar_t* RUN_KEY=L"Software\\Microsoft\\Windows\\CurrentVersion\\Run";
+const wchar_t* RUN_VALUE=L"FeiyuBongoCatMver";
+bool isDlcMode=false;
 HBRUSH settingsBrush=nullptr;
+
+std::string todayKey(){
+    SYSTEMTIME st{};
+    GetLocalTime(&st);
+    char buffer[16]{};
+    std::snprintf(buffer,sizeof(buffer),"%04u-%02u-%02u",
+        unsigned(st.wYear),unsigned(st.wMonth),unsigned(st.wDay));
+    return buffer;
+}
+std::wstring widenAscii(const std::string& text){
+    return std::wstring(text.begin(),text.end());
+}
+std::wstring keyName(int vk){
+    if((vk>='A' && vk<='Z') || (vk>='0' && vk<='9')) return std::wstring(1,wchar_t(vk));
+    if(vk>=VK_F1 && vk<=VK_F24) return L"F"+std::to_wstring(vk-VK_F1+1);
+    switch(vk){
+        case VK_SPACE: return L"Space";
+        case VK_TAB: return L"Tab";
+        case VK_RETURN: return L"Enter";
+        case VK_ESCAPE: return L"Esc";
+        case VK_BACK: return L"Backspace";
+        case VK_DELETE: return L"Delete";
+        case VK_INSERT: return L"Insert";
+        case VK_HOME: return L"Home";
+        case VK_END: return L"End";
+        case VK_PRIOR: return L"PageUp";
+        case VK_NEXT: return L"PageDown";
+        case VK_LEFT: return L"Left";
+        case VK_RIGHT: return L"Right";
+        case VK_UP: return L"Up";
+        case VK_DOWN: return L"Down";
+    }
+    UINT scan=MapVirtualKeyW(UINT(vk),MAPVK_VK_TO_VSC);
+    wchar_t buffer[64]{};
+    if(scan && GetKeyNameTextW(LONG(scan)<<16,buffer,64)) return buffer;
+    return L"VK"+std::to_wstring(vk);
+}
+std::wstring hotkeyText(int mods,int vk){
+    if(!vk) return L"未设置";
+    std::wstring out;
+    auto add=[&](const wchar_t* name){
+        if(!out.empty()) out+=L"+";
+        out+=name;
+    };
+    if(mods&MOD_CONTROL) add(L"Ctrl");
+    if(mods&MOD_ALT) add(L"Alt");
+    if(mods&MOD_SHIFT) add(L"Shift");
+    if(mods&MOD_WIN) add(L"Win");
+    std::wstring key=keyName(vk);
+    add(key.c_str());
+    return out;
+}
+std::wstring quotedExePath(){
+    wchar_t path[32768]{};
+    DWORD length=GetModuleFileNameW(nullptr,path,32768);
+    if(!length) return L"";
+    return L"\""+std::wstring(path,length)+L"\"";
+}
+bool autostartEnabled(){
+    HKEY key=nullptr;
+    if(RegOpenKeyExW(HKEY_CURRENT_USER,RUN_KEY,0,KEY_QUERY_VALUE,&key)!=ERROR_SUCCESS) return false;
+    wchar_t buffer[32768]{};
+    DWORD size=sizeof(buffer);
+    DWORD type=0;
+    LONG result=RegQueryValueExW(key,RUN_VALUE,nullptr,&type,
+        reinterpret_cast<LPBYTE>(buffer),&size);
+    RegCloseKey(key);
+    if(result!=ERROR_SUCCESS || (type!=REG_SZ && type!=REG_EXPAND_SZ)) return false;
+    return _wcsicmp(buffer,quotedExePath().c_str())==0;
+}
+bool setAutostartEnabled(bool enabled){
+    HKEY key=nullptr;
+    if(RegCreateKeyExW(HKEY_CURRENT_USER,RUN_KEY,0,nullptr,0,KEY_SET_VALUE,nullptr,&key,nullptr)
+       !=ERROR_SUCCESS) return false;
+    LONG result;
+    if(enabled){
+        std::wstring command=quotedExePath();
+        result=RegSetValueExW(key,RUN_VALUE,0,REG_SZ,
+            reinterpret_cast<const BYTE*>(command.c_str()),
+            DWORD((command.size()+1)*sizeof(wchar_t)));
+    }else{
+        result=RegDeleteValueW(key,RUN_VALUE);
+        if(result==ERROR_FILE_NOT_FOUND) result=ERROR_SUCCESS;
+    }
+    RegCloseKey(key);
+    return result==ERROR_SUCCESS;
+}
+LRESULT CALLBACK hotkeyButtonProc(HWND h,UINT msg,WPARAM wp,LPARAM lp,
+                                   UINT_PTR id,DWORD_PTR ref);
 
 struct App {
     Model model;
@@ -549,6 +665,12 @@ struct App {
     bool uiDirty=false;
     uint64_t lastSave=0;
     bool statsArmed=false;
+    bool syncingScale=false;
+    bool capturingHotkey=false;
+    bool hotkeyRegistered=false;
+    int hideHotkeyMods=MOD_CONTROL|MOD_ALT;
+    int hideHotkeyVk='H';
+    std::map<std::string,std::pair<uint64_t,uint64_t>> daily;
     Keys statsPrevious{};
     const uint64_t started=GetTickCount64();
 
@@ -586,6 +708,25 @@ struct App {
                 keyCount=cfg["keys"].asUInt64();
             if(cfg.isMember("clicks") && cfg["clicks"].isUInt64())
                 clickCount=cfg["clicks"].asUInt64();
+            if(cfg.isMember("daily") && cfg["daily"].isObject()){
+                const auto& rows=cfg["daily"];
+                for(const auto& date:rows.getMemberNames()){
+                    const auto& row=rows[date];
+                    if(row.isArray() && row.size()>=2 &&
+                       row[0].isUInt64() && row[1].isUInt64())
+                        daily[date]={row[0].asUInt64(),row[1].asUInt64()};
+                }
+            }
+            if(cfg.isMember("hideHotkey") && cfg["hideHotkey"].isObject()){
+                const auto& hotkey=cfg["hideHotkey"];
+                if(hotkey["vk"].isInt() && hotkey["mods"].isInt()){
+                    int vk=hotkey["vk"].asInt();
+                    if(vk>=0 && vk<=254){
+                        hideHotkeyVk=vk;
+                        hideHotkeyMods=hotkey["mods"].asInt()&(MOD_ALT|MOD_CONTROL|MOD_SHIFT|MOD_WIN);
+                    }
+                }
+            }
         }
     }
     void saveUi(){
@@ -594,7 +735,19 @@ struct App {
             f << "{\n  \"scale\": " << scalePercent
               << ",\n  \"showStats\": " << (showStats?"true":"false")
               << ",\n  \"keys\": " << keyCount
-              << ",\n  \"clicks\": " << clickCount << "\n}\n";
+              << ",\n  \"clicks\": " << clickCount
+              << ",\n  \"hideHotkey\": {\"mods\": " << hideHotkeyMods
+              << ", \"vk\": " << hideHotkeyVk << "}"
+              << ",\n  \"daily\": {";
+            bool first=true;
+            for(const auto& entry:daily){
+                if(!first) f << ",";
+                first=false;
+                f << "\n    \"" << entry.first << "\": ["
+                  << entry.second.first << ", " << entry.second.second << "]";
+            }
+            if(!daily.empty()) f << "\n  ";
+            f << "}\n}\n";
         }
         uiDirty=false;
         lastSave=GetTickCount64();
@@ -611,6 +764,87 @@ struct App {
             if(label) SetWindowTextW(label,settingsCountText().c_str());
         }
     }
+    void updateDailyList(){
+        if(!settings || !IsWindow(settings)) return;
+        HWND list=GetDlgItem(settings,ID_DAILY_LIST);
+        if(!list) return;
+        SendMessageW(list,LB_RESETCONTENT,0,0);
+        if(daily.empty()){
+            SendMessageW(list,LB_ADDSTRING,0,reinterpret_cast<LPARAM>(L"暂无记录"));
+            return;
+        }
+        for(auto it=daily.rbegin();it!=daily.rend();++it){
+            std::wstring line=widenAscii(it->first)+L"      键盘 "
+                +std::to_wstring(it->second.first)+L"   鼠标 "
+                +std::to_wstring(it->second.second);
+            SendMessageW(list,LB_ADDSTRING,0,reinterpret_cast<LPARAM>(line.c_str()));
+        }
+    }
+    void updateHotkeyButton(){
+        if(!settings || !IsWindow(settings)) return;
+        HWND button=GetDlgItem(settings,ID_HOTKEY_BTN);
+        if(!button) return;
+        std::wstring label=capturingHotkey?L"请按下组合键...":hotkeyText(hideHotkeyMods,hideHotkeyVk);
+        SetWindowTextW(button,label.c_str());
+    }
+    void unregisterHideHotkey(){
+        if(hotkeyRegistered && hwnd) UnregisterHotKey(hwnd,HOTKEY_ID_HIDE);
+        hotkeyRegistered=false;
+    }
+    void registerHideHotkey(){
+        unregisterHideHotkey();
+        if(hwnd && hideHotkeyVk &&
+           RegisterHotKey(hwnd,HOTKEY_ID_HIDE,hideHotkeyMods|MOD_NOREPEAT,hideHotkeyVk))
+            hotkeyRegistered=true;
+    }
+    bool setHideHotkey(int mods,int vk){
+        int oldMods=hideHotkeyMods,oldVk=hideHotkeyVk;
+        bool wasRegistered=hotkeyRegistered;
+        unregisterHideHotkey();
+        if(vk && !RegisterHotKey(hwnd,HOTKEY_ID_HIDE,mods|MOD_NOREPEAT,vk)){
+            if(oldVk && wasRegistered &&
+               RegisterHotKey(hwnd,HOTKEY_ID_HIDE,oldMods|MOD_NOREPEAT,oldVk))
+                hotkeyRegistered=true;
+            MessageBoxW(settings?settings:hwnd,L"该快捷键已被其他程序占用，请换一个组合。",
+                L"肥鱼设置",MB_ICONWARNING);
+            return false;
+        }
+        if(vk) hotkeyRegistered=true;
+        hideHotkeyMods=mods;
+        hideHotkeyVk=vk;
+        uiDirty=true;
+        saveUi();
+        updateHotkeyButton();
+        return true;
+    }
+    void beginHotkeyCapture(){
+        capturingHotkey=true;
+        updateHotkeyButton();
+        if(settings && IsWindow(settings)){
+            HWND button=GetDlgItem(settings,ID_HOTKEY_BTN);
+            if(button) SetFocus(button);
+        }
+    }
+    void endHotkeyCapture(){
+        capturingHotkey=false;
+        updateHotkeyButton();
+    }
+    void toggleStatsByHotkey(){
+        showStats=!showStats;
+        uiDirty=true;
+        saveUi();
+        if(settings && IsWindow(settings))
+            CheckDlgButton(settings,ID_STATS_SHOW,showStats?BST_CHECKED:BST_UNCHECKED);
+        refresh(true);
+    }
+    void setAutostart(bool enabled){
+        if(isDlcMode) return;
+        if(!setAutostartEnabled(enabled))
+            MessageBoxW(settings?settings:hwnd,L"无法修改开机自启设置，请检查当前用户权限。",
+                L"肥鱼设置",MB_ICONERROR);
+        if(settings && IsWindow(settings))
+            CheckDlgButton(settings,ID_AUTOSTART,autostartEnabled()?BST_CHECKED:BST_UNCHECKED);
+    }
     bool pollStats(){
         Keys down{};
         for(int vk=1;vk<=254;++vk) down[vk]=(GetAsyncKeyState(vk)&0x8000)!=0;
@@ -619,10 +853,16 @@ struct App {
             statsArmed=true;
             return false;
         }
+        uint64_t beforeKeys=keyCount,beforeClicks=clickCount;
         bool changed=countInputEdges(down,statsPrevious,keyCount,clickCount);
         if(changed){
+            auto& record=daily[todayKey()];
+            record.first+=keyCount-beforeKeys;
+            record.second+=clickCount-beforeClicks;
+            while(daily.size()>180) daily.erase(daily.begin());
             uiDirty=true;
             updateSettingsCounts();
+            updateDailyList();
         }
         uint64_t now=GetTickCount64();
         if(uiDirty && now-lastSave>=5000) saveUi();
@@ -679,14 +919,54 @@ struct App {
         if(scalePercent==100) scaledSurface.reset(0,0);
         else scaledSurface.reset(winW(),winH());
     }
-    void setScaleIndex(int index){
-        if(index<0 || index>=int(std::size(scaleOptions))) return;
-        int value=scaleOptions[index];
-        if(value==scalePercent) return;
-        resizeToScale(value);
-        uiDirty=true;
-        saveUi();
-        refresh(true);
+    void setScalePercent(int value,bool fromEdit){
+        value=std::clamp(value,MIN_SCALE,MAX_SCALE);
+        if(value!=scalePercent){
+            resizeToScale(value);
+            uiDirty=true;
+            saveUi();
+            refresh(true);
+        }
+        if(settings && IsWindow(settings)){
+            syncingScale=true;
+            HWND slider=GetDlgItem(settings,ID_SCALE_SLIDER);
+            if(slider) SendMessageW(slider,TBM_SETPOS,TRUE,value);
+            if(!fromEdit){
+                HWND edit=GetDlgItem(settings,ID_SCALE_EDIT);
+                if(edit) SetWindowTextW(edit,std::to_wstring(value).c_str());
+            }
+            syncingScale=false;
+        }
+    }
+    void onSliderScroll(){
+        if(syncingScale || !settings) return;
+        HWND slider=GetDlgItem(settings,ID_SCALE_SLIDER);
+        if(!slider) return;
+        int value=int(SendMessageW(slider,TBM_GETPOS,0,0));
+        setScalePercent(value,false);
+    }
+    void onScaleEditChanged(){
+        if(syncingScale || !settings) return;
+        HWND edit=GetDlgItem(settings,ID_SCALE_EDIT);
+        if(!edit) return;
+        wchar_t buffer[32]{};
+        GetWindowTextW(edit,buffer,32);
+        int value=parseScalePercent(buffer);
+        if(value>=MIN_SCALE && value<=MAX_SCALE) setScalePercent(value,true);
+    }
+    void onScaleEditCommit(){
+        if(syncingScale || !settings) return;
+        HWND edit=GetDlgItem(settings,ID_SCALE_EDIT);
+        if(!edit) return;
+        wchar_t buffer[32]{};
+        GetWindowTextW(edit,buffer,32);
+        int value=parseScalePercent(buffer);
+        if(value<0) value=scalePercent;
+        value=std::clamp(value,MIN_SCALE,MAX_SCALE);
+        setScalePercent(value,true);
+        syncingScale=true;
+        SetWindowTextW(edit,std::to_wstring(scalePercent).c_str());
+        syncingScale=false;
     }
     void setShowStats(bool enabled){
         if(showStats==enabled) return;
@@ -697,9 +977,11 @@ struct App {
     }
     void resetStats(){
         keyCount=0; clickCount=0;
+        daily.clear();
         uiDirty=true;
         saveUi();
         updateSettingsCounts();
+        updateDailyList();
         refresh(true);
     }
     void switchMode(int mode){
@@ -720,7 +1002,7 @@ struct App {
             return;
         }
         RECT area{}; SystemParametersInfoW(SPI_GETWORKAREA,0,&area,0);
-        int clientW=340,clientH=232;
+        int clientW=380,clientH=430;
         DWORD style=WS_OVERLAPPED|WS_CAPTION|WS_SYSMENU;
         RECT bounds{0,0,clientW,clientH};
         AdjustWindowRectEx(&bounds,style,FALSE,0);
@@ -739,23 +1021,47 @@ struct App {
             if(control && uiFont) SendMessageW(control,WM_SETFONT,reinterpret_cast<WPARAM>(uiFont),TRUE);
             return control;
         };
-        add(L"STATIC",L"显示模式",0,0,18,16,120,20);
-        add(L"BUTTON",L"键鼠模式",BS_AUTORADIOBUTTON|WS_GROUP,ID_MODE_STANDARD,34,40,100,22);
-        add(L"BUTTON",L"双手键盘",BS_AUTORADIOBUTTON,ID_MODE_KEYBOARD,150,40,110,22);
+        add(L"STATIC",L"显示模式",0,0,18,14,120,20);
+        add(L"BUTTON",L"键鼠模式",BS_AUTORADIOBUTTON|WS_GROUP,ID_MODE_STANDARD,34,36,100,22);
+        add(L"BUTTON",L"双手键盘",BS_AUTORADIOBUTTON,ID_MODE_KEYBOARD,150,36,110,22);
         CheckRadioButton(settings,ID_MODE_STANDARD,ID_MODE_KEYBOARD,
             model.standard?ID_MODE_STANDARD:ID_MODE_KEYBOARD);
-        add(L"STATIC",L"窗口大小",0,0,18,78,80,20);
-        HWND combo=add(L"COMBOBOX",L"",CBS_DROPDOWNLIST|WS_VSCROLL,ID_SCALE,96,74,120,200);
-        for(int i=0;i<int(std::size(scaleOptions));++i){
-            std::wstring label=std::to_wstring(scaleOptions[i])+L"%";
-            SendMessageW(combo,CB_ADDSTRING,0,reinterpret_cast<LPARAM>(label.c_str()));
-            if(scaleOptions[i]==scalePercent) SendMessageW(combo,CB_SETCURSEL,i,0);
-        }
-        add(L"BUTTON",L"显示键盘 / 鼠标点击统计",BS_AUTOCHECKBOX|WS_GROUP,ID_STATS_SHOW,18,112,260,22);
+        add(L"STATIC",L"窗口大小",0,0,18,70,80,20);
+        HWND slider=add(L"msctls_trackbar32",L"",TBS_HORZ|TBS_AUTOTICKS|WS_TABSTOP,
+            ID_SCALE_SLIDER,18,88,200,30);
+        SendMessageW(slider,TBM_SETRANGE,TRUE,MAKELONG(MIN_SCALE,MAX_SCALE));
+        SendMessageW(slider,TBM_SETTICFREQ,25,0);
+        SendMessageW(slider,TBM_SETLINESIZE,0,5);
+        SendMessageW(slider,TBM_SETPAGESIZE,0,25);
+        SendMessageW(slider,TBM_SETPOS,TRUE,scalePercent);
+        std::wstring initialScale=std::to_wstring(scalePercent);
+        add(L"EDIT",initialScale.c_str(),ES_NUMBER|ES_AUTOHSCROLL|ES_CENTER|WS_BORDER,
+            ID_SCALE_EDIT,238,92,46,24);
+        add(L"STATIC",L"%",0,ID_SCALE_UNIT,288,95,18,20);
+        add(L"STATIC",L"50%",0,0,18,118,40,16);
+        add(L"STATIC",L"200%",0,0,178,118,46,16);
+        add(L"BUTTON",L"显示键盘 / 鼠标点击统计",BS_AUTOCHECKBOX|WS_GROUP,ID_STATS_SHOW,18,136,300,22);
         CheckDlgButton(settings,ID_STATS_SHOW,showStats?BST_CHECKED:BST_UNCHECKED);
-        add(L"BUTTON",L"统计清零",BS_PUSHBUTTON,ID_STATS_RESET,18,146,90,28);
-        add(L"STATIC",L"",0,ID_STATS_COUNT,120,152,210,20);
-        add(L"BUTTON",L"关闭",BS_DEFPUSHBUTTON,ID_CLOSE,244,190,78,28);
+        add(L"STATIC",L"隐藏/显示统计快捷键",0,0,18,168,155,20);
+        std::wstring hotkeyLabel=hotkeyText(hideHotkeyMods,hideHotkeyVk);
+        HWND hotkeyButton=add(L"BUTTON",hotkeyLabel.c_str(),BS_PUSHBUTTON|WS_TABSTOP,
+            ID_HOTKEY_BTN,176,162,180,28);
+        SetWindowSubclass(hotkeyButton,hotkeyButtonProc,1,reinterpret_cast<DWORD_PTR>(this));
+        add(L"STATIC",L"点击后按新组合键，Backspace 清除，Esc 取消",0,0,18,194,340,18);
+        if(!isDlcMode){
+            add(L"BUTTON",L"开机自启（随 Windows 启动）",BS_AUTOCHECKBOX,ID_AUTOSTART,18,220,300,22);
+            CheckDlgButton(settings,ID_AUTOSTART,autostartEnabled()?BST_CHECKED:BST_UNCHECKED);
+        }else{
+            add(L"STATIC",L"开机自启由 PetCore 宿主管理",0,0,18,220,300,20);
+        }
+        add(L"STATIC",L"每日按键与鼠标点击记录",0,0,18,250,240,20);
+        add(L"LISTBOX",L"",WS_BORDER|WS_VSCROLL|LBS_NOINTEGRALHEIGHT,
+            ID_DAILY_LIST,18,270,344,104);
+        add(L"BUTTON",L"统计清零",BS_PUSHBUTTON,ID_STATS_RESET,18,386,90,28);
+        add(L"STATIC",L"",0,ID_STATS_COUNT,120,392,150,20);
+        add(L"BUTTON",L"关闭",BS_DEFPUSHBUTTON,ID_CLOSE,284,386,78,28);
+        updateSettingsCounts();
+        updateDailyList();
         updateSettingsCounts();
         ShowWindow(settings,SW_SHOWNORMAL);
         SetForegroundWindow(settings);
@@ -804,16 +1110,30 @@ LRESULT CALLBACK settingsProc(HWND h,UINT msg,WPARAM wp,LPARAM lp){
                 int id=LOWORD(wp), code=HIWORD(wp);
                 if(id==ID_MODE_STANDARD && code==BN_CLICKED) app->switchMode(1);
                 else if(id==ID_MODE_KEYBOARD && code==BN_CLICKED) app->switchMode(2);
-                else if(id==ID_SCALE && code==CBN_SELCHANGE){
-                    int index=int(SendMessageW(GetDlgItem(h,ID_SCALE),CB_GETCURSEL,0,0));
-                    app->setScaleIndex(index);
+                else if(id==ID_SCALE_EDIT && code==EN_CHANGE){
+                    app->onScaleEditChanged();
+                }else if(id==ID_SCALE_EDIT && code==EN_KILLFOCUS){
+                    app->onScaleEditCommit();
+                }else if(id==ID_SCALE_EDIT && code==EN_SETFOCUS){
+                    HWND edit=GetDlgItem(h,ID_SCALE_EDIT);
+                    if(edit) SendMessageW(edit,EM_SETSEL,0,-1);
                 }else if(id==ID_STATS_SHOW && code==BN_CLICKED){
                     app->setShowStats(IsDlgButtonChecked(h,ID_STATS_SHOW)==BST_CHECKED);
                 }else if(id==ID_STATS_RESET && code==BN_CLICKED){
                     app->resetStats();
+                }else if(id==ID_AUTOSTART && code==BN_CLICKED){
+                    app->setAutostart(IsDlgButtonChecked(h,ID_AUTOSTART)==BST_CHECKED);
+                }else if(id==ID_HOTKEY_BTN && code==BN_CLICKED){
+                    app->beginHotkeyCapture();
                 }else if(id==ID_CLOSE && code==BN_CLICKED){
                     DestroyWindow(h);
                 }
+            }
+            return 0;
+        case WM_HSCROLL:
+            if(app && lp){
+                HWND control=reinterpret_cast<HWND>(lp);
+                if(GetDlgCtrlID(control)==ID_SCALE_SLIDER) app->onSliderScroll();
             }
             return 0;
         case WM_CTLCOLORSTATIC:
@@ -831,11 +1151,51 @@ LRESULT CALLBACK settingsProc(HWND h,UINT msg,WPARAM wp,LPARAM lp){
     }
     return DefWindowProcW(h,msg,wp,lp);
 }
+LRESULT CALLBACK hotkeyButtonProc(HWND h,UINT msg,WPARAM wp,LPARAM lp,
+                                   UINT_PTR id,DWORD_PTR ref){
+    auto app=reinterpret_cast<App*>(ref);
+    if(msg==WM_NCDESTROY){
+        RemoveWindowSubclass(h,hotkeyButtonProc,id);
+        return DefSubclassProc(h,msg,wp,lp);
+    }
+    if(app && app->capturingHotkey){
+        if(msg==WM_KEYDOWN || msg==WM_SYSKEYDOWN){
+            int vk=int(wp);
+            if(vk==VK_ESCAPE){app->endHotkeyCapture();return 0;}
+            if(vk==VK_BACK || vk==VK_DELETE){
+                if(app->setHideHotkey(0,0)) app->endHotkeyCapture();
+                return 0;
+            }
+            if(vk==VK_CONTROL || vk==VK_MENU || vk==VK_SHIFT ||
+               vk==VK_LCONTROL || vk==VK_RCONTROL || vk==VK_LMENU ||
+               vk==VK_RMENU || vk==VK_LSHIFT || vk==VK_RSHIFT ||
+               vk==VK_LWIN || vk==VK_RWIN || vk==VK_CAPITAL)
+                return 0;
+            int mods=0;
+            if(GetKeyState(VK_CONTROL)&0x8000) mods|=MOD_CONTROL;
+            if(GetKeyState(VK_MENU)&0x8000) mods|=MOD_ALT;
+            if(GetKeyState(VK_SHIFT)&0x8000) mods|=MOD_SHIFT;
+            if((GetKeyState(VK_LWIN)&0x8000) || (GetKeyState(VK_RWIN)&0x8000)) mods|=MOD_WIN;
+            if(mods==0 && !(vk>=VK_F1 && vk<=VK_F24)){
+                SetWindowTextW(h,L"需按住 Ctrl/Alt/Shift");
+                return 0;
+            }
+            app->setHideHotkey(mods,vk);
+            app->endHotkeyCapture();
+            return 0;
+        }
+        if(msg==WM_KEYUP || msg==WM_SYSKEYUP || msg==WM_CHAR) return 0;
+    }
+    return DefSubclassProc(h,msg,wp,lp);
+}
 LRESULT CALLBACK proc(HWND h,UINT msg,WPARAM wp,LPARAM lp){
     auto app=reinterpret_cast<App*>(GetWindowLongPtrW(h,GWLP_USERDATA));
     if(!app) return DefWindowProcW(h,msg,wp,lp);
     switch(msg){
         case WM_TIMER: app->refresh();return 0;
+        case WM_HOTKEY:
+            if(wp==HOTKEY_ID_HIDE) app->toggleStatsByHotkey();
+            return 0;
         case WM_KEYDOWN:
             if(wp=='R' && (GetKeyState(VK_CONTROL)&0x8000)){
                 app->reload=true; PostMessageW(h,WM_CLOSE,0,0);
@@ -858,6 +1218,7 @@ LRESULT CALLBACK proc(HWND h,UINT msg,WPARAM wp,LPARAM lp){
         }
         case WM_DESTROY:
             KillTimer(h,1);
+            app->unregisterHideHotkey();
             if(app->settings && IsWindow(app->settings)) DestroyWindow(app->settings);
             Shell_NotifyIconW(NIM_DELETE,&app->tray);
             PostQuitMessage(0);return 0;
@@ -872,12 +1233,16 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR,int){
         GetModuleFileNameW(nullptr,path,32768);
         *wcsrchr(path,L'\\')=0;
         if(!SetCurrentDirectoryW(path)) return 1;
+        wchar_t dlc[8]{};
+        isDlcMode=GetEnvironmentVariableW(L"FEIYU_DLC",dlc,8)>0 && dlc[0]==L'1';
         WNDCLASSW wc{};
         wc.hInstance=instance; wc.lpfnWndProc=proc;
         wc.lpszClassName=L"FeiyuMver";
         wc.hIcon=LoadIconW(instance,MAKEINTRESOURCEW(1));
         wc.hCursor=LoadCursorW(nullptr,IDC_ARROW);
         if(!RegisterClassW(&wc)) return 2;
+        INITCOMMONCONTROLSEX common{sizeof(common),ICC_BAR_CLASSES};
+        InitCommonControlsEx(&common);
         settingsBrush=CreateSolidBrush(RGB(246,248,253));
         WNDCLASSW swc{};
         swc.hInstance=instance; swc.lpfnWndProc=settingsProc;
@@ -907,6 +1272,7 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR,int){
             if(!h) return 3;
             app.hwnd=h;
             SetWindowLongPtrW(h,GWLP_USERDATA,reinterpret_cast<LONG_PTR>(&app));
+            app.registerHideHotkey();
             app.tray.cbSize=sizeof(app.tray); app.tray.hWnd=h; app.tray.uID=1;
             app.tray.uFlags=NIF_MESSAGE|NIF_ICON|NIF_TIP;
             app.tray.uCallbackMessage=trayMessage; app.tray.hIcon=wc.hIcon;

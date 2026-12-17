@@ -123,6 +123,8 @@ run(
     "art.o",
     "-lgdi32",
     "-lshell32",
+    "-lcomctl32",
+    "-ladvapi32",
     "-Wl,--no-insert-timestamp",
     "-o",
     EXE,
@@ -141,6 +143,8 @@ run(
     "art.o",
     "-lgdi32",
     "-lshell32",
+    "-lcomctl32",
+    "-ladvapi32",
     "-lpsapi",
     "-o",
     "test.exe",
@@ -160,7 +164,7 @@ for i, p in enumerate(pixels):
 sheet.save(work / "preview.png")
 
 
-version = "1.4.2"
+version = "1.5.0"
 runtime = {name: path.read_bytes() for name, path in images.items()}
 runtime.update({name.name: text(name) for name in skin.glob("config*.json")})
 runtime[EXE] = (work / EXE).read_bytes()
