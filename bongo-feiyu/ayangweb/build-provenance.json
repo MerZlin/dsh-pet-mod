@@ -1,0 +1,16 @@
+{
+  "build_environment": "production",
+  "cargo_lock_sha256": "37c2765500a8adc42d01cdf0f19fb9afb0826e15343844e2870bf029573959fd",
+  "features": "production",
+  "profile": "release",
+  "rust_toolchain": {
+    "binary": "rustc",
+    "commit_date": "2026-07-14",
+    "commit_hash": "8bab26f4f68e0e26f0bb7960be334d5b520ea452",
+    "host": "x86_64-pc-windows-msvc",
+    "rustc": "1.97.1 (8bab26f4f 2026-07-14)"
+  },
+  "schema_version": 1,
+  "source_commit": "47a73ed1765b13fdd674ec356d51b5b16a6b5a5b",
+  "target": "x86_64-pc-windows-msvc"
+}

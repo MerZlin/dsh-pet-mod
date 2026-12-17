@@ -1,0 +1,11 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "feiyu.moc3",
+    "Textures": [
+      "feiyu.png",
+      "clear.png",
+      "clear2.png"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T18:42:11Z",
+  "generated_at": "2026-12-17T07:26:16Z",
   "items": [
     {
       "id": "fun.travel",
@@ -600,16 +600,16 @@
       "id": "bongo-feiyu-standalone",
       "kind": "standalone_dlc",
       "name": "肥鱼 Bongo Cat · 独立桌面版",
-      "version": "1.0.0",
-      "summary": "解压即用的女仆肥鱼桌宠，支持鲸鱼鼠标跟随、双爪拍键和四组表情，附离线预览与双模式启动脚本。",
-      "released_at": "2026-12-16T18:13:54Z",
+      "version": "1.1.0",
+      "summary": "基于 ayangweb BongoCat 2.4.1，含肥鱼键鼠与双手键盘模型。首次启动请在模型库导入「肥鱼模型」下的对应文件夹。",
+      "released_at": "2026-12-17T07:26:16Z",
       "files": [
         {
-          "filename": "BongoFeiyu-windows-x64-v1.0.0.zip",
-          "size": 15957648,
-          "sha256": "04dc1f038b4768d28bcc6574abaa429863138eff6e4fc2b4ffdd67d4529fcf2e",
+          "filename": "BongoFeiyu-windows-x64-v1.1.0.zip",
+          "size": 17900803,
+          "sha256": "cf2fff988bec955938be1c8d7ddb0c01fe89ec55caf0d633b56797ec114ad2ea",
           "urls": [
-            "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.0.0/BongoFeiyu-windows-x64-v1.0.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.1.0/BongoFeiyu-windows-x64-v1.1.0.zip"
           ]
         }
       ],
@@ -621,10 +621,10 @@
         "官方"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.0.0"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.1.0"
       },
       "meta": {
-        "launch_exe": "Bongo Cat Mver.exe"
+        "launch_exe": "bongocat-app.exe"
       }
     }
   ]

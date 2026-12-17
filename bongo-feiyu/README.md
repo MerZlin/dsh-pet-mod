@@ -1,4 +1,10 @@
-# 肥鱼 Bongo Cat · 1.0.0
+# 肥鱼 Bongo Cat
+
+## Windows 独立版 v1.1.0
+
+[下载独立版或双模型包](https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.1.0)。本版使用 ayangweb BongoCat 2.4.1，完整解压后运行 `bongocat-app.exe`，在模型库导入肥鱼文件夹。[查看图示与导入说明](ayangweb/)
+
+## Mver 与 PetCore v1.0.0
 
 女仆 DeepSeek 娘（肥鱼）坐在鲸鱼键鼠桌前。支持 Windows x64，包含 Bongo Cat Mver v0.1.6、两套键位和四组表情。程序运行时会读取键盘与鼠标状态来驱动画面，退出后停止。无需联网或管理员权限即可使用本项目的启动脚本。
 
@@ -11,7 +17,7 @@
 3. 设置页「肥鱼 Bongo Cat」可查看进程状态、切换模式、透明无边框和置顶，也能打开皮肤目录及离线预览。修改会立即写入 `runtime/config.json`，运行中的窗口会重启。预设保存在 `config_standard.json` 与 `config_keyboard.json`，要长期自定义请备份并编辑预设。
 4. 扩展仅管理自己启动的进程。禁用扩展或退出宿主会关闭该窗口。优先使用扩展内的 `runtime/`，缺失主程序时尝试 `E:\APP\BongoCat-Feiyu\`。不要让两个实例共用同一配置目录。
 
-## 独立桌面版
+## 旧版 Mver 独立桌面版
 
 解压整个 `BongoFeiyu-windows-x64-v1.0.0.zip` 至可写目录。双击 `Bongo Cat Mver.exe` 使用当前配置，首次为键鼠模式。也可用下列脚本复制对应预设并启动。切换前请先从托盘退出旧实例。
 
