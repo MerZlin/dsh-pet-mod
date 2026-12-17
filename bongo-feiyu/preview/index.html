@@ -295,7 +295,7 @@
         <button class="ctrl-btn" data-face="0">开心 ^_^</button>
         <button class="ctrl-btn" data-face="1">星星眼 ★</button>
         <button class="ctrl-btn" data-face="2">傲娇 &gt;_&lt;</button>
-        <button class="ctrl-btn" data-face="3">眨眼 -_-</button>
+        <button class="ctrl-btn" data-face="3">困倦 Zzz</button>
       </div>
     </div>
 
@@ -408,6 +408,10 @@
 
   // Browser KeyboardEvent.code / keyCode -> Windows VK code
   function eventToVK(e) {
+    if (state.mode === 1 && state.cfg?.standard.mouse_offsets) {
+      const vk = {ShiftLeft:160, ShiftRight:161, ControlLeft:162, ControlRight:163, AltLeft:164, AltRight:165};
+      if (vk[e.code]) return vk[e.code];
+    }
     if (e.code && e.code.startsWith("Key") && e.code.length === 4) {
       return e.code.charCodeAt(3);
     }
@@ -548,23 +552,51 @@
     }
   }
 
+  let faceStart=0;
+  function drawCharacter(getImg, now) {
+    const dir = state.mode===1 ? "standard" : "keyboard";
+    const dy = -2 * Math.sin((now % 4000) / 4000 * Math.PI * 2);
+    ctx.drawImage(getImg("img/motion/body.png"),0,dy);
+    const face = state.faceIdx;
+    const age = Math.max(0,now-faceStart);
+    if(face<0){
+      for(const onset of [1680,4920,5250]){
+        const t=age%8400-onset;
+        if(t>=0 && t<175){
+          const cel=t<45 || t>=115 ? 1:2;
+          ctx.drawImage(getImg(`img/motion/blink${cel}.png`),0,dy);
+        }
+      }
+    } else {
+      const sequence=[[0,1,2,3,2,1,0,0],[0,1,2,3,2,1,0,0],[0,1,2,3,2,3,2,1],[0,1,2,3,3,0,0,0]];
+      const cel=sequence[face][Math.floor(age/[135,105,160,360][face])%8];
+      const path=cel ? `img/motion/face${face}-${cel}.png` : `img/${dir}/face/${face}.png`;
+      ctx.drawImage(getImg(path),0,dy);
+    }
+    ctx.drawImage(getImg(`img/motion/${dir}.png`),0,0);
+  }
+
   function render() {
     ctx.clearRect(0, 0, W, H);
     const cfg = state.cfg;
     if (!cfg) return;
 
     const getImg = (p) => state.images.get(p);
+    const moving = getImg('img/motion/body.png');
+    if(moving) drawCharacter(getImg,performance.now());
 
     if (state.mode === 1) {
       const bgPath = state.isMouse ? "img/standard/mousebg.png" : "img/standard/tabletbg.png";
       const bg = getImg(bgPath);
-      if (bg) ctx.drawImage(bg, 0, 0);
+      if (!moving && bg) ctx.drawImage(bg, 0, 0);
 
-      const { mouseX, mouseY, pts } = setrighthand(state.fx, state.fy, state.hx, state.hy);
-      const ox = state.isMouse ? state.ox : cfg.decoration.offsetX[1];
-      const oy = state.isMouse ? state.oy : cfg.decoration.offsetY[1];
-      const devX = mouseX + ox;
-      const devY = mouseY + oy;
+      const poses = cfg.standard.mouse_offsets;
+      const col = Math.round(state.fx * 12), row = Math.round(state.fy * 8);
+      const {mouseX, mouseY, pts} = poses ? {} : setrighthand(state.fx, state.fy, state.hx, state.hy);
+      const [devX, devY] = poses ? poses[13*row + col] : [
+        mouseX + (state.isMouse ? state.ox : cfg.decoration.offsetX[1]),
+        mouseY + (state.isMouse ? state.oy : cfg.decoration.offsetY[1])
+      ];
 
       if (state.isMouse) {
         const mBase = getImg("img/standard/mouse.png");
@@ -583,7 +615,11 @@
         }
       }
 
-      drawBezierArm(pts, getImg("img/standard/arm.png"), cfg.decoration.armLineColor);
+      if (poses) {
+        ctx.drawImage(getImg("img/standard/sleeves.png"),112*col,112*row,112,112,148,200,112,112);
+      } else {
+        drawBezierArm(pts, getImg("img/standard/arm.png"), cfg.decoration.armLineColor);
+      }
 
       // Pressed keys
       const kbList = cfg.standard.keyboard;
@@ -599,7 +635,7 @@
       const hImg = hIdx >= 0 ? getImg(`img/standard/hand/${hIdx}.png`) : getImg("img/standard/up.png");
       if (hImg) ctx.drawImage(hImg, 0, 0);
 
-      if (state.faceIdx >= 0) {
+      if (!moving && state.faceIdx >= 0) {
         const fImg = getImg(`img/standard/face/${state.faceIdx}.png`);
         if (fImg) ctx.drawImage(fImg, 0, 0);
       }
@@ -612,7 +648,7 @@
       }
     } else {
       const bg = getImg("img/keyboard/bg.png");
-      if (bg) ctx.drawImage(bg, 0, 0);
+      if (!moving && bg) ctx.drawImage(bg, 0, 0);
 
       const kbList = cfg.keyboard.keyboard;
       for (let i = 0; i < kbList.length; i++) {
@@ -630,7 +666,7 @@
       const lImg = lIdx >= 0 ? getImg(`img/keyboard/lefthand/${lIdx}.png`) : getImg("img/keyboard/lefthand/leftup.png");
       if (lImg) ctx.drawImage(lImg, 0, 0);
 
-      if (state.faceIdx >= 0) {
+      if (!moving && state.faceIdx >= 0) {
         const fImg = getImg(`img/keyboard/face/${state.faceIdx}.png`);
         if (fImg) ctx.drawImage(fImg, 0, 0);
       }
@@ -686,6 +722,7 @@
     // Alt+0..4 switches expressions cleanly
     if (e.altKey && vk >= 48 && vk <= 52) {
       e.preventDefault();
+      if(e.repeat) return;
       const target = vk === 48 ? -1 : (vk - 49);
       setFace(state.faceIdx === target ? -1 : target);
       return;
@@ -777,6 +814,7 @@
   }
 
   function setFace(idx) {
+    faceStart=performance.now();
     state.faceIdx = idx;
     for (const b of document.querySelectorAll("[data-face]")) {
       b.classList.toggle("active", Number(b.dataset.face) === idx);
@@ -898,6 +936,17 @@
       for (let i = 0; i < cfg.keyboard.keyboard.length; i++) paths.push(`img/keyboard/keyboard/${i}.png`);
       for (let i = 0; i < cfg.keyboard.face.length; i++) paths.push(`img/keyboard/face/${i}.png`);
 
+      if (cfg.standard.mouse_offsets) {
+        document.querySelector(".badge").textContent = "612×354 · 肥鱼特供版";
+        document.querySelector(".subtitle").textContent = "移动鼠标或敲击键盘，预览肥鱼的动作和按键灯效。";
+        btnDevice.hidden = true;
+        document.getElementById("chkDebug").closest(".card").hidden = true;
+        paths.splice(0, paths.length, ...paths.filter(path => !/tablet|\/arm\.png/.test(path)), "img/standard/sleeves.png");
+      }
+      if(cfg.standard.mouse_offsets){
+        for(const id of ["body","standard","keyboard","blink1","blink2"]) paths.push(`img/motion/${id}.png`);
+        for(let i=0;i<4;i++) for(let j=1;j<=3;j++) paths.push(`img/motion/face${i}-${j}.png`);
+      }
       await Promise.all(paths.map(loadImage));
       statusText.textContent = `已加载全部 ${paths.length} 张透明分层 PNG（双模式就绪）`;
       rebuildVirtualPad();

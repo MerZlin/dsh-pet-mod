@@ -1,0 +1,929 @@
+// Windows Feiyu edition: Mver mode 1/2 bindings, premultiplied sprite compositor.
+#define NOMINMAX
+#include <windows.h>
+#include <windowsx.h>
+#include <shellapi.h>
+#include <json/json.h>
+#include <algorithm>
+#include <array>
+#include <cmath>
+#include <cstdint>
+#include <fstream>
+#include <map>
+#include <stdexcept>
+#include <string>
+#include <vector>
+
+namespace {
+constexpr int W=612, H=354;
+constexpr UINT trayMessage=WM_APP+1;
+const std::map<std::string,int> ids{
+#include <sprites.inc>
+};
+inline void blendPixel(uint32_t s,uint32_t& d){
+    uint32_t a=s>>24;
+    if(!a) return;
+    if(a==255) { d=s; return; }
+    constexpr unsigned mask=0xff00ff;
+    auto scale=[a](uint32_t v) {return ((((v&mask)*(256-a))>>8)&mask);};
+    d=s+scale(d)+(scale(d>>8)<<8);
+}
+void drawBitmap(uint32_t* dest,int x,int y,int w,int h,const uint32_t* data){
+    for(int j=std::max(0,-y); j<std::min(h,H-y); ++j){
+        for(int i=std::max(0,-x); i<std::min(w,W-x); ++i)
+            blendPixel(data[j*w+i],dest[(y+j)*W+x+i]);
+    }
+}
+// Vertical subpixel sampling of premultiplied rows, weighted in eighths.
+inline uint32_t mixRows(uint32_t lower,uint32_t upper,int weight){
+    if(!weight) return lower;
+    if(weight==8) return upper;
+    int a=8-weight;
+    unsigned lo=((lower&0xff00ffu)*a+(upper&0xff00ffu)*weight+0x40004u)>>3&0xff00ffu;
+    unsigned hi=(((lower>>8)&0xff00ffu)*a+((upper>>8)&0xff00ffu)*weight+0x40004u)>>3&0xff00ffu;
+    return lo|(hi<<8);
+}
+struct Sprite {
+    int x,y,w,h;
+    const uint32_t* data;
+    explicit Sprite(const std::string& path) {
+        HRSRC res=FindResourceW(nullptr,MAKEINTRESOURCEW(ids.at(path)),RT_RCDATA);
+        if (!res) throw std::runtime_error(path);
+        auto p=static_cast<const int*>(LockResource(LoadResource(nullptr,res)));
+        x=p[0]; y=p[1]; w=p[2]; h=p[3];
+        if(x<0 || y<0 || w<=0 || h<=0 || x+w>W || y+h>H ||
+           SizeofResource(nullptr,res)!=unsigned(16+w*h*4)) throw std::runtime_error(path);
+        data=reinterpret_cast<const uint32_t*>(p+4);
+    }
+    void draw(uint32_t* dest,int dx=0,int dy=0) const {
+        drawBitmap(dest,x+dx,y+dy,w,h,data);
+    }
+    // Draw shifted vertically by q8 eighths of a pixel without allocating.
+    void drawShifted(uint32_t* dest,int q8) const {
+        if(q8%8==0){draw(dest,0,q8/8);return;}
+        int base=q8/8, frac=q8%8;
+        if(frac<0){frac+=8;--base;}
+        int oy0=std::max(0,y+base), oy1=std::min(H,y+h+base+1);
+        int ox0=std::max(0,x), ox1=std::min(W,x+w);
+        for(int oy=oy0;oy<oy1;++oy){
+            int r=oy-base-y;
+            for(int ox=ox0;ox<ox1;++ox){
+                int i=ox-x;
+                uint32_t lower=(r>=0 && r<h)?data[r*w+i]:0;
+                uint32_t upper=(r-1>=0 && r-1<h)?data[(r-1)*w+i]:0;
+                uint32_t s=mixRows(lower,upper,frac);
+                blendPixel(s,dest[oy*W+ox]);
+            }
+        }
+    }
+};
+struct ShiftedSprite {
+    int x=0,y=0,w=0,h=0;
+    std::vector<uint32_t> pixels;
+    ShiftedSprite()=default;
+    // Precompute one vertical position over the source bounds plus 2 px headroom.
+    ShiftedSprite(const Sprite& src,int q8){
+        constexpr int pad=2;
+        x=src.x; y=src.y-pad; w=src.w; h=src.h+2*pad;
+        pixels.resize(size_t(w)*h);
+        int base=q8/8, frac=q8%8;
+        if(frac<0){frac+=8;--base;}
+        for(int j=0;j<h;++j){
+            int r=j-pad-base;
+            for(int i=0;i<w;++i){
+                uint32_t lower=(r>=0 && r<src.h)?src.data[r*w+i]:0;
+                uint32_t upper=(r-1>=0 && r-1<src.h)?src.data[(r-1)*w+i]:0;
+                pixels[size_t(j)*w+i]=mixRows(lower,upper,frac);
+            }
+        }
+    }
+    void draw(uint32_t* dest) const {
+        drawBitmap(dest,x,y,w,h,pixels.data());
+    }
+};
+
+using Keys=std::array<bool,256>;
+inline bool isMouseButton(int vk){
+    return vk==VK_LBUTTON || vk==VK_RBUTTON || vk==VK_MBUTTON ||
+           vk==VK_XBUTTON1 || vk==VK_XBUTTON2;
+}
+inline bool isCountedKey(int vk){
+    if(vk<1 || vk>254 || isMouseButton(vk)) return false;
+    // Generic modifier keys duplicate the left/right variants.
+    return vk!=VK_SHIFT && vk!=VK_CONTROL && vk!=VK_MENU;
+}
+bool countInputEdges(const Keys& down,Keys& previous,uint64_t& keys,uint64_t& clicks){
+    bool changed=false;
+    for(int vk=1;vk<=254;++vk){
+        if(!down[vk] || previous[vk]) continue;
+        if(isMouseButton(vk)){++clicks;changed=true;}
+        else if(isCountedKey(vk)){++keys;changed=true;}
+    }
+    previous=down;
+    return changed;
+}
+
+inline uint32_t mixPremul(uint32_t a,uint32_t b,int w){
+    if(w<=0) return a;
+    if(w>=256) return b;
+    unsigned inv=unsigned(256-w);
+    unsigned lo=(((a&0xff00ffu)*inv+(b&0xff00ffu)*unsigned(w)+0x800080u)>>8)&0xff00ffu;
+    unsigned hi=((((a>>8)&0xff00ffu)*inv+((b>>8)&0xff00ffu)*unsigned(w)+0x800080u)>>8)&0xff00ffu;
+    return lo|(hi<<8);
+}
+struct ScaleMap {
+    int sw=0,sh=0,dw=0,dh=0;
+    std::vector<int> x0,x1,xw,y0,y1,yw;
+    std::vector<uint32_t> temp;
+    void prepare(int source_w,int source_h,int dest_w,int dest_h){
+        sw=source_w; sh=source_h; dw=dest_w; dh=dest_h;
+        if(dw==sw && dh==sh) return;
+        x0.resize(dw); x1.resize(dw); xw.resize(dw);
+        y0.resize(dh); y1.resize(dh); yw.resize(dh);
+        for(int x=0;x<dw;++x){
+            double p=((x+0.5)*sw)/dw-0.5;
+            int i=int(std::floor(p));
+            double f=p-i;
+            if(i<0){i=0;f=0;}
+            if(i>=sw-1){i=sw-1;f=0;}
+            int w=int(std::lround(f*256.0));
+            x0[x]=i; x1[x]=std::min(i+1,sw-1); xw[x]=std::clamp(w,0,256);
+        }
+        for(int y=0;y<dh;++y){
+            double p=((y+0.5)*sh)/dh-0.5;
+            int i=int(std::floor(p));
+            double f=p-i;
+            if(i<0){i=0;f=0;}
+            if(i>=sh-1){i=sh-1;f=0;}
+            int w=int(std::lround(f*256.0));
+            y0[y]=i; y1[y]=std::min(i+1,sh-1); yw[y]=std::clamp(w,0,256);
+        }
+        temp.resize(size_t(dw)*sh);
+    }
+    void apply(const uint32_t* source,uint32_t* dest){
+        if(dw==sw && dh==sh){std::copy_n(source,size_t(sw)*sh,dest);return;}
+        for(int y=0;y<sh;++y){
+            const uint32_t* row=source+size_t(y)*sw;
+            uint32_t* out=temp.data()+size_t(y)*dw;
+            for(int x=0;x<dw;++x)
+                out[x]=mixPremul(row[x0[x]],row[x1[x]],xw[x]);
+        }
+        for(int y=0;y<dh;++y){
+            const uint32_t* r0=temp.data()+size_t(y0[y])*dw;
+            const uint32_t* r1=temp.data()+size_t(y1[y])*dw;
+            uint32_t* out=dest+size_t(y)*dw;
+            int w=yw[y];
+            for(int x=0;x<dw;++x)
+                out[x]=mixPremul(r0[x],r1[x],w);
+        }
+    }
+};
+inline uint32_t premulColor(int r,int g,int b,int a){
+    a=std::clamp(a,0,255);
+    return (uint32_t(b*a/255)) | (uint32_t(g*a/255)<<8) |
+           (uint32_t(r*a/255)<<16) | (uint32_t(a)<<24);
+}
+struct TextMask {
+    std::wstring text;
+    int fontPx=0,scalePercent=0,w=0,h=0,padX=0,padY=0;
+    std::vector<uint8_t> alpha;
+};
+void renderTextMask(TextMask& mask,const std::wstring& text,int fontPx,int scalePercent){
+    if(mask.text==text && mask.fontPx==fontPx && mask.scalePercent==scalePercent && !mask.alpha.empty())
+        return;
+    mask=TextMask{};
+    mask.text=text; mask.fontPx=fontPx; mask.scalePercent=scalePercent;
+    mask.padX=std::max(6,int(std::lround(8.0*scalePercent/100.0)));
+    mask.padY=std::max(2,int(std::lround(3.0*scalePercent/100.0)));
+    HDC dc=CreateCompatibleDC(nullptr);
+    HFONT font=CreateFontW(-fontPx,0,0,0,FW_SEMIBOLD,FALSE,FALSE,FALSE,
+        DEFAULT_CHARSET,OUT_DEFAULT_PRECIS,CLIP_DEFAULT_PRECIS,ANTIALIASED_QUALITY,
+        DEFAULT_PITCH|FF_SWISS,L"Microsoft YaHei UI");
+    HGDIOBJ oldFont=SelectObject(dc,font);
+    RECT calc{0,0,0,0};
+    DrawTextW(dc,text.c_str(),int(text.size()),&calc,DT_LEFT|DT_TOP|DT_NOPREFIX|DT_CALCRECT);
+    int textW=std::max(1,int(calc.right-calc.left));
+    int textH=std::max(fontPx,int(calc.bottom-calc.top));
+    mask.w=textW+2*mask.padX;
+    mask.h=textH+2*mask.padY;
+    BITMAPINFO bi{};
+    bi.bmiHeader={sizeof(BITMAPINFOHEADER),mask.w,-mask.h,1,32,BI_RGB,0,0,0,0,0};
+    void* bits=nullptr;
+    HBITMAP bitmap=CreateDIBSection(dc,&bi,DIB_RGB_COLORS,&bits,nullptr,0);
+    HGDIOBJ oldBitmap=SelectObject(dc,bitmap);
+    std::fill_n(static_cast<uint32_t*>(bits),size_t(mask.w)*mask.h,0u);
+    SetBkMode(dc,TRANSPARENT);
+    SetTextColor(dc,RGB(255,255,255));
+    RECT rect{mask.padX,mask.padY,mask.padX+textW,mask.padY+textH};
+    DrawTextW(dc,text.c_str(),int(text.size()),&rect,DT_LEFT|DT_TOP|DT_NOPREFIX);
+    mask.alpha.resize(size_t(mask.w)*mask.h);
+    const uint32_t* pixels=static_cast<const uint32_t*>(bits);
+    for(size_t i=0;i<mask.alpha.size();++i){
+        uint32_t v=pixels[i];
+        int r=int((v>>16)&255),g=int((v>>8)&255),b=int(v&255);
+        mask.alpha[i]=uint8_t(std::max(r,std::max(g,b)));
+    }
+    SelectObject(dc,oldBitmap);
+    DeleteObject(bitmap);
+    SelectObject(dc,oldFont);
+    DeleteObject(font);
+    DeleteDC(dc);
+}
+void drawStatsOverlay(uint32_t* pixels,int width,int height,int scalePercent,
+                      const std::wstring& text,TextMask& mask,const Sprite* pet=nullptr){
+    int fontPx=std::max(11,int(std::lround(14.0*scalePercent/100.0)));
+    renderTextMask(mask,text,fontPx,scalePercent);
+    float s=scalePercent/100.0f;
+    constexpr int topNative=6, gapNative=3;
+    int py=std::lround(topNative*s);
+    int px=width-mask.w-std::lround(10.0*s);
+    if(pet){
+        // Place the list just to the right of the pet silhouette beside the
+        // rows it occupies, rather than against the window frame.
+        int bottomNative=topNative+int(std::ceil(mask.h/s));
+        int right=0;
+        int y0=std::max(pet->y,topNative);
+        int y1=std::min(pet->y+pet->h,bottomNative+1);
+        for(int y=y0;y<y1;++y){
+            for(int i=pet->w-1;i>=0;--i){
+                if((pet->data[(y-pet->y)*pet->w+i]>>24)>64){
+                    right=std::max(right,pet->x+i+1);
+                    break;
+                }
+            }
+        }
+        if(right>0) px=std::lround((right+gapNative)*s);
+    }
+    if(px<0) px=0;
+    if(px+mask.w>width) px=std::max(0,width-mask.w);
+    if(px>=width || py>=height) return;
+    float radius=std::min(mask.h*0.5f,8.0f*s);
+    float hx=mask.w*0.5f, hy=mask.h*0.5f;
+    uint32_t background=premulColor(23,31,64,185);
+    uint32_t border=premulColor(104,150,235,175);
+    float borderWidth=std::max(1.0f,s);
+    for(int y=0;y<mask.h;++y){
+        int oy=py+y;
+        if(oy>=height) break;
+        for(int x=0;x<mask.w;++x){
+            int ox=px+x;
+            if(ox>=width) break;
+            float qx=std::fabs(x+0.5f-hx)-(hx-radius);
+            float qy=std::fabs(y+0.5f-hy)-(hy-radius);
+            float ax=std::max(qx,0.0f), ay=std::max(qy,0.0f);
+            float d=std::sqrt(ax*ax+ay*ay)+std::min(std::max(qx,qy),0.0f)-radius;
+            if(d>0.5f) continue;
+            float cov=std::clamp(0.5f-d,0.0f,1.0f);
+            uint32_t base = d > -borderWidth ? border : background;
+            int alpha=int(((base>>24)&255)*cov);
+            uint32_t pill=premulColor(int((base>>16)&255),int((base>>8)&255),int(base&255),alpha);
+            uint32_t& dest=pixels[size_t(oy)*width+ox];
+            blendPixel(pill,dest);
+            uint8_t t=mask.alpha[size_t(y)*mask.w+x];
+            if(t){
+                int textAlpha=int(t)*242/255;
+                blendPixel(premulColor(245,248,255,textAlpha),dest);
+            }
+        }
+    }
+}
+using Combo=std::vector<int>;
+Combo bindKeys(const Json::Value& list){
+    if(!list.isArray() || list.empty()) throw std::runtime_error("Invalid binding");
+    Combo combo;
+    for(auto& value:list){
+        int k=value.asInt();
+        if(k<1 || k>254) throw std::runtime_error("Invalid virtual key");
+        combo.push_back(k);
+    }
+    return combo;
+}
+bool pressed(const Keys& keys,const Combo& combo){
+    return std::all_of(combo.begin(),combo.end(),[&](int k){return keys[k];});
+}
+struct Layer {
+    Sprite sprite;
+    Combo combo;
+    uint64_t since=0;
+};
+using Layers=std::vector<Layer>;
+int update(Layers& layers,const Keys& keys,uint64_t tick){
+    int last=-1;
+    for(size_t i=0;i<layers.size();++i){
+        Layer& layer=layers[i];
+        if(!pressed(keys,layer.combo)){layer.since=0;continue;}
+        if(!layer.since) layer.since=tick;
+        if(last<0 || layer.since>layers[last].since) last=int(i);
+    }
+    return last;
+}
+// Milliseconds from the existing UI timer. Skip intermediate cels after a
+// stall, and redraw only when the visible pose actually changes.
+int faceFrame(int face,uint64_t elapsed){
+    if(face<0){
+        const int phase=int(elapsed%8400);
+        for(int onset:{1680,4920,5250}){
+            int age=phase-onset;
+            if(age>=0 && age<175) return age<45 || age>=115 ? 1:2;
+        }
+        return 0;
+    }
+    constexpr int speed[]={135,105,160,360};
+    constexpr int cycle[][8]={
+        {0,1,2,3,2,1,0,0},
+        {0,1,2,3,2,1,0,0},
+        {0,1,2,3,2,3,2,1},
+        {0,1,2,3,3,0,0,0}
+    };
+    return cycle[face][(elapsed/speed[face])%8];
+}
+
+struct State {
+    int dy8=0,frame=0;
+    int pose=58,face=-1,left=-1,right=-1;
+    uint64_t lights=0;
+    unsigned buttons=0;
+    bool operator==(const State& o) const {
+        return dy8==o.dy8 && frame==o.frame && pose==o.pose && face==o.face && left==o.left && right==o.right &&
+               lights==o.lights && buttons==o.buttons;
+    }
+};
+struct Model {
+    bool standard=false,keep=true,desktop=true,top=true;
+    int interval=16;
+    Layers lights,left,right,faces;
+    Sprite body{"motion/body"};
+    std::array<ShiftedSprite,33> bodyShifts;
+    std::vector<Sprite> base,mouse,sleeves,blinks,animated;
+    uint64_t faceStart=0;
+    int pendingFace=-2,menuFace=-1;
+    std::array<Combo,3> buttons;
+    std::array<POINT,117> offsets{};
+    Combo clear;
+    std::vector<int> watched;
+    State state;
+    uint64_t tick=0;
+
+    explicit Model(const Json::Value& cfg){
+        const int mode=cfg["mode"].asInt();
+        if(mode!=1 && mode!=2) throw std::runtime_error("Expected Mver mode 1 or 2");
+        standard=mode==1;
+        std::string dir=standard?"standard":"keyboard";
+        const auto& section=cfg[dir];
+        dir+="/";
+        const auto& decor=cfg["decoration"];
+        desktop=decor["desktop_pet"].asBool();
+        top=decor["topWindow"].asBool();
+        keep=decor["emoticonKeep"].asBool();
+        interval=1000/std::clamp(decor["framerateLimit"].asInt(),10,60);
+        auto binding=[&](const Json::Value& v){
+            auto keys=bindKeys(v);
+            watched.insert(watched.end(),keys.begin(),keys.end());
+            return keys;
+        };
+        clear=binding(decor["emoticonClear"]);
+        auto load=[&](Layers& layers,std::string name,int count){
+            const auto& list=section[name];
+            if(!list.isArray() || int(list.size())!=count) throw std::runtime_error("Incompatible preset: "+name);
+            for(const auto& item:list)
+                layers.push_back({Sprite(dir+name+"/"+std::to_string(layers.size())),binding(item)});
+        };
+        load(lights,"keyboard",standard?52:30);
+        load(faces,"face",4);
+        for(int i=1;i<=2;++i)
+            blinks.emplace_back("motion/blink"+std::to_string(i));
+        for(int i=0;i<4;++i)
+            for(int j=1;j<=3;++j)
+                animated.emplace_back("motion/face"+std::to_string(i)+"-"+std::to_string(j));
+        if(standard){
+            base.emplace_back("motion/standard");
+            base.emplace_back(dir+"up");
+            load(left,"hand",52);
+            mouse.emplace_back(dir+"mouse");
+            for(auto name:{"mouse_left","mouse_right","mouse_side"}){
+                buttons[mouse.size()-1]=binding(section[name]);
+                mouse.emplace_back(dir+name);
+            }
+            const auto& values=section["mouse_offsets"];
+            if(values.size()!=117) throw std::runtime_error("Invalid mouse offsets");
+            for(int i=0;i<117;++i){
+                sleeves.emplace_back(dir+"sleeve/"+std::to_string(i));
+                offsets[i]={std::clamp(values[i][0].asInt(),-64,64),std::clamp(values[i][1].asInt(),-64,64)};
+            }
+        }else{
+            base.emplace_back("motion/keyboard");
+            base.emplace_back(dir+"lefthand/leftup");
+            base.emplace_back(dir+"righthand/rightup");
+            load(left,"lefthand",15);
+            load(right,"righthand",15);
+        }
+        std::sort(watched.begin(),watched.end());
+        watched.erase(std::unique(watched.begin(),watched.end()),watched.end());
+        for(int i=0;i<33;++i) bodyShifts[i]=ShiftedSprite(body,i-16);
+    }
+    void chooseFace(int index){
+        if(index>=-1 && index<4) pendingFace=index;
+    }
+    bool advance(const Keys& keys,int pose,uint64_t now=0){
+        State next;
+        next.left=update(left,keys,++tick);
+        next.right=update(right,keys,tick);
+        update(lights,keys,tick);
+        for(size_t i=0;i<lights.size();++i)
+            if(lights[i].since) next.lights|=uint64_t(1)<<i;
+        next.face=update(faces,keys,tick);
+        if(keep){
+            const int face=next.face;
+            next.face=state.face;
+            if(face>=0 && faces[face].since==tick)
+                next.face=state.face==face?-1:face;
+        }
+        else if(next.face<0) next.face=menuFace;
+        if(pendingFace!=-2){
+            next.face=menuFace=pendingFace;
+            pendingFace=-2;
+        }
+        if(pressed(keys,clear)) next.face=menuFace=-1;
+        if(next.face!=state.face) faceStart=now;
+        next.frame=faceFrame(next.face,now-faceStart);
+        // Smooth 4 s breathing, sampled on every UI tick and quantised to 1/8 px.
+        constexpr double tau=6.28318530717958647692;
+        next.dy8=int(std::lround(-16.0*std::sin(tau*double(now%4000)/4000.0)));
+        if(standard){
+            next.pose=pose;
+            for(int i=0;i<3;++i)
+                if(pressed(keys,buttons[i])) next.buttons|=1u<<i;
+        }
+        bool changed=tick==1 || !(next==state);
+        state=next;
+        return changed;
+    }
+    void paint(uint32_t* pixels) const {
+        std::fill_n(pixels,W*H,desktop?0u:0xffffffffu);
+        bodyShifts[state.dy8+16].draw(pixels);
+        if(state.face<0){
+            if(state.frame) blinks[state.frame-1].drawShifted(pixels,state.dy8);
+        }else{
+            const Sprite& cel=state.frame ? animated[3*state.face+state.frame-1] : faces[state.face].sprite;
+            cel.drawShifted(pixels,state.dy8);
+        }
+        base[0].draw(pixels);
+        if(standard){
+            auto p=offsets[state.pose];
+            mouse[0].draw(pixels,p.x,p.y);
+            for(int i=0;i<3;++i)
+                if(state.buttons&(1u<<i)) mouse[i+1].draw(pixels,p.x,p.y);
+            sleeves[state.pose].draw(pixels);
+        }
+        for(size_t i=0;i<lights.size();++i)
+            if(state.lights&(uint64_t(1)<<i)) lights[i].sprite.draw(pixels);
+        if(!standard){
+            (state.right<0?base[2]:right[state.right].sprite).drawShifted(pixels,state.dy8);
+            (state.left<0?base[1]:left[state.left].sprite).drawShifted(pixels,state.dy8);
+        }else{
+            (state.left<0?base[1]:left[state.left].sprite).draw(pixels);
+        }
+    }
+};
+Json::Value config(const char* file){
+    std::ifstream f(file);
+    Json::Value cfg;
+    std::string errors; if(!f || !Json::parseFromStream(Json::CharReaderBuilder{},f,&cfg,&errors)) throw std::runtime_error(file);
+    return cfg;
+}
+
+struct Surface {
+    int w=0,h=0;
+    HDC dc=nullptr;
+    HBITMAP bitmap=nullptr;
+    HGDIOBJ old=nullptr;
+    uint32_t* pixels=nullptr;
+    Surface()=default;
+    Surface(const Surface&)=delete;
+    Surface& operator=(const Surface&)=delete;
+    void reset(int width,int height){
+        if(bitmap && dc) SelectObject(dc,old);
+        if(bitmap) DeleteObject(bitmap);
+        if(dc) DeleteDC(dc);
+        w=0;h=0;dc=nullptr;bitmap=nullptr;old=nullptr;pixels=nullptr;
+        if(width<=0 || height<=0) return;
+        HDC newdc=CreateCompatibleDC(nullptr);
+        BITMAPINFO bi{};
+        bi.bmiHeader={sizeof(BITMAPINFOHEADER),width,-height,1,32,BI_RGB,0,0,0,0,0};
+        void* bits=nullptr;
+        HBITMAP newbitmap=CreateDIBSection(newdc,&bi,DIB_RGB_COLORS,&bits,nullptr,0);
+        if(!newdc || !newbitmap){
+            if(newbitmap) DeleteObject(newbitmap);
+            if(newdc) DeleteDC(newdc);
+            throw std::runtime_error("CreateDIBSection");
+        }
+        dc=newdc; bitmap=newbitmap; pixels=static_cast<uint32_t*>(bits);
+        w=width; h=height;
+        old=SelectObject(dc,bitmap);
+    }
+    ~Surface(){reset(0,0);}
+};
+
+constexpr int scaleOptions[]={75,100,125,150,200};
+bool validScale(int value){
+    return std::find(std::begin(scaleOptions),std::end(scaleOptions),value)!=std::end(scaleOptions);
+}
+constexpr int ID_MODE_STANDARD=201, ID_MODE_KEYBOARD=202, ID_SCALE=203;
+constexpr int ID_STATS_SHOW=204, ID_STATS_RESET=205, ID_STATS_COUNT=206, ID_CLOSE=207;
+HBRUSH settingsBrush=nullptr;
+
+struct App {
+    Model model;
+    Surface surface;
+    Surface scaledSurface;
+    ScaleMap scaleMap;
+    TextMask statsMask;
+    NOTIFYICONDATAW tray{};
+    HWND hwnd=nullptr;
+    HWND settings=nullptr;
+    HFONT uiFont=nullptr;
+    bool reload=false;
+    int scalePercent=100;
+    bool showStats=true;
+    uint64_t keyCount=0,clickCount=0;
+    bool uiDirty=false;
+    uint64_t lastSave=0;
+    bool statsArmed=false;
+    Keys statsPrevious{};
+    const uint64_t started=GetTickCount64();
+
+    explicit App():model(config("config.json")){
+        surface.reset(W,H);
+        loadUi();
+        scaleMap.prepare(W,H,winW(),winH());
+        if(scalePercent!=100) scaledSurface.reset(winW(),winH());
+        uiFont=CreateFontW(-13,0,0,0,FW_NORMAL,FALSE,FALSE,FALSE,
+            DEFAULT_CHARSET,OUT_DEFAULT_PRECIS,CLIP_DEFAULT_PRECIS,CLEARTYPE_QUALITY,
+            DEFAULT_PITCH|FF_SWISS,L"Microsoft YaHei UI");
+        lastSave=GetTickCount64();
+    }
+    ~App(){
+        if(uiDirty) saveUi();
+        if(uiFont) DeleteObject(uiFont);
+    }
+    int winW() const {return std::max(1,(W*scalePercent+50)/100);}
+    int winH() const {return std::max(1,(H*scalePercent+50)/100);}
+
+    void loadUi(){
+        std::ifstream f("ui.json");
+        if(!f) return;
+        Json::Value cfg;
+        std::string errors;
+        if(!Json::parseFromStream(Json::CharReaderBuilder{},f,&cfg,&errors)) return;
+        if(cfg.isObject()){
+            if(cfg.isMember("scale") && cfg["scale"].isInt()){
+                int value=cfg["scale"].asInt();
+                if(validScale(value)) scalePercent=value;
+            }
+            if(cfg.isMember("showStats") && cfg["showStats"].isBool())
+                showStats=cfg["showStats"].asBool();
+            if(cfg.isMember("keys") && cfg["keys"].isUInt64())
+                keyCount=cfg["keys"].asUInt64();
+            if(cfg.isMember("clicks") && cfg["clicks"].isUInt64())
+                clickCount=cfg["clicks"].asUInt64();
+        }
+    }
+    void saveUi(){
+        std::ofstream f("ui.json",std::ios::binary|std::ios::trunc);
+        if(f){
+            f << "{\n  \"scale\": " << scalePercent
+              << ",\n  \"showStats\": " << (showStats?"true":"false")
+              << ",\n  \"keys\": " << keyCount
+              << ",\n  \"clicks\": " << clickCount << "\n}\n";
+        }
+        uiDirty=false;
+        lastSave=GetTickCount64();
+    }
+    std::wstring statsText() const {
+        return L"键盘 "+std::to_wstring(keyCount)+L"\n鼠标 "+std::to_wstring(clickCount);
+    }
+    std::wstring settingsCountText() const {
+        return L"键盘 "+std::to_wstring(keyCount)+L"   ·   鼠标 "+std::to_wstring(clickCount);
+    }
+    void updateSettingsCounts(){
+        if(settings && IsWindow(settings)){
+            HWND label=GetDlgItem(settings,ID_STATS_COUNT);
+            if(label) SetWindowTextW(label,settingsCountText().c_str());
+        }
+    }
+    bool pollStats(){
+        Keys down{};
+        for(int vk=1;vk<=254;++vk) down[vk]=(GetAsyncKeyState(vk)&0x8000)!=0;
+        if(!statsArmed){
+            statsPrevious=down;
+            statsArmed=true;
+            return false;
+        }
+        bool changed=countInputEdges(down,statsPrevious,keyCount,clickCount);
+        if(changed){
+            uiDirty=true;
+            updateSettingsCounts();
+        }
+        uint64_t now=GetTickCount64();
+        if(uiDirty && now-lastSave>=5000) saveUi();
+        return changed;
+    }
+    void refresh(bool force=false){
+        Keys keys{};
+        for(int k:model.watched) keys[k]=GetAsyncKeyState(k)&0x8000;
+        int pose=58;
+        if(model.standard){
+            POINT p{};
+            MONITORINFO info{};
+            info.cbSize=sizeof(info);
+            if(GetCursorPos(&p) && GetMonitorInfoW(MonitorFromPoint(p,MONITOR_DEFAULTTONEAREST),&info)){
+                RECT r=info.rcMonitor;
+                pose=std::clamp(MulDiv(p.x-r.left,12,r.right-r.left),0,12)
+                    +13*std::clamp(MulDiv(p.y-r.top,8,r.bottom-r.top),0,8);
+            }
+        }
+        bool statsChanged=pollStats();
+        uint64_t now=GetTickCount64();
+        bool changed=model.advance(keys,pose,now-started);
+        if(!(force || changed || statsChanged)) return;
+        model.paint(surface.pixels);
+        int ow=winW(),oh=winH();
+        uint32_t* output=surface.pixels;
+        HDC outputDc=surface.dc;
+        if(scalePercent!=100){
+            scaleMap.apply(surface.pixels,scaledSurface.pixels);
+            output=scaledSurface.pixels;
+            outputDc=scaledSurface.dc;
+        }
+        if(showStats) drawStatsOverlay(output,ow,oh,scalePercent,statsText(),statsMask,&model.body);
+        if(model.desktop){
+            SIZE size{ow,oh}; POINT origin{};
+            BLENDFUNCTION blend{AC_SRC_OVER,0,255,AC_SRC_ALPHA};
+            UpdateLayeredWindow(hwnd,nullptr,nullptr,&size,outputDc,&origin,0,&blend,ULW_ALPHA);
+        }else InvalidateRect(hwnd,nullptr,FALSE);
+    }
+    void resizeToScale(int newScale){
+        if(newScale==scalePercent) return;
+        scalePercent=newScale;
+        DWORD style=model.desktop?WS_POPUP:WS_CAPTION|WS_SYSMENU|WS_MINIMIZEBOX;
+        DWORD ex=(model.desktop?WS_EX_LAYERED|WS_EX_TOOLWINDOW:0)|(model.top?WS_EX_TOPMOST:0);
+        RECT current{}; GetWindowRect(hwnd,&current);
+        RECT bounds{0,0,winW(),winH()};
+        AdjustWindowRectEx(&bounds,style,FALSE,ex);
+        int outerW=bounds.right-bounds.left;
+        int outerH=bounds.bottom-bounds.top;
+        int nx=current.right-outerW;
+        int ny=current.bottom-outerH;
+        SetWindowPos(hwnd,nullptr,nx,ny,outerW,outerH,SWP_NOZORDER|SWP_NOACTIVATE);
+        scaleMap.prepare(W,H,winW(),winH());
+        if(scalePercent==100) scaledSurface.reset(0,0);
+        else scaledSurface.reset(winW(),winH());
+    }
+    void setScaleIndex(int index){
+        if(index<0 || index>=int(std::size(scaleOptions))) return;
+        int value=scaleOptions[index];
+        if(value==scalePercent) return;
+        resizeToScale(value);
+        uiDirty=true;
+        saveUi();
+        refresh(true);
+    }
+    void setShowStats(bool enabled){
+        if(showStats==enabled) return;
+        showStats=enabled;
+        uiDirty=true;
+        saveUi();
+        refresh(true);
+    }
+    void resetStats(){
+        keyCount=0; clickCount=0;
+        uiDirty=true;
+        saveUi();
+        updateSettingsCounts();
+        refresh(true);
+    }
+    void switchMode(int mode){
+        if((mode==1)==model.standard) return;
+        const wchar_t* preset=mode==1?L"config_standard.json":L"config_keyboard.json";
+        if(!CopyFileW(preset,L"config.json",FALSE)){
+            MessageBoxW(settings?settings:hwnd,L"切换模式失败：无法写入 config.json",L"肥鱼设置",MB_ICONERROR);
+            return;
+        }
+        saveUi();
+        reload=true;
+        PostMessageW(hwnd,WM_CLOSE,0,0);
+    }
+    void openSettings(){
+        if(settings && IsWindow(settings)){
+            ShowWindow(settings,SW_SHOWNORMAL);
+            SetForegroundWindow(settings);
+            return;
+        }
+        RECT area{}; SystemParametersInfoW(SPI_GETWORKAREA,0,&area,0);
+        int clientW=340,clientH=232;
+        DWORD style=WS_OVERLAPPED|WS_CAPTION|WS_SYSMENU;
+        RECT bounds{0,0,clientW,clientH};
+        AdjustWindowRectEx(&bounds,style,FALSE,0);
+        int outerW=bounds.right-bounds.left, outerH=bounds.bottom-bounds.top;
+        int x=area.left+std::max(0,(int(area.right-area.left)-outerW)/2);
+        int y=area.top+std::max(0,(int(area.bottom-area.top)-outerH)/2);
+        HINSTANCE instance=GetModuleHandleW(nullptr);
+        settings=CreateWindowExW(0,L"FeiyuSettings",L"肥鱼设置",style,x,y,outerW,outerH,
+            hwnd,nullptr,instance,nullptr);
+        if(!settings) return;
+        SetWindowLongPtrW(settings,GWLP_USERDATA,reinterpret_cast<LONG_PTR>(this));
+        auto add=[&](const wchar_t* cls,const wchar_t* text,DWORD style2,int id,
+                     int cx,int cy,int cw,int ch){
+            HWND control=CreateWindowExW(0,cls,text,WS_CHILD|WS_VISIBLE|style2,cx,cy,cw,ch,
+                settings,reinterpret_cast<HMENU>(static_cast<INT_PTR>(id)),instance,nullptr);
+            if(control && uiFont) SendMessageW(control,WM_SETFONT,reinterpret_cast<WPARAM>(uiFont),TRUE);
+            return control;
+        };
+        add(L"STATIC",L"显示模式",0,0,18,16,120,20);
+        add(L"BUTTON",L"键鼠模式",BS_AUTORADIOBUTTON|WS_GROUP,ID_MODE_STANDARD,34,40,100,22);
+        add(L"BUTTON",L"双手键盘",BS_AUTORADIOBUTTON,ID_MODE_KEYBOARD,150,40,110,22);
+        CheckRadioButton(settings,ID_MODE_STANDARD,ID_MODE_KEYBOARD,
+            model.standard?ID_MODE_STANDARD:ID_MODE_KEYBOARD);
+        add(L"STATIC",L"窗口大小",0,0,18,78,80,20);
+        HWND combo=add(L"COMBOBOX",L"",CBS_DROPDOWNLIST|WS_VSCROLL,ID_SCALE,96,74,120,200);
+        for(int i=0;i<int(std::size(scaleOptions));++i){
+            std::wstring label=std::to_wstring(scaleOptions[i])+L"%";
+            SendMessageW(combo,CB_ADDSTRING,0,reinterpret_cast<LPARAM>(label.c_str()));
+            if(scaleOptions[i]==scalePercent) SendMessageW(combo,CB_SETCURSEL,i,0);
+        }
+        add(L"BUTTON",L"显示键盘 / 鼠标点击统计",BS_AUTOCHECKBOX|WS_GROUP,ID_STATS_SHOW,18,112,260,22);
+        CheckDlgButton(settings,ID_STATS_SHOW,showStats?BST_CHECKED:BST_UNCHECKED);
+        add(L"BUTTON",L"统计清零",BS_PUSHBUTTON,ID_STATS_RESET,18,146,90,28);
+        add(L"STATIC",L"",0,ID_STATS_COUNT,120,152,210,20);
+        add(L"BUTTON",L"关闭",BS_DEFPUSHBUTTON,ID_CLOSE,244,190,78,28);
+        updateSettingsCounts();
+        ShowWindow(settings,SW_SHOWNORMAL);
+        SetForegroundWindow(settings);
+    }
+    void menu(){
+        HMENU menu=CreatePopupMenu();
+        HMENU expressions=CreatePopupMenu();
+        const wchar_t* names[]={L"默认",L"笑眼",L"星星眼",L"傲娇",L"困倦"};
+        for(int i=0;i<=4;++i){
+            const auto& combo=i==0?model.clear:model.faces[i-1].combo;
+            std::wstring label=names[i];
+            if(combo.size()==2 && combo[0]==VK_MENU && combo[1]>='0' && combo[1]<='9')
+                label+=L"\tAlt+"+std::wstring(1,wchar_t(combo[1]));
+            AppendMenuW(expressions,MF_STRING|(model.state.face==i-1?MF_CHECKED:0),10+i,label.c_str());
+        }
+        AppendMenuW(menu,MF_POPUP,reinterpret_cast<UINT_PTR>(expressions),L"表情");
+        AppendMenuW(menu,MF_STRING,4,L"设置...");
+        AppendMenuW(menu,MF_STRING,1,L"重载配置  Ctrl+R");
+        AppendMenuW(menu,MF_STRING|(model.top?MF_CHECKED:0),2,L"置顶");
+        AppendMenuW(menu,MF_SEPARATOR,0,nullptr);
+        AppendMenuW(menu,MF_STRING,3,L"退出肥鱼");
+        POINT pt{}; GetCursorPos(&pt);
+        SetForegroundWindow(hwnd);
+        int id=TrackPopupMenu(menu,TPM_RETURNCMD|TPM_RIGHTBUTTON,pt.x,pt.y,0,hwnd,nullptr);
+        DestroyMenu(menu);
+        if(id>=10 && id<=14){
+            model.chooseFace(id-11);
+            refresh();
+        }else if(id==4){
+            openSettings();
+        }else if(id==2){
+            model.top=!model.top;
+            SetWindowPos(hwnd,model.top?HWND_TOPMOST:HWND_NOTOPMOST,0,0,0,0,SWP_NOMOVE|SWP_NOSIZE|SWP_NOACTIVATE);
+        }else if(id==1 || id==3){
+            reload=id==1;
+            PostMessageW(hwnd,WM_CLOSE,0,0);
+        }
+    }
+};
+
+LRESULT CALLBACK settingsProc(HWND h,UINT msg,WPARAM wp,LPARAM lp){
+    auto app=reinterpret_cast<App*>(GetWindowLongPtrW(h,GWLP_USERDATA));
+    switch(msg){
+        case WM_COMMAND:
+            if(app){
+                int id=LOWORD(wp), code=HIWORD(wp);
+                if(id==ID_MODE_STANDARD && code==BN_CLICKED) app->switchMode(1);
+                else if(id==ID_MODE_KEYBOARD && code==BN_CLICKED) app->switchMode(2);
+                else if(id==ID_SCALE && code==CBN_SELCHANGE){
+                    int index=int(SendMessageW(GetDlgItem(h,ID_SCALE),CB_GETCURSEL,0,0));
+                    app->setScaleIndex(index);
+                }else if(id==ID_STATS_SHOW && code==BN_CLICKED){
+                    app->setShowStats(IsDlgButtonChecked(h,ID_STATS_SHOW)==BST_CHECKED);
+                }else if(id==ID_STATS_RESET && code==BN_CLICKED){
+                    app->resetStats();
+                }else if(id==ID_CLOSE && code==BN_CLICKED){
+                    DestroyWindow(h);
+                }
+            }
+            return 0;
+        case WM_CTLCOLORSTATIC:
+            if(settingsBrush){
+                SetBkColor(reinterpret_cast<HDC>(wp),RGB(246,248,253));
+                return reinterpret_cast<LRESULT>(settingsBrush);
+            }
+            break;
+        case WM_CLOSE:
+            DestroyWindow(h);
+            return 0;
+        case WM_DESTROY:
+            if(app) app->settings=nullptr;
+            return 0;
+    }
+    return DefWindowProcW(h,msg,wp,lp);
+}
+LRESULT CALLBACK proc(HWND h,UINT msg,WPARAM wp,LPARAM lp){
+    auto app=reinterpret_cast<App*>(GetWindowLongPtrW(h,GWLP_USERDATA));
+    if(!app) return DefWindowProcW(h,msg,wp,lp);
+    switch(msg){
+        case WM_TIMER: app->refresh();return 0;
+        case WM_KEYDOWN:
+            if(wp=='R' && (GetKeyState(VK_CONTROL)&0x8000)){
+                app->reload=true; PostMessageW(h,WM_CLOSE,0,0);
+            }
+            return 0;
+        case WM_LBUTTONDOWN:
+            ReleaseCapture(); SendMessageW(h,WM_NCLBUTTONDOWN,HTCAPTION,lp);return 0;
+        case WM_RBUTTONUP: app->menu();return 0;
+        case trayMessage:
+            if(lp==WM_RBUTTONUP || lp==WM_LBUTTONUP) app->menu();
+            return 0;
+        case WM_PAINT:{
+            PAINTSTRUCT ps{};
+            HDC dc=BeginPaint(h,&ps);
+            if(!app->model.desktop){
+                if(app->scalePercent==100) BitBlt(dc,0,0,W,H,app->surface.dc,0,0,SRCCOPY);
+                else BitBlt(dc,0,0,app->winW(),app->winH(),app->scaledSurface.dc,0,0,SRCCOPY);
+            }
+            EndPaint(h,&ps);return 0;
+        }
+        case WM_DESTROY:
+            KillTimer(h,1);
+            if(app->settings && IsWindow(app->settings)) DestroyWindow(app->settings);
+            Shell_NotifyIconW(NIM_DELETE,&app->tray);
+            PostQuitMessage(0);return 0;
+    }
+    return DefWindowProcW(h,msg,wp,lp);
+}
+}
+int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR,int){
+    try{
+        SetProcessDPIAware();
+        wchar_t path[32768];
+        GetModuleFileNameW(nullptr,path,32768);
+        *wcsrchr(path,L'\\')=0;
+        if(!SetCurrentDirectoryW(path)) return 1;
+        WNDCLASSW wc{};
+        wc.hInstance=instance; wc.lpfnWndProc=proc;
+        wc.lpszClassName=L"FeiyuMver";
+        wc.hIcon=LoadIconW(instance,MAKEINTRESOURCEW(1));
+        wc.hCursor=LoadCursorW(nullptr,IDC_ARROW);
+        if(!RegisterClassW(&wc)) return 2;
+        settingsBrush=CreateSolidBrush(RGB(246,248,253));
+        WNDCLASSW swc{};
+        swc.hInstance=instance; swc.lpfnWndProc=settingsProc;
+        swc.lpszClassName=L"FeiyuSettings";
+        swc.hIcon=wc.hIcon;
+        swc.hCursor=LoadCursorW(nullptr,IDC_ARROW);
+        swc.hbrBackground=settingsBrush;
+        if(!RegisterClassW(&swc)) return 2;
+        RECT area{};
+        SystemParametersInfoW(SPI_GETWORKAREA,0,&area,0);
+        int x=0,y=0;
+        bool first=true;
+        for(;;){
+            App app;
+            int cw=app.winW(),ch=app.winH();
+            if(first){
+                x=area.right-cw-12;
+                y=area.bottom-ch-12;
+                first=false;
+            }
+            DWORD style=app.model.desktop?WS_POPUP:WS_CAPTION|WS_SYSMENU|WS_MINIMIZEBOX;
+            DWORD ex=(app.model.desktop?WS_EX_LAYERED|WS_EX_TOOLWINDOW:0)|(app.model.top?WS_EX_TOPMOST:0);
+            RECT bounds{0,0,cw,ch};
+            AdjustWindowRectEx(&bounds,style,FALSE,ex);
+            HWND h=CreateWindowExW(ex,wc.lpszClassName,L"Bongo Cat Mver · 肥鱼",style,x,y,
+                bounds.right-bounds.left,bounds.bottom-bounds.top,nullptr,nullptr,instance,nullptr);
+            if(!h) return 3;
+            app.hwnd=h;
+            SetWindowLongPtrW(h,GWLP_USERDATA,reinterpret_cast<LONG_PTR>(&app));
+            app.tray.cbSize=sizeof(app.tray); app.tray.hWnd=h; app.tray.uID=1;
+            app.tray.uFlags=NIF_MESSAGE|NIF_ICON|NIF_TIP;
+            app.tray.uCallbackMessage=trayMessage; app.tray.hIcon=wc.hIcon;
+            wcscpy_s(app.tray.szTip,L"肥鱼 · Bongo Cat Mver");
+            Shell_NotifyIconW(NIM_ADD,&app.tray);
+            app.refresh(true);
+            ShowWindow(h,SW_SHOWNOACTIVATE);
+            if(!SetTimer(h,1,app.model.interval,nullptr)){DestroyWindow(h);return 5;}
+            MSG msg{};
+            while(GetMessageW(&msg,nullptr,0,0)>0){
+                TranslateMessage(&msg); DispatchMessageW(&msg);
+                if(app.reload && GetWindowRect(h,&bounds)){x=bounds.left;y=bounds.top;}
+            }
+            if(!app.reload) return 0;
+        }
+    }catch(const std::exception& e){
+        MessageBoxA(nullptr,e.what(),"Feiyu Mver - check config.json",MB_ICONERROR);
+        return 4;
+    }
+}

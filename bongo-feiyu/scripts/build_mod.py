@@ -46,11 +46,11 @@ def text(path: Path) -> bytes:
     return path.read_text(encoding="utf-8-sig").encode("utf-8")
 
 
-def offline_preview(template: bytes, skin: dict[str, bytes]) -> bytes:
+def offline_preview(template: bytes, skin: dict[str, bytes], *, expected_images: int = 140) -> bytes:
     images = {name: "data:image/png;base64," + base64.b64encode(data).decode("ascii")
               for name, data in sorted(skin.items()) if name.endswith(".png")}
-    if len(images) != 140:
-        raise ValueError("Expected 138 art layers and two transparent compatibility layers")
+    if len(images) != expected_images:
+        raise ValueError(f"Expected {expected_images} image layers, got {len(images)}")
     marker = b"<!-- EMBEDDED_ASSETS_PLACEHOLDER -->"
     if template.count(marker) != 1:
         raise ValueError("Missing embed marker")
