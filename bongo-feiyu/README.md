@@ -1,8 +1,10 @@
 # 肥鱼 Bongo Cat
 
-## Mver 肥鱼特供版 v1.5.0（本地构建）
+## [Mver 肥鱼特供版 v1.6.0](https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.6.0)
 
-[构建与使用说明](lite/README.md)。使用独立的 Win32 渲染器兼容 Mver 双模式预设，键鼠版采用 ayangweb 肥鱼的构图和动作，双手键盘用初版肥鱼 Q 版手做分区拍击，抬手与拍键共用袖筒和袖口朝向，手腕藏在袖口花边与金边饰带下方，手臂随呼吸同步起伏，保留 30 键灯效。两种模式均有 1/8 像素平滑呼吸、眨眼和四套动态表情。右键或托盘菜单的「设置...」可切换模式、用滑条或输入百分比调整窗口大小、自定义隐藏统计的快捷键、设置独立版开机自启，并开关或清零紧贴桌宠右上角竖排显示的键盘 / 鼠标点击统计与每日记录，无需再运行启动脚本。
+![键鼠和双手键盘预览](lite/preview/qa_contact_sheet.png)
+
+Windows x64 独立版完整解压后运行 `Bongo Cat Mver.exe`。PetCore 扩展可在「资源与 DLC」安装，或导入 `fun.bongo-feiyu-1.6.0.zip`。两版共用新版短袖、快速拍键与按本地日期刷新的键鼠计数。[设置、快捷键与构建说明](lite/README.md)。更新前请退出旧版，并备份同目录的 `ui.json`。
 
 ## Windows 独立版 v1.1.0
 

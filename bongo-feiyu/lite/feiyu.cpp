@@ -342,13 +342,14 @@ int faceFrame(int face,uint64_t elapsed){
 }
 
 struct State {
+    int reachLeft=0,reachRight=0;
     int dy8=0,frame=0;
     int pose=58,face=-1,left=-1,right=-1;
     uint64_t lights=0;
     unsigned buttons=0;
     bool operator==(const State& o) const {
         return dy8==o.dy8 && frame==o.frame && pose==o.pose && face==o.face && left==o.left && right==o.right &&
-               lights==o.lights && buttons==o.buttons;
+               reachLeft==o.reachLeft && reachRight==o.reachRight && lights==o.lights && buttons==o.buttons;
     }
 };
 struct Model {
@@ -359,6 +360,7 @@ struct Model {
     std::array<ShiftedSprite,33> bodyShifts;
     std::vector<Sprite> base,mouse,sleeves,blinks,animated;
     uint64_t faceStart=0;
+    uint64_t leftStart=0,rightStart=0;
     int pendingFace=-2,menuFace=-1;
     std::array<Combo,3> buttons;
     std::array<POINT,117> offsets{};
@@ -431,6 +433,15 @@ struct Model {
         State next;
         next.left=update(left,keys,++tick);
         next.right=update(right,keys,tick);
+        // Slide the complete cel down over two ticks. Never stretch the cuff.
+        auto reach=[now](int key,int previous,uint64_t& start){
+            if(key<0) return 0;
+            if(key!=previous) start=now;
+            const auto elapsed=now-start;
+            return elapsed<14 ? 10 : elapsed<30 ? 3 : 0;
+        };
+        next.reachLeft=reach(next.left,state.left,leftStart);
+        next.reachRight=reach(next.right,state.right,rightStart);
         update(lights,keys,tick);
         for(size_t i=0;i<lights.size();++i)
             if(lights[i].since) next.lights|=uint64_t(1)<<i;
@@ -481,10 +492,10 @@ struct Model {
         for(size_t i=0;i<lights.size();++i)
             if(state.lights&(uint64_t(1)<<i)) lights[i].sprite.draw(pixels);
         if(!standard){
-            (state.right<0?base[2]:right[state.right].sprite).drawShifted(pixels,state.dy8);
-            (state.left<0?base[1]:left[state.left].sprite).drawShifted(pixels,state.dy8);
+            (state.right<0?base[2]:right[state.right].sprite).drawShifted(pixels,state.dy8-8*state.reachRight);
+            (state.left<0?base[1]:left[state.left].sprite).drawShifted(pixels,state.dy8-8*state.reachLeft);
         }else{
-            (state.left<0?base[1]:left[state.left].sprite).draw(pixels);
+            (state.left<0?base[1]:left[state.left].sprite).draw(pixels,0,-state.reachLeft);
         }
     }
 };
@@ -648,7 +659,20 @@ bool setAutostartEnabled(bool enabled){
 LRESULT CALLBACK hotkeyButtonProc(HWND h,UINT msg,WPARAM wp,LPARAM lp,
                                    UINT_PTR id,DWORD_PTR ref);
 
-struct App {
+struct DailyCounts {
+    std::map<std::string,std::pair<uint64_t,uint64_t>> daily;
+    std::string day;
+    uint64_t keyCount=0,clickCount=0;
+    bool selectDay(const std::string& date){
+        if(day==date) return false;
+        day=date;
+        auto row=daily.find(day);
+        keyCount=row==daily.end()?0:row->second.first;
+        clickCount=row==daily.end()?0:row->second.second;
+        return true;
+    }
+};
+struct App : DailyCounts {
     Model model;
     Surface surface;
     Surface scaledSurface;
@@ -661,7 +685,6 @@ struct App {
     bool reload=false;
     int scalePercent=100;
     bool showStats=true;
-    uint64_t keyCount=0,clickCount=0;
     bool uiDirty=false;
     uint64_t lastSave=0;
     bool statsArmed=false;
@@ -670,13 +693,13 @@ struct App {
     bool hotkeyRegistered=false;
     int hideHotkeyMods=MOD_CONTROL|MOD_ALT;
     int hideHotkeyVk='H';
-    std::map<std::string,std::pair<uint64_t,uint64_t>> daily;
     Keys statsPrevious{};
     const uint64_t started=GetTickCount64();
 
     explicit App():model(config("config.json")){
         surface.reset(W,H);
         loadUi();
+        selectDay(todayKey());
         scaleMap.prepare(W,H,winW(),winH());
         if(scalePercent!=100) scaledSurface.reset(winW(),winH());
         uiFont=CreateFontW(-13,0,0,0,FW_NORMAL,FALSE,FALSE,FALSE,
@@ -704,10 +727,6 @@ struct App {
             }
             if(cfg.isMember("showStats") && cfg["showStats"].isBool())
                 showStats=cfg["showStats"].asBool();
-            if(cfg.isMember("keys") && cfg["keys"].isUInt64())
-                keyCount=cfg["keys"].asUInt64();
-            if(cfg.isMember("clicks") && cfg["clicks"].isUInt64())
-                clickCount=cfg["clicks"].asUInt64();
             if(cfg.isMember("daily") && cfg["daily"].isObject()){
                 const auto& rows=cfg["daily"];
                 for(const auto& date:rows.getMemberNames()){
@@ -853,20 +872,20 @@ struct App {
             statsArmed=true;
             return false;
         }
-        uint64_t beforeKeys=keyCount,beforeClicks=clickCount;
+        const bool rolled=selectDay(todayKey());
         bool changed=countInputEdges(down,statsPrevious,keyCount,clickCount);
         if(changed){
-            auto& record=daily[todayKey()];
-            record.first+=keyCount-beforeKeys;
-            record.second+=clickCount-beforeClicks;
+            daily[day]={keyCount,clickCount};
             while(daily.size()>180) daily.erase(daily.begin());
+        }
+        if(changed || rolled){
             uiDirty=true;
             updateSettingsCounts();
             updateDailyList();
         }
         uint64_t now=GetTickCount64();
         if(uiDirty && now-lastSave>=5000) saveUi();
-        return changed;
+        return changed || rolled;
     }
     void refresh(bool force=false){
         Keys keys{};
@@ -1040,7 +1059,7 @@ struct App {
         add(L"STATIC",L"%",0,ID_SCALE_UNIT,288,95,18,20);
         add(L"STATIC",L"50%",0,0,18,118,40,16);
         add(L"STATIC",L"200%",0,0,178,118,46,16);
-        add(L"BUTTON",L"显示键盘 / 鼠标点击统计",BS_AUTOCHECKBOX|WS_GROUP,ID_STATS_SHOW,18,136,300,22);
+        add(L"BUTTON",L"显示今日键盘 / 鼠标点击统计",BS_AUTOCHECKBOX|WS_GROUP,ID_STATS_SHOW,18,136,300,22);
         CheckDlgButton(settings,ID_STATS_SHOW,showStats?BST_CHECKED:BST_UNCHECKED);
         add(L"STATIC",L"隐藏/显示统计快捷键",0,0,18,168,155,20);
         std::wstring hotkeyLabel=hotkeyText(hideHotkeyMods,hideHotkeyVk);

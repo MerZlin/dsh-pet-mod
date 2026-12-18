@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T07:26:16Z",
+  "generated_at": "2026-12-18T11:11:02Z",
   "items": [
     {
       "id": "fun.travel",
@@ -560,16 +560,16 @@
       "id": "fun.bongo-feiyu",
       "kind": "feature_mod",
       "name": "肥鱼 Bongo Cat（功能扩展）",
-      "version": "1.0.0",
-      "summary": "内置 Bongo Cat Mver 与女仆 DeepSeek 娘（肥鱼）Q版双模式皮肤：支持键鼠追踪与纯键盘双爪拍桌、4 套表情差分（Alt+1~4）与透明桌宠置顶，支持桌宠右键与设置页一键启停切换。",
-      "released_at": "2026-12-16T18:13:54Z",
+      "version": "1.6.0",
+      "summary": "肥鱼 Mver 特供版，支持短袖快速拍键、双手键盘、鼠标跟随、每日键鼠统计和四套动态表情。",
+      "released_at": "2026-12-18T11:11:02Z",
       "files": [
         {
-          "filename": "fun.bongo-feiyu-1.0.0.zip",
-          "size": 15974933,
-          "sha256": "fd577023e34a469fce593a67fbfc940b75e1bbaf0fc04496fd11556d6fd8b5f4",
+          "filename": "fun.bongo-feiyu-1.6.0.zip",
+          "size": 7828940,
+          "sha256": "2543ec0cf75a18b7d2d2bea9a9426f365c3bb9ddc0e4deefdc14bd53cd8d9e6a",
           "urls": [
-            "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.0.0/fun.bongo-feiyu-1.0.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.6.0/fun.bongo-feiyu-1.6.0.zip"
           ]
         }
       ],
@@ -583,7 +583,7 @@
         "官方"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.0.0"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.6.0"
       },
       "meta": {
         "mod_id": "fun.bongo-feiyu",
@@ -600,16 +600,16 @@
       "id": "bongo-feiyu-standalone",
       "kind": "standalone_dlc",
       "name": "肥鱼 Bongo Cat · 独立桌面版",
-      "version": "1.1.0",
-      "summary": "基于 ayangweb BongoCat 2.4.1，含肥鱼键鼠与双手键盘模型。首次启动请在模型库导入「肥鱼模型」下的对应文件夹。",
-      "released_at": "2026-12-17T07:26:16Z",
+      "version": "1.6.0",
+      "summary": "Mver Lite 独立版，内置键鼠与双手键盘模式，支持快速拍键、每日统计、缩放和快捷键。更新前请退出旧版。",
+      "released_at": "2026-12-18T11:11:02Z",
       "files": [
         {
-          "filename": "BongoFeiyu-windows-x64-v1.1.0.zip",
-          "size": 17900803,
-          "sha256": "cf2fff988bec955938be1c8d7ddb0c01fe89ec55caf0d633b56797ec114ad2ea",
+          "filename": "BongoFeiyu-Mver-Lite-windows-x64-v1.6.0.zip",
+          "size": 7810789,
+          "sha256": "493168849560cc33acf230e001821375dd7e6596e0322e3557c1565eafd3d1b3",
           "urls": [
-            "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.1.0/BongoFeiyu-windows-x64-v1.1.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.6.0/BongoFeiyu-Mver-Lite-windows-x64-v1.6.0.zip"
           ]
         }
       ],
@@ -621,10 +621,11 @@
         "官方"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.1.0"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.6.0"
       },
       "meta": {
-        "launch_exe": "bongocat-app.exe"
+        "launch_exe": "Bongo Cat Mver.exe",
+        "preserve_paths": ["ui.json"]
       }
     }
   ]

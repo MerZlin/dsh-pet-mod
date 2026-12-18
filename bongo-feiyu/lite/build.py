@@ -164,7 +164,7 @@ for i, p in enumerate(pixels):
 sheet.save(work / "preview.png")
 
 
-version = "1.5.0"
+version = "1.6.0"
 runtime = {name: path.read_bytes() for name, path in images.items()}
 runtime.update({name.name: text(name) for name in skin.glob("config*.json")})
 runtime[EXE] = (work / EXE).read_bytes()
@@ -182,7 +182,7 @@ docs = {
 manifest = json.loads(text(MOD / "mod.json"))
 manifest.update(
     version=version,
-    summary_zh="肥鱼 Mver 特供版，支持键鼠跟随、双手键盘、呼吸眨眼、四套动态表情与透明置顶。",
+    summary_zh="肥鱼 Mver 特供版，支持短袖快速拍键、双手键盘、鼠标跟随、每日键鼠统计和四套动态表情。",
 )
 mod = {
     "mod.json": (json.dumps(manifest, indent=2, ensure_ascii=False) + "\n").encode(),

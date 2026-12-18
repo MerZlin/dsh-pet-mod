@@ -180,6 +180,14 @@ static void checkScaleInput(){
 }
 
 int main(int argc, char** argv){
+    DailyCounts counts;
+    counts.daily["2026-12-17"]={123,45};
+    assert(counts.selectDay("2026-12-17"));
+    assert(counts.keyCount==123 && counts.clickCount==45);
+    assert(counts.selectDay("2026-12-18"));
+    assert(!counts.keyCount && !counts.clickCount);
+    assert(!counts.selectDay("2026-12-18"));
+    assert(counts.daily.at("2026-12-17").first==123);
     checkInputStats();
     checkScaling();
     checkStatsOverlay();
@@ -200,6 +208,13 @@ int main(int argc, char** argv){
         assert(m.advance({},58));
         assert(!m.advance({},58));
         sample();
+        Keys tapKey{};
+        tapKey['A']=true;
+        m.advance(tapKey,58,100);
+        assert(m.state.reachLeft>0);
+        m.advance(tapKey,58,150);
+        assert(m.state.reachLeft==0);
+        m.advance({},58,190);
         for(size_t i=0;i<m.lights.size();++i){
             Keys k{};
             for(int vk:m.lights[i].combo) k[vk]=true;
@@ -245,6 +260,7 @@ int main(int argc, char** argv){
         m.advance(k,58);
         if(mode==1) assert(m.state.left!=first);
         else assert(m.state.left==first && m.state.right>=0);
+        m.advance(k,58,48);
         sample();
         k['P']=false;
         m.advance(k,58);

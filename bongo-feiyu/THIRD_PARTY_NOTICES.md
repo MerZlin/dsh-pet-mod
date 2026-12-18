@@ -2,7 +2,9 @@
 
 本项目为独立皮肤与 PetCore 集成。角色与二创素材归各自权利人，代码许可不包含角色形象、商标、字体和第三方二进制的再授权。
 
-## Bongo Cat Mver v0.1.6
+v1.6.0 的短袖和拍键效果由本项目依据用户提供的袖口参考图绘制。独立版和扩展都使用 `lite/feiyu.cpp` 构建的 Win32 渲染器，沿用 Mver 的键位配置并链接 JsonCpp。
+
+## Bongo Cat Mver v0.1.6（旧版分发）
 
 - 源码与版权声明来自 https://github.com/MMmmmoko/Bongo-Cat-Mver 。
 - Windows x64 上游包为 `bongo_cat_mver_0.1.6_64.zip`，发布标签 `v1.6.0`。
