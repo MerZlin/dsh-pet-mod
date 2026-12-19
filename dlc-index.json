@@ -1,7 +1,196 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T15:59:33Z",
+  "generated_at": "2026-12-19T16:35:06Z",
   "items": [
+    {
+      "id": "feiyu-hd-work",
+      "kind": "character_pack",
+      "name": "肥鱼 · 专注工作",
+      "version": "1.0.0",
+      "summary": "轻量高清 · 原生 640×360 / 24 fps，9 段透明动画。写代码、原地敲击桌面互动、原地小憩沉眠、下五子棋，自带待机、点击、移动和拖拽，独立切换，不覆盖原角色。",
+      "released_at": "2026-12-19T16:35:06Z",
+      "files": [
+        {
+          "filename": "feiyu-hd-work-1.0.0.zip",
+          "size": 34457692,
+          "sha256": "30dea28bfe0a27200b661aff88577e92831a025a148bb09d1a0f01527d61ad3c",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/feiyu-hd-v1.0.0/feiyu-hd-work-1.0.0.zip"
+          ],
+          "prefer_parts": true,
+          "parts": [
+            {
+              "filename": "feiyu-hd-work-1.0.0.zip.part01",
+              "size": 16777216,
+              "sha256": "d564dc168475febdeb1ae82a5721f3d00a9f763235c70a600e66a089d8bc98e3",
+              "urls": [
+                "https://cdn.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-work-1.0.0.zip.part01",
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-work-1.0.0.zip.part01",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-work-1.0.0.zip.part01"
+              ]
+            },
+            {
+              "filename": "feiyu-hd-work-1.0.0.zip.part02",
+              "size": 16777216,
+              "sha256": "db7a56b0024f99336065c3aa77126b83278c2c6a52cbcb20b0b6e10d16cc2e72",
+              "urls": [
+                "https://cdn.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-work-1.0.0.zip.part02",
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-work-1.0.0.zip.part02",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-work-1.0.0.zip.part02"
+              ]
+            },
+            {
+              "filename": "feiyu-hd-work-1.0.0.zip.part03",
+              "size": 903260,
+              "sha256": "c036ef36c63f7ad47ede52e8c107d709ac053c631fae780cbc4ab2aff4af14d4",
+              "urls": [
+                "https://cdn.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-work-1.0.0.zip.part03",
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-work-1.0.0.zip.part03",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-work-1.0.0.zip.part03"
+              ]
+            }
+          ]
+        }
+      ],
+      "min_core_version": ">=0.5.0,<1.0.0",
+      "tags": [
+        "轻量高清",
+        "肥鱼",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/feiyu-hd-v1.0.0"
+      },
+      "meta": {
+        "character": "feiyu-hd-work"
+      }
+    },
+    {
+      "id": "feiyu-hd-play",
+      "kind": "character_pack",
+      "name": "肥鱼 · 午后游乐",
+      "version": "1.0.0",
+      "summary": "轻量高清 · 原生 640×360 / 24 fps，10 段透明动画。可爱宅舞、原地专心玩魔方、原地蹲下玩玩具汽车、三球抛接、原地跳跃抓碎头顶物品，自带待机、点击、移动和拖拽，独立切换，不覆盖原角色。",
+      "released_at": "2026-12-19T16:35:06Z",
+      "files": [
+        {
+          "filename": "feiyu-hd-play-1.0.0.zip",
+          "size": 39762622,
+          "sha256": "76361227ae31c0354e23349a9ffd04008c812ddbebd1c95bdbeab5bfeb16689f",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/feiyu-hd-v1.0.0/feiyu-hd-play-1.0.0.zip"
+          ],
+          "prefer_parts": true,
+          "parts": [
+            {
+              "filename": "feiyu-hd-play-1.0.0.zip.part01",
+              "size": 16777216,
+              "sha256": "d564dc168475febdeb1ae82a5721f3d00a9f763235c70a600e66a089d8bc98e3",
+              "urls": [
+                "https://cdn.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-play-1.0.0.zip.part01",
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-play-1.0.0.zip.part01",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-play-1.0.0.zip.part01"
+              ]
+            },
+            {
+              "filename": "feiyu-hd-play-1.0.0.zip.part02",
+              "size": 16777216,
+              "sha256": "56fff776a38919b786ce292214fc8a254675eab26b0ac617e4cc7050d514e2d5",
+              "urls": [
+                "https://cdn.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-play-1.0.0.zip.part02",
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-play-1.0.0.zip.part02",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-play-1.0.0.zip.part02"
+              ]
+            },
+            {
+              "filename": "feiyu-hd-play-1.0.0.zip.part03",
+              "size": 6208190,
+              "sha256": "fc9007292f8fad1a24f2c9ed392c494479c390c31bc9ecec5102f8599b21e7b5",
+              "urls": [
+                "https://cdn.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-play-1.0.0.zip.part03",
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-play-1.0.0.zip.part03",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-play-1.0.0.zip.part03"
+              ]
+            }
+          ]
+        }
+      ],
+      "min_core_version": ">=0.5.0,<1.0.0",
+      "tags": [
+        "轻量高清",
+        "肥鱼",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/feiyu-hd-v1.0.0"
+      },
+      "meta": {
+        "character": "feiyu-hd-play"
+      }
+    },
+    {
+      "id": "feiyu-hd-food",
+      "kind": "character_pack",
+      "name": "肥鱼 · 美食时光",
+      "version": "1.0.0",
+      "summary": "轻量高清 · 原生 640×360 / 24 fps，10 段透明动画。吃午餐、吃Token、吃大闸蟹、吃冰淇淋融化、中秋赏月吃月饼，自带待机、点击、移动和拖拽，独立切换，不覆盖原角色。",
+      "released_at": "2026-12-19T16:35:06Z",
+      "files": [
+        {
+          "filename": "feiyu-hd-food-1.0.0.zip",
+          "size": 39803131,
+          "sha256": "06ddcf586813954af7333f10b7183ed1346f4aa4c77e1bee2d82ff28aad583b1",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/feiyu-hd-v1.0.0/feiyu-hd-food-1.0.0.zip"
+          ],
+          "prefer_parts": true,
+          "parts": [
+            {
+              "filename": "feiyu-hd-food-1.0.0.zip.part01",
+              "size": 16777216,
+              "sha256": "d564dc168475febdeb1ae82a5721f3d00a9f763235c70a600e66a089d8bc98e3",
+              "urls": [
+                "https://cdn.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-food-1.0.0.zip.part01",
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-food-1.0.0.zip.part01",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-food-1.0.0.zip.part01"
+              ]
+            },
+            {
+              "filename": "feiyu-hd-food-1.0.0.zip.part02",
+              "size": 16777216,
+              "sha256": "3ddd6c2f701b3bd129df838d5dc1e5e4504831e49267f8ffea2f6d57e51a2283",
+              "urls": [
+                "https://cdn.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-food-1.0.0.zip.part02",
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-food-1.0.0.zip.part02",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-food-1.0.0.zip.part02"
+              ]
+            },
+            {
+              "filename": "feiyu-hd-food-1.0.0.zip.part03",
+              "size": 6248699,
+              "sha256": "f79e720689a32102f27fd983a12c83b56a69e54f12c51bb9e5ddb6d450dd016a",
+              "urls": [
+                "https://cdn.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-food-1.0.0.zip.part03",
+                "https://fastly.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-food-1.0.0.zip.part03",
+                "https://gcore.jsdelivr.net/gh/MerZlin/dsh-pet-mod@ca4a2ff2ccd10ef61e6482a57af79518a05f8470/feiyu-hd-food-1.0.0.zip.part03"
+              ]
+            }
+          ]
+        }
+      ],
+      "min_core_version": ">=0.5.0,<1.0.0",
+      "tags": [
+        "轻量高清",
+        "肥鱼",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/feiyu-hd-v1.0.0"
+      },
+      "meta": {
+        "character": "feiyu-hd-food"
+      }
+    },
     {
       "id": "fun.travel",
       "kind": "feature_mod",

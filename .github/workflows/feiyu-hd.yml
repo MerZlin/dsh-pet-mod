@@ -1,0 +1,53 @@
+name: Publish Feiyu HD packs
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/feiyu-hd.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish-journal-dlc
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          path: chunks
+          ref: ca4a2ff2ccd10ef61e6482a57af79518a05f8470
+      - name: Assemble and verify the three downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, pathlib, hashlib, zipfile
+          packs=json.loads(pathlib.Path('packs-index.json').read_text())['packs']
+          assert len(packs)==3
+          for pack in packs:
+              target=pathlib.Path(pack['filename'])
+              assert target.name==str(target) and target.name.startswith('feiyu-hd-')
+              with target.open('wb') as fp:
+                  for f in pack['parts']:
+                      data=(pathlib.Path('chunks')/f['filename']).read_bytes()
+                      assert len(data)==f['size'] and hashlib.sha256(data).hexdigest()==f['sha256']
+                      fp.write(data)
+              assert target.stat().st_size==pack['size'] and hashlib.sha256(target.read_bytes()).hexdigest()==pack['sha256']
+              with zipfile.ZipFile(target) as z:
+                  assert z.testzip() is None and 'videos/manifest.json' in z.namelist()
+          PY
+          tag=feiyu-hd-v1.0.0
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --target "$GITHUB_SHA" --latest=false --title '肥鱼轻量高清素材包 1.0.0' --notes '专注工作、午后游乐、美食时光。每包 9 至 10 段 640×360 透明动画，24 fps。可通过资源与 DLC 直接下载并切换，原角色保留。' feiyu-hd-*.zip
+          fi
+          gh release download "$tag" -D check -p '*.zip'
+          for file in feiyu-hd-*.zip; do cmp "$file" "check/$file"; done
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          gh release upload packs-v1 dlc-index.json packs-index.json --clobber
+          gh release download packs-v1 -D check -p '*index.json'
+          cmp dlc-index.json check/dlc-index.json
+          cmp packs-index.json check/packs-index.json
+          git tag dlc-feiyu-hd-verified-v1 "$GITHUB_SHA"
+          git push origin refs/tags/dlc-feiyu-hd-verified-v1
