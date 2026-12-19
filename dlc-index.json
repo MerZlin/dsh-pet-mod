@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T11:11:02Z",
+  "generated_at": "2026-12-19T15:59:33Z",
   "items": [
     {
       "id": "fun.travel",
       "kind": "feature_mod",
       "name": "旅行肥鱼（功能扩展）",
-      "version": "2.1.0",
-      "summary": "旅行青蛙式桌宠远游与居家小屋玩法：串门 10 位 AI 娘与伙伴、见证事件、小屋家具互动与明信片图鉴。",
-      "released_at": "2026-12-16T17:00:37Z",
+      "version": "2.2.0",
+      "summary": "旅行肥鱼手账加入手绘货架和双槽行囊，修正小屋移动朝向，保留原有明信片与好友进度。",
+      "released_at": "2026-12-19T15:57:33Z",
       "files": [
         {
-          "filename": "fun.travel-2.1.0.zip",
-          "size": 3072915,
-          "sha256": "603925351383b04f5ed62baca7ccb31ea08b1fe2cca3f2bfbe2d7a985c8f924d",
+          "filename": "fun.travel-2.2.0.zip",
+          "size": 3296896,
+          "sha256": "615de04ba45ceb35714e0d1e60071fbc89154e3b07b1e0858ecb9950dd5fb4bd",
           "urls": [
-            "https://github.com/MerZlin/dsh-pet-mod/releases/download/travel-feiyu-v2.1.0/fun.travel-2.1.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/travel-feiyu-v2.2.0/fun.travel-2.2.0.zip"
           ]
         }
       ],
@@ -26,7 +26,7 @@
         "官方"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/travel-feiyu-v2.1.0"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/travel-feiyu-v2.2.0"
       },
       "meta": {
         "mod_id": "fun.travel",
@@ -465,16 +465,16 @@
       "id": "travel-feiyu-standalone",
       "kind": "standalone_dlc",
       "name": "旅行肥鱼 · 独立桌面版",
-      "version": "2.1.0",
-      "summary": "旅行肥鱼 Windows 独立小游戏版（含完整手绘小屋、22 种食物素材与 30 种奇遇明信片，可直接启动运行）。",
-      "released_at": "2026-12-16T17:00:37Z",
+      "version": "2.2.0",
+      "summary": "旅行肥鱼 Windows 独立版，含手绘小屋、双槽背包、杂货铺和福引。",
+      "released_at": "2026-12-19T15:57:34Z",
       "files": [
         {
-          "filename": "TravelFeiyu-windows-x64-v2.1.0.zip",
-          "size": 73971188,
-          "sha256": "e2efe54707e3c8f6863dca874673e4c96be0e108e425a7fc70a7ec2f43424a1e",
+          "filename": "TravelFeiyu-windows-x64-v2.2.0.zip",
+          "size": 72642841,
+          "sha256": "70c76f93945798c51e8fd0fa03d2e85d227b1684657d76271ffc22ecc8681190",
           "urls": [
-            "https://github.com/MerZlin/dsh-pet-mod/releases/download/travel-feiyu-v2.1.0/TravelFeiyu-windows-x64-v2.1.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/travel-feiyu-v2.2.0/TravelFeiyu-windows-x64-v2.2.0.zip"
           ]
         }
       ],
@@ -486,7 +486,7 @@
         "官方"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/travel-feiyu-v2.1.0"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/travel-feiyu-v2.2.0"
       },
       "meta": {
         "launch_exe": "TravelFeiyu.exe"
@@ -560,16 +560,16 @@
       "id": "fun.bongo-feiyu",
       "kind": "feature_mod",
       "name": "肥鱼 Bongo Cat（功能扩展）",
-      "version": "1.6.0",
-      "summary": "肥鱼 Mver 特供版，支持短袖快速拍键、双手键盘、鼠标跟随、每日键鼠统计和四套动态表情。",
-      "released_at": "2026-12-18T11:11:02Z",
+      "version": "1.9.4",
+      "summary": "肥鱼 Bongo Cat 九套形象与连袖，支持键鼠、双手拍键、换装和每日统计。",
+      "released_at": "2026-12-19T15:32:24Z",
       "files": [
         {
-          "filename": "fun.bongo-feiyu-1.6.0.zip",
-          "size": 7828940,
-          "sha256": "2543ec0cf75a18b7d2d2bea9a9426f365c3bb9ddc0e4deefdc14bd53cd8d9e6a",
+          "filename": "fun.bongo-feiyu-1.9.4.zip",
+          "size": 15911319,
+          "sha256": "47ee36a83c9c57eb20ad90523e8fd3c9d469d432683518ae685fd9bcab007b2d",
           "urls": [
-            "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.6.0/fun.bongo-feiyu-1.6.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.9.4/fun.bongo-feiyu-1.9.4.zip"
           ]
         }
       ],
@@ -583,7 +583,7 @@
         "官方"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.6.0"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.9.4"
       },
       "meta": {
         "mod_id": "fun.bongo-feiyu",
@@ -600,16 +600,16 @@
       "id": "bongo-feiyu-standalone",
       "kind": "standalone_dlc",
       "name": "肥鱼 Bongo Cat · 独立桌面版",
-      "version": "1.6.0",
-      "summary": "Mver Lite 独立版，内置键鼠与双手键盘模式，支持快速拍键、每日统计、缩放和快捷键。更新前请退出旧版。",
-      "released_at": "2026-12-18T11:11:02Z",
+      "version": "1.9.4",
+      "summary": "Mver Lite 独立版，九套形象、六套主题外设、双手拍键与每日统计。更新前请退出旧版。",
+      "released_at": "2026-12-19T15:32:24Z",
       "files": [
         {
-          "filename": "BongoFeiyu-Mver-Lite-windows-x64-v1.6.0.zip",
-          "size": 7810789,
-          "sha256": "493168849560cc33acf230e001821375dd7e6596e0322e3557c1565eafd3d1b3",
+          "filename": "BongoFeiyu-Mver-Lite-windows-x64-v1.9.4.zip",
+          "size": 15902654,
+          "sha256": "57082ed154beadaef91ea71dfabe02085caaee856dc9a596dded111ecda0097b",
           "urls": [
-            "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.6.0/BongoFeiyu-Mver-Lite-windows-x64-v1.6.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/bongo-feiyu-v1.9.4/BongoFeiyu-Mver-Lite-windows-x64-v1.9.4.zip"
           ]
         }
       ],
@@ -621,11 +621,13 @@
         "官方"
       ],
       "links": {
-        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.6.0"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.9.4"
       },
       "meta": {
         "launch_exe": "Bongo Cat Mver.exe",
-        "preserve_paths": ["ui.json"]
+        "preserve_paths": [
+          "ui.json"
+        ]
       }
     }
   ]
