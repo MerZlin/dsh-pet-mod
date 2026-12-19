@@ -1897,7 +1897,6 @@ class TravelJournalDialog(QDialog):
             self.wall_picker_card.hide()
 
     def _refresh_shop_view(self, home: dict[str, Any]) -> None:
-        cat = self.runtime.catalog()
         clovers = int(home.get("clovers", 0) or 0)
         tickets = int(home.get("tickets", 0) or 0)
         stats = home.get("stats") or {}
