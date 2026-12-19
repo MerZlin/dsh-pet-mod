@@ -1,0 +1,46 @@
+name: Verify Travel and Bongo downloads and publish DLC index
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-journal-dlc.yml']
+permissions:
+  contents: write
+concurrency: publish-journal-dlc
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify all five release downloads before updating packs-v1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir verify
+          cd verify
+          gh release download bongo-feiyu-v1.9.4 --pattern '*.zip'
+          gh release download travel-feiyu-v2.2.0 --pattern '*.zip' --pattern '*.apk'
+          python3 - <<'PY'
+          import pathlib, hashlib, json, zipfile
+          items = json.loads(pathlib.Path('../dlc-index.json').read_text())['items']
+          files = {x['filename']: x['sha256'] for i in items if i['id'] in ('fun.travel','travel-feiyu-standalone','fun.bongo-feiyu','bongo-feiyu-standalone') for x in i['files']}
+          assert len(files) == 4
+          files['TravelFeiyu-android-v2.2.0.apk'] = '55625746aac5f088dc4b6068bf9d4e909033457e71884d1062f05bb3c7d39bf5'
+          for filename, expected in files.items():
+              path = pathlib.Path(filename)
+              assert path.name == filename
+              assert hashlib.sha256(path.read_bytes()).hexdigest() == expected, filename
+              with zipfile.ZipFile(path) as archive:
+                  assert archive.testzip() is None, filename
+              print(filename, expected)
+          PY
+          cd ..
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          gh release upload packs-v1 dlc-index.json packs-index.json --clobber
+          gh release download packs-v1 -D verify --pattern '*index.json'
+          cmp dlc-index.json verify/dlc-index.json
+          cmp packs-index.json verify/packs-index.json
+          git tag dlc-travel-2.2.0-bongo-1.9.4 "$GITHUB_SHA"
+          git push origin refs/tags/dlc-travel-2.2.0-bongo-1.9.4
