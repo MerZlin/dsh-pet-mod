@@ -18,7 +18,7 @@
 #include <vector>
 
 namespace {
-constexpr int W=612, H=354;
+constexpr int W=612, deskY=24, H=354+deskY;
 constexpr UINT trayMessage=WM_APP+1;
 const std::map<std::string,int> ids{
 #include <sprites.inc>
@@ -310,10 +310,16 @@ struct Layer {
     uint64_t since=0;
 };
 using Layers=std::vector<Layer>;
-int update(Layers& layers,const Keys& keys,uint64_t tick){
+struct Binding {
+    Combo combo;
+    uint64_t since=0;
+};
+using Bindings=std::vector<Binding>;
+template<typename Sequence>
+int update(Sequence& layers,const Keys& keys,uint64_t tick){
     int last=-1;
     for(size_t i=0;i<layers.size();++i){
-        Layer& layer=layers[i];
+        auto& layer=layers[i];
         if(!pressed(keys,layer.combo)){layer.since=0;continue;}
         if(!layer.since) layer.since=tick;
         if(last<0 || layer.since>layers[last].since) last=int(i);
@@ -341,35 +347,77 @@ int faceFrame(int face,uint64_t elapsed){
     return cycle[face][(elapsed/speed[face])%8];
 }
 
+#include "arm_motion.h"
+
 struct State {
-    int reachLeft=0,reachRight=0;
+    HandPose leftPose,rightPose;
     int dy8=0,frame=0;
-    int pose=58,face=-1,left=-1,right=-1;
+    Point grip;
+    int face=-1,left=-1,right=-1;
     uint64_t lights=0;
     unsigned buttons=0;
     bool operator==(const State& o) const {
-        return dy8==o.dy8 && frame==o.frame && pose==o.pose && face==o.face && left==o.left && right==o.right &&
-               reachLeft==o.reachLeft && reachRight==o.reachRight && lights==o.lights && buttons==o.buttons;
+        return dy8==o.dy8 && frame==o.frame && grip==o.grip && face==o.face && left==o.left && right==o.right &&
+               leftPose==o.leftPose && rightPose==o.rightPose && lights==o.lights && buttons==o.buttons;
     }
+};
+struct Outfit {
+    const char* key;
+    const wchar_t* label;
+    const char* theme;
+};
+constexpr Outfit wardrobe[]={
+    {"feiyu",L"肥鱼 · 女仆",""},
+    {"feiyu_winter",L"肥鱼 · 鲸鱼毛衣",""},
+    {"gpt",L"GPT · 白龙","gpt/"},
+    {"gpt_winter",L"GPT · 贝雷帽冬装","gpt/"},
+    {"grok",L"Grok · 黑金礼服","grok/"},
+    {"starcat",L"星猫 · 星辉异瞳","starcat/"},
+    {"marigold",L"橙花 · 礼裙","marigold/"},
+    {"feiyu_hat",L"肥鱼 · 鲸鱼礼帽",""},
+    {"nightcat",L"黑猫 · 睡眠眼罩","nightcat/"}
+};
+struct Look {
+    int index=0;
+    bool purple=false;
+    explicit Look(const Json::Value& ui){
+        if(!ui.isObject()) return;
+        if(ui["outfit"].isString()){
+            for(size_t i=0;i<std::size(wardrobe);++i)
+                if(ui["outfit"].asString()==wardrobe[i].key) index=int(i);
+        }
+        purple=ui["gptPurpleEyes"].isBool() && ui["gptPurpleEyes"].asBool();
+    }
+    Look()=default;
+    std::string prefix() const {return index?std::string(wardrobe[index].key)+"/":"";}
+    std::string theme() const {return wardrobe[index].theme;}
+    bool dragon() const {return theme()=="gpt/";}
 };
 struct Model {
     bool standard=false,keep=true,desktop=true,top=true;
     int interval=16;
-    Layers lights,left,right,faces;
-    Sprite body{"motion/body"};
+    Layers lights,faces;
+    Bindings left,right;
+    Sprite body,deck;
+    ArmArt art;
+    std::array<Point,117> offsets{};
     std::array<ShiftedSprite,33> bodyShifts;
-    std::vector<Sprite> base,mouse,sleeves,blinks,animated;
+    std::vector<Sprite> blinks,animated;
     uint64_t faceStart=0;
-    uint64_t leftStart=0,rightStart=0;
+    HandMotion leftMotion,rightMotion;
     int pendingFace=-2,menuFace=-1;
     std::array<Combo,3> buttons;
-    std::array<POINT,117> offsets{};
     Combo clear;
     std::vector<int> watched;
     State state;
     uint64_t tick=0;
 
-    explicit Model(const Json::Value& cfg){
+    explicit Model(const Json::Value& cfg,Look look={}):
+        body(look.prefix()+(look.dragon() && look.purple?"motion/purple":"motion/body")),
+        deck(look.theme()+(cfg["mode"].asInt()==1?"motion/standard":"motion/keyboard")),
+        art(look.prefix(),look.theme()){
+        const std::string outfit=look.prefix(), theme=look.theme();
+        const std::string expr=outfit+"expression/";
         const int mode=cfg["mode"].asInt();
         if(mode!=1 && mode!=2) throw std::runtime_error("Expected Mver mode 1 or 2");
         standard=mode==1;
@@ -390,37 +438,46 @@ struct Model {
         auto load=[&](Layers& layers,std::string name,int count){
             const auto& list=section[name];
             if(!list.isArray() || int(list.size())!=count) throw std::runtime_error("Incompatible preset: "+name);
-            for(const auto& item:list)
-                layers.push_back({Sprite(dir+name+"/"+std::to_string(layers.size())),binding(item)});
+            for(const auto& item:list){
+                const std::string id=std::to_string(layers.size());
+                std::string path=(name=="keyboard"?theme:outfit)+dir+name+"/"+id;
+                if(name=="face" && look.index) path=expr+id+"-0";
+                layers.push_back({Sprite(path),binding(item)});
+            }
         };
         load(lights,"keyboard",standard?52:30);
         load(faces,"face",4);
-        for(int i=1;i<=2;++i)
-            blinks.emplace_back("motion/blink"+std::to_string(i));
+        // All resting faces are part of the portrait. Only eyelid patches animate.
+        if(look.index){
+            std::string idle=expr+(look.dragon() && !look.purple?"blank":"idle");
+            for(int i=1;i<3;++i) blinks.emplace_back(idle+std::to_string(i));
+        }else{
+            for(int i=1;i<=2;++i) blinks.emplace_back("motion/blink"+std::to_string(i));
+        }
         for(int i=0;i<4;++i)
             for(int j=1;j<=3;++j)
-                animated.emplace_back("motion/face"+std::to_string(i)+"-"+std::to_string(j));
+                animated.emplace_back((look.index?expr:"motion/face")+std::to_string(i)+"-"+std::to_string(j));
+        auto bindArm=[&](Bindings& arm,const char* name,size_t count){
+            const auto& list=section[name];
+            if(!list.isArray() || list.size()!=count) throw std::runtime_error(std::string("Incompatible arm preset: ")+name);
+            for(const auto& item:list) arm.push_back({binding(item)});
+        };
         if(standard){
-            base.emplace_back("motion/standard");
-            base.emplace_back(dir+"up");
-            load(left,"hand",52);
-            mouse.emplace_back(dir+"mouse");
-            for(auto name:{"mouse_left","mouse_right","mouse_side"}){
-                buttons[mouse.size()-1]=binding(section[name]);
-                mouse.emplace_back(dir+name);
-            }
+            bindArm(left,"hand",std::size(handGoals)-1);
+            int button=0;
+            for(auto name:{"mouse_left","mouse_right","mouse_side"})
+                buttons[button++]=binding(section[name]);
             const auto& values=section["mouse_offsets"];
-            if(values.size()!=117) throw std::runtime_error("Invalid mouse offsets");
+            if(!values.isArray() || values.size()!=117) throw std::runtime_error("Invalid mouse offsets");
             for(int i=0;i<117;++i){
-                sleeves.emplace_back(dir+"sleeve/"+std::to_string(i));
-                offsets[i]={std::clamp(values[i][0].asInt(),-64,64),std::clamp(values[i][1].asInt(),-64,64)};
+                const auto& delta=values[i];
+                if(!delta.isArray() || delta.size()!=2 || !delta[0].isInt() || !delta[1].isInt())
+                    throw std::runtime_error("Invalid mouse offset");
+                offsets[i]={196.+std::clamp(delta[0].asInt(),-36,20),281.+std::clamp(delta[1].asInt(),-20,16)};
             }
         }else{
-            base.emplace_back("motion/keyboard");
-            base.emplace_back(dir+"lefthand/leftup");
-            base.emplace_back(dir+"righthand/rightup");
-            load(left,"lefthand",15);
-            load(right,"righthand",15);
+            bindArm(left,"lefthand",std::size(lefthandGoals)-1);
+            bindArm(right,"righthand",std::size(righthandGoals)-1);
         }
         std::sort(watched.begin(),watched.end());
         watched.erase(std::unique(watched.begin(),watched.end()),watched.end());
@@ -429,19 +486,25 @@ struct Model {
     void chooseFace(int index){
         if(index>=-1 && index<4) pendingFace=index;
     }
+    // Interpolate inside the original 13 by 9 pad. Both the physical mouse
+    // and the hand use the same subpixel position with no extra frame lag.
+    Point gripAt(double u,double v) const {
+        double x=std::clamp(u,0.,1.)*12,y=std::clamp(v,0.,1.)*8;
+        int i=std::min(11,int(x)),j=std::min(7,int(y)),n=j*13+i;
+        Point p=between(between(offsets[n],offsets[n+1],x-i),
+                        between(offsets[n+13],offsets[n+14],x-i),y-j);
+        return {std::round(p.x*16)/16,std::round(p.y*16)/16};
+    }
     bool advance(const Keys& keys,int pose,uint64_t now=0){
+        return advance(keys,offsets.at(pose),now);
+    }
+    bool advance(const Keys& keys,Point grip,uint64_t now){
+
         State next;
         next.left=update(left,keys,++tick);
         next.right=update(right,keys,tick);
-        // Slide the complete cel down over two ticks. Never stretch the cuff.
-        auto reach=[now](int key,int previous,uint64_t& start){
-            if(key<0) return 0;
-            if(key!=previous) start=now;
-            const auto elapsed=now-start;
-            return elapsed<14 ? 10 : elapsed<30 ? 3 : 0;
-        };
-        next.reachLeft=reach(next.left,state.left,leftStart);
-        next.reachRight=reach(next.right,state.right,rightStart);
+        next.leftPose=leftMotion.sample(next.left,standard ? handGoals : lefthandGoals,now);
+        if(!standard) next.rightPose=rightMotion.sample(next.right,righthandGoals,now);
         update(lights,keys,tick);
         for(size_t i=0;i<lights.size();++i)
             if(lights[i].since) next.lights|=uint64_t(1)<<i;
@@ -464,7 +527,7 @@ struct Model {
         constexpr double tau=6.28318530717958647692;
         next.dy8=int(std::lround(-16.0*std::sin(tau*double(now%4000)/4000.0)));
         if(standard){
-            next.pose=pose;
+            next.grip=grip;
             for(int i=0;i<3;++i)
                 if(pressed(keys,buttons[i])) next.buttons|=1u<<i;
         }
@@ -481,22 +544,19 @@ struct Model {
             const Sprite& cel=state.frame ? animated[3*state.face+state.frame-1] : faces[state.face].sprite;
             cel.drawShifted(pixels,state.dy8);
         }
-        base[0].draw(pixels);
-        if(standard){
-            auto p=offsets[state.pose];
-            mouse[0].draw(pixels,p.x,p.y);
-            for(int i=0;i<3;++i)
-                if(state.buttons&(1u<<i)) mouse[i+1].draw(pixels,p.x,p.y);
-            sleeves[state.pose].draw(pixels);
-        }
+        deck.draw(pixels);
         for(size_t i=0;i<lights.size();++i)
             if(state.lights&(uint64_t(1)<<i)) lights[i].sprite.draw(pixels);
-        if(!standard){
-            (state.right<0?base[2]:right[state.right].sprite).drawShifted(pixels,state.dy8-8*state.reachRight);
-            (state.left<0?base[1]:left[state.left].sprite).drawShifted(pixels,state.dy8-8*state.reachLeft);
-        }else{
-            (state.left<0?base[1]:left[state.left].sprite).draw(pixels,0,-state.reachLeft);
-        }
+        double breath=state.dy8/8.;
+        ArmPose leftArm=solveArm(1,state.leftPose.position(breath),false,breath);
+        ArmPose rightArm=solveArm(-1,standard?state.grip:state.rightPose.position(breath),standard,breath);
+        if(standard) art.drawMouse(pixels,rightArm,state.buttons);
+        else art.drawContact(pixels,rightArm,state.rightPose.contact());
+        art.drawContact(pixels,leftArm,state.leftPose.contact());
+        art.drawBoth(pixels,rightArm,leftArm,state.dy8,state.buttons,standard,
+                     state.rightPose.contact(),state.leftPose.contact());
+        art.touch(pixels,leftArm,1,state.leftPose.contact());
+        if(!standard) art.touch(pixels,rightArm,-1,state.rightPose.contact());
     }
 };
 Json::Value config(const char* file){
@@ -672,7 +732,18 @@ struct DailyCounts {
         return true;
     }
 };
+constexpr int ID_OUTFIT=213, ID_PURPLE=214;
+Json::Value readUi(){
+    std::ifstream f("ui.json");
+    Json::Value cfg;
+    std::string errors;
+    if(!f || !Json::parseFromStream(Json::CharReaderBuilder{},f,&cfg,&errors) || !cfg.isObject())
+        return Json::Value(Json::objectValue);
+    return cfg;
+}
+
 struct App : DailyCounts {
+    Look look;
     Model model;
     Surface surface;
     Surface scaledSurface;
@@ -696,9 +767,10 @@ struct App : DailyCounts {
     Keys statsPrevious{};
     const uint64_t started=GetTickCount64();
 
-    explicit App():model(config("config.json")){
+    explicit App():App(readUi()){}
+    explicit App(const Json::Value& ui):look(ui),model(config("config.json"),look){
         surface.reset(W,H);
-        loadUi();
+        loadUi(ui);
         selectDay(todayKey());
         scaleMap.prepare(W,H,winW(),winH());
         if(scalePercent!=100) scaledSurface.reset(winW(),winH());
@@ -714,44 +786,39 @@ struct App : DailyCounts {
     int winW() const {return std::max(1,(W*scalePercent+50)/100);}
     int winH() const {return std::max(1,(H*scalePercent+50)/100);}
 
-    void loadUi(){
-        std::ifstream f("ui.json");
-        if(!f) return;
-        Json::Value cfg;
-        std::string errors;
-        if(!Json::parseFromStream(Json::CharReaderBuilder{},f,&cfg,&errors)) return;
-        if(cfg.isObject()){
-            if(cfg.isMember("scale") && cfg["scale"].isInt()){
-                int value=cfg["scale"].asInt();
-                if(validScale(value)) scalePercent=value;
+    void loadUi(const Json::Value& cfg){
+        if(cfg.isMember("scale") && cfg["scale"].isInt()){
+            int value=cfg["scale"].asInt();
+            if(validScale(value)) scalePercent=value;
+        }
+        if(cfg.isMember("showStats") && cfg["showStats"].isBool())
+            showStats=cfg["showStats"].asBool();
+        if(cfg.isMember("daily") && cfg["daily"].isObject()){
+            const auto& rows=cfg["daily"];
+            for(const auto& date:rows.getMemberNames()){
+                const auto& row=rows[date];
+                if(row.isArray() && row.size()>=2 &&
+                   row[0].isUInt64() && row[1].isUInt64())
+                    daily[date]={row[0].asUInt64(),row[1].asUInt64()};
             }
-            if(cfg.isMember("showStats") && cfg["showStats"].isBool())
-                showStats=cfg["showStats"].asBool();
-            if(cfg.isMember("daily") && cfg["daily"].isObject()){
-                const auto& rows=cfg["daily"];
-                for(const auto& date:rows.getMemberNames()){
-                    const auto& row=rows[date];
-                    if(row.isArray() && row.size()>=2 &&
-                       row[0].isUInt64() && row[1].isUInt64())
-                        daily[date]={row[0].asUInt64(),row[1].asUInt64()};
-                }
-            }
-            if(cfg.isMember("hideHotkey") && cfg["hideHotkey"].isObject()){
-                const auto& hotkey=cfg["hideHotkey"];
-                if(hotkey["vk"].isInt() && hotkey["mods"].isInt()){
-                    int vk=hotkey["vk"].asInt();
-                    if(vk>=0 && vk<=254){
-                        hideHotkeyVk=vk;
-                        hideHotkeyMods=hotkey["mods"].asInt()&(MOD_ALT|MOD_CONTROL|MOD_SHIFT|MOD_WIN);
-                    }
+        }
+        if(cfg.isMember("hideHotkey") && cfg["hideHotkey"].isObject()){
+            const auto& hotkey=cfg["hideHotkey"];
+            if(hotkey["vk"].isInt() && hotkey["mods"].isInt()){
+                int vk=hotkey["vk"].asInt();
+                if(vk>=0 && vk<=254){
+                    hideHotkeyVk=vk;
+                    hideHotkeyMods=hotkey["mods"].asInt()&(MOD_ALT|MOD_CONTROL|MOD_SHIFT|MOD_WIN);
                 }
             }
         }
     }
-    void saveUi(){
+    bool saveUi(){
         std::ofstream f("ui.json",std::ios::binary|std::ios::trunc);
         if(f){
             f << "{\n  \"scale\": " << scalePercent
+              << ",\n  \"outfit\": \"" << wardrobe[look.index].key << "\""
+              << ",\n  \"gptPurpleEyes\": " << (look.purple?"true":"false")
               << ",\n  \"showStats\": " << (showStats?"true":"false")
               << ",\n  \"keys\": " << keyCount
               << ",\n  \"clicks\": " << clickCount
@@ -768,8 +835,10 @@ struct App : DailyCounts {
             if(!daily.empty()) f << "\n  ";
             f << "}\n}\n";
         }
-        uiDirty=false;
+        f.close();
+        uiDirty=!f;
         lastSave=GetTickCount64();
+        return !uiDirty;
     }
     std::wstring statsText() const {
         return L"键盘 "+std::to_wstring(keyCount)+L"\n鼠标 "+std::to_wstring(clickCount);
@@ -825,7 +894,7 @@ struct App : DailyCounts {
                RegisterHotKey(hwnd,HOTKEY_ID_HIDE,oldMods|MOD_NOREPEAT,oldVk))
                 hotkeyRegistered=true;
             MessageBoxW(settings?settings:hwnd,L"该快捷键已被其他程序占用，请换一个组合。",
-                L"肥鱼设置",MB_ICONWARNING);
+                L"Bongo Cat 设置",MB_ICONWARNING);
             return false;
         }
         if(vk) hotkeyRegistered=true;
@@ -860,7 +929,7 @@ struct App : DailyCounts {
         if(isDlcMode) return;
         if(!setAutostartEnabled(enabled))
             MessageBoxW(settings?settings:hwnd,L"无法修改开机自启设置，请检查当前用户权限。",
-                L"肥鱼设置",MB_ICONERROR);
+                L"Bongo Cat 设置",MB_ICONERROR);
         if(settings && IsWindow(settings))
             CheckDlgButton(settings,ID_AUTOSTART,autostartEnabled()?BST_CHECKED:BST_UNCHECKED);
     }
@@ -890,20 +959,20 @@ struct App : DailyCounts {
     void refresh(bool force=false){
         Keys keys{};
         for(int k:model.watched) keys[k]=GetAsyncKeyState(k)&0x8000;
-        int pose=58;
+        Point grip=model.offsets[58];
         if(model.standard){
             POINT p{};
             MONITORINFO info{};
             info.cbSize=sizeof(info);
             if(GetCursorPos(&p) && GetMonitorInfoW(MonitorFromPoint(p,MONITOR_DEFAULTTONEAREST),&info)){
                 RECT r=info.rcMonitor;
-                pose=std::clamp(MulDiv(p.x-r.left,12,r.right-r.left),0,12)
-                    +13*std::clamp(MulDiv(p.y-r.top,8,r.bottom-r.top),0,8);
+                grip=model.gripAt(double(p.x-r.left)/std::max(1L,r.right-r.left-1),
+                                  double(p.y-r.top)/std::max(1L,r.bottom-r.top-1));
             }
         }
         bool statsChanged=pollStats();
         uint64_t now=GetTickCount64();
-        bool changed=model.advance(keys,pose,now-started);
+        bool changed=model.advance(keys,grip,now-started);
         if(!(force || changed || statsChanged)) return;
         model.paint(surface.pixels);
         int ow=winW(),oh=winH();
@@ -1007,12 +1076,34 @@ struct App : DailyCounts {
         if((mode==1)==model.standard) return;
         const wchar_t* preset=mode==1?L"config_standard.json":L"config_keyboard.json";
         if(!CopyFileW(preset,L"config.json",FALSE)){
-            MessageBoxW(settings?settings:hwnd,L"切换模式失败：无法写入 config.json",L"肥鱼设置",MB_ICONERROR);
+            MessageBoxW(settings?settings:hwnd,L"切换模式失败：无法写入 config.json",L"Bongo Cat 设置",MB_ICONERROR);
             return;
         }
         saveUi();
         reload=true;
         PostMessageW(hwnd,WM_CLOSE,0,0);
+    }
+    void selectLook(){
+        int index=int(SendDlgItemMessageW(settings,ID_OUTFIT,CB_GETCURSEL,0,0));
+        if(index<0 || index>=int(std::size(wardrobe))) return;
+        Look next=look;
+        next.index=index;
+        next.purple=IsDlgButtonChecked(settings,ID_PURPLE)==BST_CHECKED;
+        if(next.index==look.index && next.purple==look.purple) return;
+        try{
+            Model updated(config("config.json"),next);
+            updated.top=model.top;
+            model=std::move(updated);
+            look=next;
+            EnableWindow(GetDlgItem(settings,ID_PURPLE),look.dragon());
+            refresh(true);
+            if(!saveUi())
+                MessageBoxW(settings,L"已切换形象，但无法保存 ui.json。请检查目录写入权限。",L"Bongo Cat",MB_ICONWARNING);
+        }catch(const std::exception&){
+            SendDlgItemMessageW(settings,ID_OUTFIT,CB_SETCURSEL,look.index,0);
+            CheckDlgButton(settings,ID_PURPLE,look.purple?BST_CHECKED:BST_UNCHECKED);
+            MessageBoxW(settings,L"无法载入形象，请检查当前配置。",L"Bongo Cat",MB_ICONERROR);
+        }
     }
     void openSettings(){
         if(settings && IsWindow(settings)){
@@ -1021,7 +1112,7 @@ struct App : DailyCounts {
             return;
         }
         RECT area{}; SystemParametersInfoW(SPI_GETWORKAREA,0,&area,0);
-        int clientW=380,clientH=430;
+        int clientW=380,clientH=478;
         DWORD style=WS_OVERLAPPED|WS_CAPTION|WS_SYSMENU;
         RECT bounds{0,0,clientW,clientH};
         AdjustWindowRectEx(&bounds,style,FALSE,0);
@@ -1029,17 +1120,27 @@ struct App : DailyCounts {
         int x=area.left+std::max(0,(int(area.right-area.left)-outerW)/2);
         int y=area.top+std::max(0,(int(area.bottom-area.top)-outerH)/2);
         HINSTANCE instance=GetModuleHandleW(nullptr);
-        settings=CreateWindowExW(0,L"FeiyuSettings",L"肥鱼设置",style,x,y,outerW,outerH,
+        settings=CreateWindowExW(0,L"FeiyuSettings",L"Bongo Cat 设置",style,x,y,outerW,outerH,
             hwnd,nullptr,instance,nullptr);
         if(!settings) return;
         SetWindowLongPtrW(settings,GWLP_USERDATA,reinterpret_cast<LONG_PTR>(this));
+        int offsetY=0;
         auto add=[&](const wchar_t* cls,const wchar_t* text,DWORD style2,int id,
                      int cx,int cy,int cw,int ch){
-            HWND control=CreateWindowExW(0,cls,text,WS_CHILD|WS_VISIBLE|style2,cx,cy,cw,ch,
+            HWND control=CreateWindowExW(0,cls,text,WS_CHILD|WS_VISIBLE|style2,cx,cy+offsetY,cw,ch,
                 settings,reinterpret_cast<HMENU>(static_cast<INT_PTR>(id)),instance,nullptr);
             if(control && uiFont) SendMessageW(control,WM_SETFONT,reinterpret_cast<WPARAM>(uiFont),TRUE);
             return control;
         };
+        add(L"STATIC",L"形象",0,0,18,18,38,20);
+        HWND choices=add(L"COMBOBOX",L"",CBS_DROPDOWNLIST|WS_TABSTOP,ID_OUTFIT,60,14,174,262);
+        for(const auto& item:wardrobe)
+            SendMessageW(choices,CB_ADDSTRING,0,reinterpret_cast<LPARAM>(item.label));
+        SendMessageW(choices,CB_SETCURSEL,look.index,0);
+        add(L"BUTTON",L"GPT 紫色大眼",BS_AUTOCHECKBOX|WS_TABSTOP,ID_PURPLE,244,14,122,24);
+        CheckDlgButton(settings,ID_PURPLE,look.purple?BST_CHECKED:BST_UNCHECKED);
+        EnableWindow(GetDlgItem(settings,ID_PURPLE),look.dragon());
+        offsetY=48;
         add(L"STATIC",L"显示模式",0,0,18,14,120,20);
         add(L"BUTTON",L"键鼠模式",BS_AUTORADIOBUTTON|WS_GROUP,ID_MODE_STANDARD,34,36,100,22);
         add(L"BUTTON",L"双手键盘",BS_AUTORADIOBUTTON,ID_MODE_KEYBOARD,150,36,110,22);
@@ -1081,7 +1182,6 @@ struct App : DailyCounts {
         add(L"BUTTON",L"关闭",BS_DEFPUSHBUTTON,ID_CLOSE,284,386,78,28);
         updateSettingsCounts();
         updateDailyList();
-        updateSettingsCounts();
         ShowWindow(settings,SW_SHOWNORMAL);
         SetForegroundWindow(settings);
     }
@@ -1101,11 +1201,13 @@ struct App : DailyCounts {
         AppendMenuW(menu,MF_STRING,1,L"重载配置  Ctrl+R");
         AppendMenuW(menu,MF_STRING|(model.top?MF_CHECKED:0),2,L"置顶");
         AppendMenuW(menu,MF_SEPARATOR,0,nullptr);
-        AppendMenuW(menu,MF_STRING,3,L"退出肥鱼");
+        AppendMenuW(menu,MF_STRING,3,L"退出 Bongo Cat");
         POINT pt{}; GetCursorPos(&pt);
         SetForegroundWindow(hwnd);
-        int id=TrackPopupMenu(menu,TPM_RETURNCMD|TPM_RIGHTBUTTON,pt.x,pt.y,0,hwnd,nullptr);
+        TrackPopupMenu(menu,TPM_RIGHTBUTTON,pt.x,pt.y,0,hwnd,nullptr);
         DestroyMenu(menu);
+    }
+    void menuCommand(int id){
         if(id>=10 && id<=14){
             model.chooseFace(id-11);
             refresh();
@@ -1127,7 +1229,9 @@ LRESULT CALLBACK settingsProc(HWND h,UINT msg,WPARAM wp,LPARAM lp){
         case WM_COMMAND:
             if(app){
                 int id=LOWORD(wp), code=HIWORD(wp);
-                if(id==ID_MODE_STANDARD && code==BN_CLICKED) app->switchMode(1);
+                if((id==ID_OUTFIT && code==CBN_SELCHANGE) || (id==ID_PURPLE && code==BN_CLICKED))
+                    app->selectLook();
+                else if(id==ID_MODE_STANDARD && code==BN_CLICKED) app->switchMode(1);
                 else if(id==ID_MODE_KEYBOARD && code==BN_CLICKED) app->switchMode(2);
                 else if(id==ID_SCALE_EDIT && code==EN_CHANGE){
                     app->onScaleEditChanged();
@@ -1212,6 +1316,9 @@ LRESULT CALLBACK proc(HWND h,UINT msg,WPARAM wp,LPARAM lp){
     if(!app) return DefWindowProcW(h,msg,wp,lp);
     switch(msg){
         case WM_TIMER: app->refresh();return 0;
+        case WM_COMMAND:
+            if(!lp && HIWORD(wp)==0) app->menuCommand(LOWORD(wp));
+            return 0;
         case WM_HOTKEY:
             if(wp==HOTKEY_ID_HIDE) app->toggleStatsByHotkey();
             return 0;

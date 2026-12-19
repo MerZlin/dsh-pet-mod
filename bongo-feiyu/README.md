@@ -1,5 +1,11 @@
 # 肥鱼 Bongo Cat
 
+## [Mver 1.9.4 全套连袖版](https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.9.4)
+
+九套形象的头身等比放大约 11%，统一使用女仆的连袖曲线，大臂占 40%，发梢与衣领覆盖肩头，鲸鱼毛衣、常服白龙和冬装白龙使用原画比例的完整待机头身。两套白龙可切换白眼和紫眼。[可编辑素材与编译方法](lite/BUILD.md)。
+
+Grok 改用完整原画头身。新增星猫、橙花、礼帽肥鱼和黑猫，共九套形象，可在角色右键菜单「设置...」中切换，支持六套主题外设和 GPT 两种待机表情。[使用方法与本地构建](lite/README.md)。
+
 ## [Mver 肥鱼特供版 v1.6.0](https://github.com/MerZlin/dsh-pet-mod/releases/tag/bongo-feiyu-v1.6.0)
 
 ![键鼠和双手键盘预览](lite/preview/qa_contact_sheet.png)

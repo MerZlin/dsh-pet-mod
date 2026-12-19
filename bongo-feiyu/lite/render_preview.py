@@ -4,6 +4,7 @@ from pathlib import Path
 from shutil import copyfile
 
 import numpy as np
+from portrait_cels import SIZE
 from PIL import Image
 
 here = Path(__file__).resolve().parent
@@ -19,15 +20,15 @@ def composite(p):
 
 
 copyfile(work / "preview.png", out / "qa_contact_sheet.png")
-poses = np.fromfile(work / "taps.bgra", np.uint8).reshape(2, 2, 354, 612, 4)
-composite(poses.transpose(0, 2, 1, 3, 4).reshape(708, 1224, 4)).save(
+poses = np.fromfile(work / "taps.bgra", np.uint8).reshape(2, 2, SIZE[1], 612, 4)
+composite(poses.transpose(0, 2, 1, 3, 4).reshape(2 * SIZE[1], 1224, 4)).save(
     out / "keyboard-taps.png"
 )
-frames = np.memmap(work / "expressions.bgra", np.uint8, "r").reshape(-1, 354, 612, 4)
+frames = np.memmap(work / "expressions.bgra", np.uint8, "r").reshape(-1, SIZE[1], 612, 4)
 samples = [0, 12, 35, 49, 83, 129, 164, 191]
-sheet = Image.new("RGB", (504, 354 * len(samples)))
+sheet = Image.new("RGB", (504, SIZE[1] * len(samples)))
 for row, index in enumerate(samples):
-    sheet.paste(composite(frames[index, :, 54:558]), (0, row * 354))
+    sheet.paste(composite(frames[index, :, 54:558]), (0, row * SIZE[1]))
 palette = sheet.quantize(256)
 images = [
     composite(frame[:, 54:558]).quantize(palette=palette, dither=Image.Dither.NONE)
