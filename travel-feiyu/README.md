@@ -1,4 +1,4 @@
-# 旅行肥鱼（Travel Feiyu）v2.1.0
+# 旅行肥鱼（Travel Feiyu）v2.2.0
 
 一份词库与美术资产（30 种奇遇明信片、28 张手绘小屋/家具/团子访客图、22 张手绘透明食物图、90 篇离线精编来信），三端同源：
 
@@ -10,10 +10,12 @@
 
 ---
 
+2.2.0 新增手绘杂货铺与双槽行囊，修正小屋中移动的朝向。点击行囊中的物品可取出。手机端的发布工作流生成未签名的 release APK，正式发布前须在本地使用固定签名。
+
 ## 1. 作为 PetCore 桌宠插件使用
 
 ```powershell
-# 在 dsh-pet-indesktop 项目目录下（或下载 Release 中的 fun.travel-2.1.0.zip 在设置页导入）
+# 在 dsh-pet-indesktop 项目目录下（或下载 Release 中的 fun.travel-2.2.0.zip 在设置页导入）
 python -m petcore mods install <路径>\travel-feiyu\mod\fun.travel --force
 ```
 
@@ -28,7 +30,7 @@ python -m petcore mods install <路径>\travel-feiyu\mod\fun.travel --force
 python travel-feiyu\desktop\travel_standalone.py
 
 # 打包为绿色免安装目录与 ZIP（产出在 travel-feiyu\desktop\dist\）
-pwsh -NoProfile -ExecutionPolicy Bypass -File travel-feiyu\desktop\build_exe.ps1 -Version 2.1.0
+pwsh -NoProfile -ExecutionPolicy Bypass -File travel-feiyu\desktop\build_exe.ps1 -Version 2.2.0
 ```
 
 打包出的 `TravelFeiyu.exe` 默认把存档保存在 `%LOCALAPPDATA%\TravelFeiyu\`，也支持 `--data-dir <目录>` 指定便携存档目录。

@@ -2,11 +2,6 @@ name: Build TravelFeiyu Android APK
 
 on:
   workflow_dispatch:
-    inputs:
-      release_tag:
-        description: "Optional GitHub Release tag to attach the APK (e.g. travel-feiyu-v2.1.0)"
-        required: false
-        default: ""
   push:
     branches: [main]
     paths:
@@ -15,7 +10,7 @@ on:
       - ".github/workflows/build-travel-apk.yml"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   build-apk:
@@ -85,28 +80,23 @@ jobs:
                           resized.save(d / "ic_launcher_foreground.png")
           PY
 
-      - name: Build Android Debug APK
+      - name: Build unsigned release APK for local signing
         run: |
           cd android
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
+          sed -i -E 's/versionCode [0-9]+/versionCode 220/;s/versionName "[^"]+"/versionName "2.2.0"/' app/build.gradle
+          grep 'versionName "2.2.0"' app/build.gradle
+          ./gradlew assembleRelease --no-daemon
 
       - name: Stage APK artifact
         run: |
           mkdir -p out
-          cp android/app/build/outputs/apk/debug/app-debug.apk out/TravelFeiyu-android-v2.1.0.apk
-          ls -lh out/TravelFeiyu-android-v2.1.0.apk
+          cp android/app/build/outputs/apk/release/app-release-unsigned.apk out/TravelFeiyu-android-v2.2.0-unsigned.apk
+          ls -lh out/TravelFeiyu-android-v2.2.0-unsigned.apk
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: TravelFeiyu-android-v2.1.0
-          path: travel-feiyu/mobile/out/TravelFeiyu-android-v2.1.0.apk
+          name: TravelFeiyu-android-v2.2.0
+          path: travel-feiyu/mobile/out/TravelFeiyu-android-v2.2.0-unsigned.apk
           if-no-files-found: error
-
-      - name: Attach APK to GitHub Release (if release_tag provided)
-        if: ${{ inputs.release_tag != '' }}
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh release upload "${{ inputs.release_tag }}" out/TravelFeiyu-android-v2.1.0.apk --clobber

@@ -605,7 +605,7 @@ export class RoomCanvasController {
       const col = fi % clip.cols;
       const row = Math.floor(fi / clip.cols);
       ctx.translate(cx, by - ph);
-      if (this.agent.facingLeft) {
+      if (!this.agent.facingLeft) { // 原图面朝左
         ctx.scale(-1, 1);
       }
       ctx.drawImage(

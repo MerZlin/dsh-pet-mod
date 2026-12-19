@@ -9,7 +9,7 @@ const mobileRoot = path.resolve(here, "..");
 const travelRoot = path.join(mobileRoot, "public", "assets", "travel");
 const spritesRoot = path.join(mobileRoot, "public", "assets", "sprites");
 
-test("travel_catalog.json v2.1.0 and all 80 WebP assets exist after sync", () => {
+test("travel_catalog.json v2.2.0 and all WebP assets exist after sync", () => {
   const catPath = path.join(travelRoot, "data", "travel_catalog.json");
   assert.ok(fs.existsSync(catPath), "travel_catalog.json must exist");
   const cat = JSON.parse(fs.readFileSync(catPath, "utf-8"));
@@ -20,13 +20,14 @@ test("travel_catalog.json v2.1.0 and all 80 WebP assets exist after sync", () =>
   assert.equal(cat.titles.length, 12);
 
   const rels = new Set([
+    "images/market/awning.webp", "images/market/pack.webp", "images/market/shelf.webp",
     "images/room/room_day.webp",
     "images/room/room_night.webp",
   ]);
   for (const d of cat.destinations) rels.add(d.image_rel);
   for (const f of cat.furniture_items) if (f.image_rel) rels.add(f.image_rel);
   for (const v of cat.visitors) if (v.sprite_rel) rels.add(v.sprite_rel);
-  for (const b of cat.bag_items) if (b.image_rel) rels.add(b.image_rel);
+  for (const b of cat.bag_items) { assert.ok(b.image_rel, b.id); rels.add(b.image_rel); }
 
   assert.ok(rels.size >= 75, `expected >=75 unique WebP refs, got ${rels.size}`);
   for (const rel of rels) {

@@ -76,7 +76,10 @@ export class TravelFeiyuApp {
   private destFilter: "random" | DestKind = "random";
   private selectedTargetId = "";
   private durationMin = 15;
-  private shopSub: "furniture" | "bag" = "furniture";
+  private shopSub = "snack";
+  private packTab = "snack";
+  private goodsId = "";
+  private lastPage = "";
   private postcardFilter: "all" | "favorite" | DestKind = "all";
   private albumSub: "stamps" | "pantry" | "titles" = "stamps";
   private lastLotteryText = "";
@@ -222,7 +225,7 @@ export class TravelFeiyuApp {
     if (this.state.active_trip) return;
     const snack = bagItemById(this.cat, this.selectedSnack);
     const charm = this.selectedCharm ? bagItemById(this.cat, this.selectedCharm) : undefined;
-    if (snack && !bagItemAvailable(this.state.home, snack)) {
+    if (!snack || !bagItemAvailable(this.state.home, snack)) {
       this.showToast("所选便当库存不足");
       return;
     }
@@ -285,6 +288,9 @@ export class TravelFeiyuApp {
     const home = this.state.home;
     const titleObj = home.equipped_title ? titleById(this.cat, home.equipped_title) : undefined;
 
+    const pageKey = [this.tab, this.shopSub, this.packTab, !!this.state.active_trip].join(":");
+    const offset = this.lastPage === pageKey ? document.getElementById("main-scroll")?.scrollTop : 0;
+    this.lastPage = pageKey;
     this.root.innerHTML = `
       <header class="topbar">
         <div class="topbar-title">
@@ -313,6 +319,7 @@ export class TravelFeiyuApp {
     `;
 
     this.bindHandlers();
+    if (offset) this.root.querySelector("main")!.scrollTop = offset;
 
     if (this.tab === "home") {
       const canvas = document.getElementById("room-canvas") as HTMLCanvasElement | null;
@@ -544,13 +551,7 @@ export class TravelFeiyuApp {
     }
 
     const home = this.state.home;
-    const alwaysShow = new Set(["starry_omurice", "deluxe_crab_bento"]);
-    const snacks = this.cat.bag_items.filter((x) => {
-      if (x.slot_type !== "snack") return false;
-      const c = bagItemCount(home, x);
-      return x.free_default || alwaysShow.has(x.id) || (c || 0) > 0 || x.id === this.selectedSnack;
-    });
-    const charms = this.cat.bag_items.filter((x) => x.slot_type === "charm");
+    const items = this.cat.bag_items.filter(i => i.slot_type === this.packTab);
     const curSnack = bagItemById(this.cat, this.selectedSnack);
     const curCharm = this.selectedCharm ? bagItemById(this.cat, this.selectedCharm) : undefined;
     const filteredDests =
@@ -562,34 +563,24 @@ export class TravelFeiyuApp {
       <section class="card">
         <div class="card-title">
           <span>① 准备行囊</span>
-          <button class="icon-btn" id="btn-jump-shop-bag">买特色便当 →</button>
+          <button class="icon-btn" id="random-pack">随缘打包</button>
         </div>
-        <div class="muted">便携零食与便当</div>
-        <div class="grid-2">
-          ${snacks
-            .map((it) => {
-              const cnt = bagItemCount(home, it);
-              const avail = bagItemAvailable(home, it);
-              return `<button class="btn ${it.id === this.selectedSnack ? "active" : ""}" data-snack="${esc(it.id)}" ${avail ? "" : "disabled"} style="justify-content:flex-start;font-size:12px">
-                ${it.image_rel ? `<img class="item-ico" src="${resolveAssetUrl(it.image_rel)}" alt="" />` : ""}
-                <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(it.name)}${cnt === null ? "" : ` ×${cnt}`}</span>
-              </button>`;
-            })
-            .join("")}
+        <div class="pack-art" style="background-image:url('${resolveAssetUrl('images/market/pack.webp')}')">
+          ${[curSnack,curCharm].map((it,i)=>`<button class="pocket" data-pocket="${i?'charm':'snack'}">
+          ${it?.image_rel ? `<img alt="" src="${resolveAssetUrl(it.image_rel)}">` : ''}
+          <b>${esc(it?.name || (i?'＋ 护身符':'＋ 食物'))}</b><small>${it?'点击取出':i?'可选':'请选择'}</small></button>`).join('')}
         </div>
-        <div class="muted" style="margin-top:4px">护身符 / 定向车票</div>
-        <div class="grid-2">
-          ${charms
-            .map((it) => {
-              const cnt = bagItemCount(home, it);
-              const avail = bagItemAvailable(home, it);
-              return `<button class="btn ${it.id === this.selectedCharm ? "active" : ""}" data-charm="${esc(it.id)}" ${avail ? "" : "disabled"} style="font-size:12px">
-                ${esc(it.name)}${cnt === null ? "" : ` ×${cnt}`}
-              </button>`;
-            })
-            .join("")}
-          <button class="btn ${this.selectedCharm === "" ? "active" : ""}" data-charm="" style="font-size:12px">轻装不带</button>
+        <div class="market-tabs">
+          <button class="btn ${this.packTab==='snack'?'primary':''}" data-packtab="snack">食物</button>
+          <button class="btn ${this.packTab==='charm'?'primary':''}" data-packtab="charm">护身符</button>
+          <button class="btn" id="btn-jump-shop-bag">去补货</button>
         </div>
+        <div class="market-grid">${items.map(it=>{
+          const qty=bagItemCount(home,it);
+          const active=[this.selectedSnack,this.selectedCharm].includes(it.id);
+          const caption=active?'✓ 已装入':qty===null?'常备':qty?`库存 ×${qty}`:it.price?'去补货':'福引限定';
+          return this.itemCard(it,caption,active,'pack');
+        }).join('')}</div>
         <div class="muted">${curSnack ? `${esc(curSnack.name)}：${esc(curSnack.hint)}` : ""}${curCharm ? `<br/>${esc(curCharm.name)}：${esc(curCharm.hint)}` : ""}</div>
       </section>
 
@@ -628,7 +619,7 @@ export class TravelFeiyuApp {
             )
             .join("")}
         </div>
-        <button class="btn primary" id="btn-depart-now" style="padding:11px;font-size:15px">背上行囊，出发！</button>
+        <button class="btn primary" id="btn-depart-now" ${curSnack ? "" : "disabled"} style="padding:11px;font-size:15px">背上行囊，出发！</button>
       </section>
 
       <section class="card">
@@ -639,84 +630,46 @@ export class TravelFeiyuApp {
             : "把当前选中的便当摆上小屋木桌，回小屋即可直观展示留粮实物。"
         }</div>
         <div class="grid-2">
-          <button class="btn secondary" id="btn-save-bento">摆上小屋餐桌</button>
+          <button class="btn secondary" id="btn-save-bento" ${curSnack ? "" : "disabled"}>摆上小屋餐桌</button>
           <button class="btn" id="btn-clear-bento">清空餐桌</button>
         </div>
       </section>
     `;
   }
 
+  private itemCard(it: {name:string; id:string; image_rel?:string}, caption:string, active:boolean, action:string):string {
+    return `<button class="item-card" data-${action}="${esc(it.id)}" aria-pressed="${active}">
+      ${it.image_rel?`<img src="${resolveAssetUrl(it.image_rel)}" alt="">`:''}
+      <b>${esc(it.name)}</b><small>${esc(caption)}</small></button>`;
+  }
+
   private renderShopTab(): string {
     const home = this.state.home;
-    const owned = new Set(home.owned_furniture);
-    const remainPity = Math.max(1, LOTTERY_GOLD_PITY - home.lottery_pity);
-    const furnItems = this.cat.furniture_items.filter((f) => f.source !== "starter");
-    const bagItems = this.cat.bag_items.filter((b) => b.price > 0 && !b.lottery_only);
-
-    return `
-      <section class="card">
-        <div class="card-title">
-          <span>🎰 复古福引摇奖机</span>
-          <span class="chip stamp">🎟 ${home.tickets}</span>
-        </div>
-        <div class="muted">白球补给 · 蓝球定向车票 · 绿球金四叶草 · 金球传说家具（再摇 ${remainPity} 次必出金球保底）</div>
-        <button class="btn primary" id="btn-spin-lottery" ${home.tickets < LOTTERY_COST ? "disabled" : ""}>
-          摇一次福引（消耗 ${LOTTERY_COST} 🎟）
-        </button>
-        ${this.lastLotteryText ? `<div class="chip" style="justify-content:center;padding:6px 10px">${esc(this.lastLotteryText)}</div>` : ""}
-      </section>
-
-      <div class="grid-2">
-        <button class="btn ${this.shopSub === "furniture" ? "primary" : ""}" data-shopsub="furniture">家具与餐桌美食 (${furnItems.length})</button>
-        <button class="btn ${this.shopSub === "bag" ? "primary" : ""}" data-shopsub="bag">特供便当与车票 (${bagItems.length})</button>
-      </div>
-
-      <div class="grid-2">
-        ${
-          this.shopSub === "furniture"
-            ? furnItems
-                .map((it) => {
-                  const has = owned.has(it.id);
-                  return `<div class="card">
-                    <div class="row">
-                      ${it.image_rel ? `<img class="thumb" src="${resolveAssetUrl(it.image_rel)}" alt="" />` : `<div class="thumb" style="display:flex;align-items:center;justify-content:center">🖼️</div>`}
-                      <div style="flex:1;min-width:0">
-                        <div style="font-weight:700;font-size:13px">${esc(it.name)}</div>
-                        <span class="chip ${it.source === "lottery" ? "stamp" : ""}" style="font-size:11px;margin-top:3px">
-                          ${slotLabel(it.slot)} · ${it.source === "lottery" ? "金球限定" : `${it.price} 🍀`}
-                        </span>
-                      </div>
-                    </div>
-                    <div class="muted">${esc(it.description)}</div>
-                    ${
-                      has
-                        ? `<button class="btn secondary" data-jump-dec="${it.slot}">已拥有 · 去摆放</button>`
-                        : it.source === "lottery"
-                          ? `<button class="btn" disabled>摇奖机金球限定</button>`
-                          : `<button class="btn primary" data-buy-furn="${esc(it.id)}" ${home.clovers < it.price ? "disabled" : ""}>购买 (${it.price} 🍀)</button>`
-                    }
-                  </div>`;
-                })
-                .join("")
-            : bagItems
-                .map((it) => {
-                  const cnt = home.inventory[it.id] || 0;
-                  return `<div class="card">
-                    <div class="row">
-                      ${it.image_rel ? `<img class="thumb" src="${resolveAssetUrl(it.image_rel)}" alt="" />` : `<div class="thumb" style="display:flex;align-items:center;justify-content:center">🎫</div>`}
-                      <div style="flex:1;min-width:0">
-                        <div style="font-weight:700;font-size:13px">${esc(it.name)}</div>
-                        <span class="chip" style="font-size:11px;margin-top:3px">库存 ×${cnt}</span>
-                      </div>
-                    </div>
-                    <div class="muted">${esc(it.hint)}</div>
-                    <button class="btn primary" data-buy-bag="${esc(it.id)}" ${home.clovers < it.price ? "disabled" : ""}>购买 ×1 (${it.price} 🍀)</button>
-                  </div>`;
-                })
-                .join("")
-        }
-      </div>
-    `;
+    const tabs = [['snack','便当'],['charm','护符'],['furniture','家具'],['lottery','福引']];
+    const header=`<div class="awning" style="background-image:url('${resolveAssetUrl('images/market/awning.webp')}')">肥鱼杂货铺</div>
+      <div class="card-title"><span class="chip">🍀 ${home.clovers} · 🎟 ${home.tickets}</span><button class="icon-btn" id="return-pack">回去打包</button></div>
+      <div class="market-tabs">${tabs.map(([id,label])=>`<button class="btn ${this.shopSub===id?'primary':''}" data-shopsub="${id}">${label}</button>`).join('')}</div>`;
+    if(this.shopSub==='lottery') return header+`<section class="card"><b>复古福引摇奖机</b>
+      <div class="muted">白球补给 · 蓝球车票 · 绿球四叶草 · 金球限定家具（再摇 ${Math.max(1,LOTTERY_GOLD_PITY-home.lottery_pity)} 次必出金球）</div>
+      <button class="btn primary" id="btn-spin-lottery" ${home.tickets<LOTTERY_COST?'disabled':''}>摇一次福引（${LOTTERY_COST} 张券）</button>
+      <span>${esc(this.lastLotteryText)}</span></section>`;
+    const goods = this.shopSub==='furniture' ? this.cat.furniture_items.filter(i=>i.source!=='starter') :
+      this.cat.bag_items.filter(i=>i.slot_type===this.shopSub && i.price>0 && !i.lottery_only);
+    const selected = goods.find(i=>i.id===this.goodsId) || goods[0];
+    if(!selected) return header;
+    const owned = home.owned_furniture.includes(selected.id);
+    const stock = 'hint' in selected ? ` · 库存 ${home.inventory[selected.id]||0}` : '';
+    const note = 'hint' in selected ? selected.hint : selected.description;
+    const buy = 'slot' in selected && owned ? `<button class="btn secondary" data-jump-dec="${selected.slot}">去摆放</button>` :
+      'source' in selected && selected.source==='lottery' ? '<button class="btn" data-shopsub="lottery">去福引</button>' :
+      `<button class="btn primary" data-buy-${'slot' in selected?'furn':'bag'}="${esc(selected.id)}" ${home.clovers<selected.price?'disabled':''}>
+       ${home.clovers<selected.price?`还差 ${selected.price-home.clovers} 草`:`购买 · ${selected.price}`}</button>`;
+    return header + `<section class="card counter"><div><b>${esc(selected.name)}${stock}</b><div class="muted">${esc(note)}</div></div>${buy}</section>
+      <div class="market-grid">${goods.map((it,i)=>{
+        const caption=home.owned_furniture.includes(it.id)?(Object.values(home.placed_furniture).includes(it.id)?'已摆放':'已拥有'):
+          'source' in it && it.source==='lottery'?'金球限定':`${it.price} 三叶草`;
+        return this.itemCard(it,caption,it===selected,'goods') + ((i%3===2||i===goods.length-1)?`<img class="shelf" alt="" src="${resolveAssetUrl('images/market/shelf.webp')}">`:'');
+      }).join('')}</div>`;
   }
 
   private renderPostcardsTab(): string {
@@ -1021,20 +974,41 @@ export class TravelFeiyuApp {
     });
 
     // Depart handlers
-    const jumpShopBag = document.getElementById("btn-jump-shop-bag");
-    if (jumpShopBag) {
-      jumpShopBag.onclick = () => {
-        this.shopSub = "bag";
-        this.tab = "shop";
+    const visitShop = (id = "") => {
+      this.shopSub = this.packTab;
+      this.goodsId = id;
+      this.tab = "shop";
+      this.render();
+    };
+    document.getElementById("btn-jump-shop-bag")?.addEventListener("click",()=>visitShop());
+    document.getElementById("return-pack")?.addEventListener("click",()=>{this.tab="depart";this.render();});
+    document.getElementById("random-pack")?.addEventListener("click",()=>{
+      const pick = (type:string) => {
+        const available = this.cat.bag_items.filter(i=>i.slot_type===type && bagItemAvailable(this.state.home,i));
+        return available[Math.floor(Math.random()*available.length)]?.id || "";
+      };
+      this.selectedSnack=pick('snack');this.selectedCharm=pick('charm');this.render();
+    });
+    this.root.querySelectorAll<HTMLButtonElement>("[data-goods],[data-pocket],[data-pack],[data-packtab]").forEach(btn=>{
+      btn.onclick=()=>{
+        const {goods,pocket,pack,packtab}=btn.dataset;
+        if(goods) this.goodsId=goods;
+        if(packtab) this.packTab=packtab;
+        if(pocket){
+          this.packTab=pocket;
+          if(pocket==='snack') this.selectedSnack='';else this.selectedCharm='';
+        }
+        if(pack){
+          const it=bagItemById(this.cat,pack);
+          if(!it) return;
+          if(!bagItemAvailable(this.state.home,it)) {
+            if(it.price && !it.lottery_only) visitShop(it.id);else this.showToast(it.hint);
+            return;
+          }
+          if(it.slot_type==='snack')this.selectedSnack=it.id;else this.selectedCharm=it.id;
+        }
         this.render();
       };
-    }
-
-    this.root.querySelectorAll<HTMLButtonElement>("[data-snack]").forEach((btn) => {
-      btn.onclick = () => { this.selectedSnack = btn.dataset.snack || "fish_biscuits"; this.render(); };
-    });
-    this.root.querySelectorAll<HTMLButtonElement>("[data-charm]").forEach((btn) => {
-      btn.onclick = () => { this.selectedCharm = btn.dataset.charm || ""; this.render(); };
     });
     this.root.querySelectorAll<HTMLButtonElement>("[data-dfilter]").forEach((btn) => {
       btn.onclick = () => {
@@ -1099,7 +1073,7 @@ export class TravelFeiyuApp {
       };
     }
     this.root.querySelectorAll<HTMLButtonElement>("[data-shopsub]").forEach((btn) => {
-      btn.onclick = () => { this.shopSub = btn.dataset.shopsub as "furniture" | "bag"; this.render(); };
+      btn.onclick = () => { this.shopSub = btn.dataset.shopsub || "snack"; this.goodsId = ""; this.render(); };
     });
     this.root.querySelectorAll<HTMLButtonElement>("[data-buy-furn]").forEach((btn) => {
       btn.onclick = () => {

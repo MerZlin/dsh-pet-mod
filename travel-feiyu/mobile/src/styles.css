@@ -346,3 +346,26 @@ body {
   background: var(--accent);
   transition: width 0.4s ease;
 }
+
+/* Hand-painted journal inserts shared with the desktop edition. */
+.main-scroll > * {flex-shrink:0}
+.awning,.pack-art {background-size:100% 100%; background-repeat:no-repeat; display:flex;align-items:center;justify-content:center;color:#71442a}
+.awning {height:clamp(76px,21vw,112px);padding-top:17px;font-weight:800;font-size:clamp(16px,4.1vw,23px)}
+.pack-art {aspect-ratio:480/190;min-height:134px;gap:4%;padding:0 18%}
+.pocket,.item-card {display:flex;flex-direction:column;align-items:center;justify-content:center; color:#543526;gap:2px;min-width:0;padding:4px 1px;font-size:clamp(11px,3vw,14px);cursor:pointer}
+.pocket {flex:1;height:48%;transform:translateY(22%);background:transparent;border:0}
+.pocket img {height:45%;max-width:85%;object-fit:contain}
+.pocket b,.item-card b {max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.market-tabs {display:flex;gap:6px}.market-tabs .btn {flex:1;padding:9px 3px;min-height:42px}
+.market-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.item-card {border-radius:12px;background:#fff9e9;border:1px solid #cf9a62;min-height:101px}
+.item-card[aria-pressed=true] {background:#e3f3da;border-color:#247459;box-shadow:inset 0 0 0 1px #247459}
+.item-card img {height:52px;max-width:90%;object-fit:contain}
+.item-card small,.pocket small {font-size:11px;color:#905029}
+.shelf {grid-column:1/-1;width:100%;height:15px}
+.counter {display:grid;grid-template-columns:1fr auto;align-items:center;position:sticky;top:0;z-index:1}
+@media (prefers-reduced-motion:no-preference) {
+  .item-card:active img {transform:translateY(-4px)}
+  .pocket img {animation:pack-in .18s ease-out}
+  @keyframes pack-in {from{transform:translateY(-6px) scale(.85)}to{transform:none}}
+}
