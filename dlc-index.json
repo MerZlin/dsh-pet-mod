@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T03:36:56Z",
+  "generated_at": "2026-12-29T03:51:50Z",
   "items": [
     {
       "id": "fun.travel",
@@ -636,14 +636,14 @@
       "name": "双生（功能扩展）",
       "version": "1.1.0",
       "summary": "内置荒芜拉普兰德和缄默德克萨斯。可点播分享百奇、说悄悄话、追逐等 14 组互动，支持重力、窗口停靠与本地 Spine 3.8 双模型。",
-      "released_at": "2026-12-29T03:36:56Z",
+      "released_at": "2026-12-29T03:51:27Z",
       "files": [
         {
           "filename": "fun.twins-1.1.0.zip",
           "size": 1454284,
           "sha256": "f2f4c9feca31bdf5402512909057827b4438d2215a224fb4cd7bf73af56dc7e5",
           "urls": [
-            "https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twins-1.1.0.zip"
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twins-1.1.0.zip"
           ]
         }
       ],
@@ -654,7 +654,7 @@
         "社区贡献"
       ],
       "links": {
-        "github": "https://github.com/Dannis1672/dsh-pet-mod/releases/tag/twins-v1.1.0"
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/twins-v1.1.0"
       },
       "meta": {
         "mod_id": "fun.twins",

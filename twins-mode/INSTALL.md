@@ -1,6 +1,6 @@
 # 双生 1.1.0 双狼版安装与使用
 
-**[下载可导入的 ZIP](https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twins-1.1.0.zip)**　·　[作者发布页与校验值](https://github.com/Dannis1672/dsh-pet-mod/releases/tag/twins-v1.1.0)　·　[查看大图](mod/fun.twins/guide/twins-guide.png)　·　[复制 AI 提示词](#ai-提示词)
+**[下载可导入的 ZIP](https://github.com/MerZlin/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twins-1.1.0.zip)**　·　[双生发布页与校验值](https://github.com/MerZlin/dsh-pet-mod/releases/tag/twins-v1.1.0)　·　[查看大图](mod/fun.twins/guide/twins-guide.png)　·　[复制 AI 提示词](#ai-提示词)
 
 适用于大肥鱼桌宠（DSH 桌宠）5.0。内置《明日方舟》的荒芜拉普兰德和缄默德克萨斯，下载完成后可离线使用，无需连接助手、申请密钥或自行准备模型。
 
@@ -23,7 +23,7 @@
 **复制这整行到「zip / 目录链接」**
 
 ```text
-https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twins-1.1.0.zip
+https://github.com/MerZlin/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twins-1.1.0.zip
 ```
 
 3. **打开双生。** 安装成功会自动重载。在「已安装的扩展」里确认「双生 · fun.twins」已启用。右键原桌宠，点「双生」。也可以在「桌宠设置 → 扩展管理 → 加装扩展 → 双生」点「打开双生面板」。
@@ -43,7 +43,7 @@ https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twi
 
 | 现象 | 先做这一项检查 |
 | --- | --- |
-| 直链下载失败或提示不是 ZIP | 从[作者发布页](https://github.com/Dannis1672/dsh-pet-mod/releases/tag/twins-v1.1.0)的 Assets 下载 `fun.twins-1.1.0.zip`，使用「导入 ZIP」。不要粘贴发布页或 PR 页的网址。 |
+| 直链下载失败或提示不是 ZIP | 从[双生发布页](https://github.com/MerZlin/dsh-pet-mod/releases/tag/twins-v1.1.0)的 Assets 下载 `fun.twins-1.1.0.zip`，使用「导入 ZIP」。不要粘贴发布页或 PR 页的网址。 |
 | 提示已安装或同名冲突 | 在列表里核对 `fun.twins` 的版本和状态。不要重复安装两个同标识包。 |
 | 没有「双生」菜单 | 先检查总开关已保存。选中双生，若为「已停用」则点「启用」，再按需点「重新加载扩展」。 |
 | 看见的仍是旧角色 | 先核对版本已到 1.1.0。曾手动选过本地模型时，点「内置搭档」切回双狼。 |
@@ -64,14 +64,14 @@ https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twi
 
 桌宠本体下载页
 https://github.com/MerZlin/dsh-pet-indesktop/releases/tag/5.0.0
-作者发布页
-https://github.com/Dannis1672/dsh-pet-mod/releases/tag/twins-v1.1.0
+双生发布页
+https://github.com/MerZlin/dsh-pet-mod/releases/tag/twins-v1.1.0
 可粘贴到桌宠的 ZIP 直链
-https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twins-1.1.0.zip
+https://github.com/MerZlin/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twins-1.1.0.zip
 
 我已经装好桌宠的话，直接从「桌宠设置 → 扩展管理」开始。先解释「允许功能扩展」会影响其他功能扩展，提醒我核实来源，勾选并保存。保存会关闭设置，请带我重新进入「扩展管理」。在「从链接安装」的「zip / 目录链接」框粘贴上面的完整 ZIP 直链，点「下载并安装」。请让我核对名称、版本和来源再确认。若已安装旧版 fun.twins，请先提醒我保留原包并核对来源。升级优先用直链替换同标识版本。升级后若仍显示手动选过的角色，点「内置搭档」恢复双狼。
 
-如果链接不可用，教我在作者发布页下载 fun.twins-1.1.0.zip 后用「导入 ZIP」，不要解压，也不要选 Source code 或仓库源码包。只走一条安装路径。确认「双生」已启用，按需「重新加载扩展」。让我右键原来的桌宠打开「双生」，分别拖动荒芜拉普兰德和缄默德克萨斯，松手站稳后再点「分享百奇」。德克萨斯先招手，拉普兰德跑来叼住百奇。直到能看到两只互动才算完成。无需助手、API 密钥或额外模型，不要让我关闭安全防护。
+如果链接不可用，教我在双生发布页下载 fun.twins-1.1.0.zip 后用「导入 ZIP」，不要解压，也不要选 Source code 或仓库源码包。只走一条安装路径。确认「双生」已启用，按需「重新加载扩展」。让我右键原来的桌宠打开「双生」，分别拖动荒芜拉普兰德和缄默德克萨斯，松手站稳后再点「分享百奇」。德克萨斯先招手，拉普兰德跑来叼住百奇。直到能看到两只互动才算完成。无需助手、API 密钥或额外模型，不要让我关闭安全防护。
 ```
 
 </details>
@@ -82,7 +82,7 @@ https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twi
 ```text
 请帮我排查 DSH 桌宠 5.0 的「双生」1.1.0（fun.twins）。先问我系统、桌宠版本、安装方式、失败步骤、报错原文和扩展列表里的状态。请只根据我提供的信息判断。一次给一项可撤销的检查，写明预期结果，并等我反馈。
 
-如果下载失败，核对作者发布页 https://github.com/Dannis1672/dsh-pet-mod/releases/tag/twins-v1.1.0 的 fun.twins-1.1.0.zip，不要使用 Source code。不要让我重复安装已存在的版本。如果没有菜单，核对「桌宠设置 → 扩展管理 → 允许功能扩展」已保存、双生已启用，再试「重新加载扩展」。也可从「扩展管理 → 加装扩展 → 双生 → 打开双生面板」进入。如果仍是旧搭档，先核对版本为 1.1.0，再点「内置搭档」。如果只看见一只，先用「两只并排」。请区分关面板和「收起双宠」。
+如果下载失败，核对双生发布页 https://github.com/MerZlin/dsh-pet-mod/releases/tag/twins-v1.1.0 的 fun.twins-1.1.0.zip，不要使用 Source code。不要让我重复安装已存在的版本。如果没有菜单，核对「桌宠设置 → 扩展管理 → 允许功能扩展」已保存、双生已启用，再试「重新加载扩展」。也可从「扩展管理 → 加装扩展 → 双生 → 打开双生面板」进入。如果仍是旧搭档，先核对版本为 1.1.0，再点「内置搭档」。如果只看见一只，先用「两只并排」。请区分关面板和「收起双宠」。
 
 仍有故障时，只让我贴出 logs/petcore.log 中与 fun.twins 相关的几行脱敏日志。不要索要整个日志、账号、密钥、模型文件或私有目录。不要删除数据、修改开机设置或关闭安全防护。
 ```

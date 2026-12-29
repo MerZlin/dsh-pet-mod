@@ -1,6 +1,6 @@
 # 双生 · 双狼版
 
-**[下载双生 1.1.0](https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twins-1.1.0.zip)**　·　[安装流程图和 AI 提示词](INSTALL.md)　·　[作者发布页与校验值](https://github.com/Dannis1672/dsh-pet-mod/releases/tag/twins-v1.1.0)
+**[下载双生 1.1.0](https://github.com/MerZlin/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twins-1.1.0.zip)**　·　[安装流程图和 AI 提示词](INSTALL.md)　·　[双生发布页与校验值](https://github.com/MerZlin/dsh-pet-mod/releases/tag/twins-v1.1.0)
 
 「双生」是大肥鱼桌宠 5.0 的离线功能扩展。1.1.0 默认搭档为荒芜拉普兰德与缄默德克萨斯。两只可以各自散步、休息，在屏幕上相遇后互动。模型随包提供，首次打开就能使用。
 
