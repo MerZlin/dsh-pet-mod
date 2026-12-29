@@ -1,4 +1,4 @@
-"""Additive choreography for the two local base exports. No artwork is bundled."""
+"""Additive choreography for the two wolf rigs, bundled or selected locally."""
 
 from __future__ import annotations
 

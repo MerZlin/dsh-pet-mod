@@ -1,6 +1,8 @@
 # Build the same ZIP on Windows and Unix. Preserve exported files byte for byte.
 * text=auto eol=lf
 mod/fun.twins/resources/** -text whitespace=cr-at-eol
+examples/** -text whitespace=cr-at-eol
 *.skel binary
 *.png binary
 *.gif binary
+*.webp binary

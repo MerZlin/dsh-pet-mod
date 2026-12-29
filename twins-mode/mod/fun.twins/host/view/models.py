@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from hashlib import sha256
 from pathlib import Path
 
 from ..preferences import DEMO, read_local
@@ -10,7 +11,11 @@ from .spine import locate
 from .spine.player import SpineModel
 
 RESOURCES = Path(__file__).resolve().parents[2] / "resources"
-BUNDLED = ("栗团", "月芽")
+# Identify the original 1.0 example skeletons independently of the selected folder names.
+EXAMPLES = {
+    "pet.json": (0, 128482, "1e045606efd3b5eb2d35abb87294dab90aaa04b1670958d30323f10584137bd0"),
+    "pet.skel": (1, 16396, "3a1add0527a6bfc239657c0d8d3a263c010a71d6123ea95fd5915597b7ab2dc0"),
+}
 ALIASES = {
     "idle": ("idle",),
     "walk": ("move",),
@@ -45,8 +50,19 @@ ALIASES = {
 }
 
 
+def _example_index(directory):
+    for filename, (index, size, digest) in EXAMPLES.items():
+        file = directory / filename
+        if file.is_symlink() or not file.is_file() or file.stat().st_size != size:
+            continue
+        if sha256(file.read_bytes()).hexdigest() == digest:
+            return index
+    return None
+
+
 class Role:
-    def __init__(self, folder, directory, demo=None):
+    def __init__(self, folder, directory):
+        demo = _example_index(directory)
         self.name = folder.name
         self.small = demo is not None
         self.model = model = SpineModel(directory, demo=demo)
@@ -87,10 +103,7 @@ class Pair:
 
 def _load(source):
     if source == DEMO:
-        packaged = RESOURCES / "pair"
-        if not packaged.is_dir():
-            return tuple(Role(RESOURCES / n, RESOURCES / n, i) for i, n in enumerate(BUNDLED))
-        source = str(packaged.resolve())
+        source = str((RESOURCES / "pair").resolve())
     if not isinstance(source, str) or not Path(source).is_absolute():
         raise ValueError("请选择包含两个角色文件夹的本地目录")
     parent = Path(source).resolve(strict=True)

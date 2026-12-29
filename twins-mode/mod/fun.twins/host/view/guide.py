@@ -19,7 +19,7 @@ from PySide6.QtWidgets import (
 )
 
 ASSETS = Path(__file__).resolve().parents[2] / "guide"
-PUBLIC_ZIP = "https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.0.1/fun.twins-1.0.1.zip"
+PUBLIC_ZIP = "https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.1.0/fun.twins-1.1.0.zip"
 
 
 class Chart(QScrollArea):
@@ -115,7 +115,7 @@ class Guide(QDialog):
         prompt = self.tabs.currentIndex() == 1
         self.status.clear()
         self.text.setPlainText(self.choice.currentData() or "找不到提示词文件，请检查安装包。")
-        self.copy.setText("复制提示词" if prompt else "复制公开版 ZIP 直链")
+        self.copy.setText("复制提示词" if prompt else "复制双狼版 ZIP 直链")
         self.copy.setEnabled(not prompt or self.choice.count() > 0)
 
     def _copy(self):

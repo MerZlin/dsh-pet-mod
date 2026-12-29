@@ -20,8 +20,8 @@ class Packaging(unittest.TestCase):
         for i, role in enumerate(("A", "B")):
             d = self.pair / role
             d.mkdir(parents=True)
-            # Use the openly bundled fixtures. These extra records must never travel.
-            original = build.PACK / "resources" / ("栗团", "月芽")[i]
+            # Keep the 1.0 examples outside the installed payload. These extra records must never travel.
+            original = build.PROJECT / "examples" / ("栗团", "月芽")[i]
             for path in original.glob("pet.*"):
                 (d / path.name).write_bytes(path.read_bytes())
             (d / "manifest.json").write_text('{"private":"LOCAL_ONLY"}', encoding="utf-8")
@@ -34,8 +34,12 @@ class Packaging(unittest.TestCase):
             self.assertEqual(json.loads(zf.read("fun.twins/mod.json"))["name_zh"], "双生")
             names = zf.namelist()
             self.assertTrue(all(name.startswith("fun.twins/") for name in names))
-            self.assertEqual(sum("/resources/" in name for name in names), 8)
-            self.assertFalse(any("/pair/" in name or "local-pair" in name for name in names))
+            resources = {n.removeprefix("fun.twins/") for n in names if "/resources/" in n}
+            self.assertEqual(resources, build.DEFAULT_MODELS)
+            self.assertEqual(len(resources), 6)
+            for resource in resources:
+                self.assertEqual(zf.read("fun.twins/" + resource), (build.PACK / resource).read_bytes())
+            self.assertFalse(any("twins-local" in n or "local-pair" in n for n in names))
             self.assertTrue(zf.read("fun.twins/guide/twins-guide.png").startswith(b"\x89PNG\r\n\x1a\n"))
             prompts = zf.read("fun.twins/guide/ai-prompts.txt").decode("utf-8")
             self.assertEqual(prompts.count("\n## "), 3)
@@ -47,6 +51,7 @@ class Packaging(unittest.TestCase):
             models = [n for n in zf.namelist() if "/resources/" in n]
             self.assertEqual(len(models), 6)
             self.assertTrue(all("/resources/pair/" in n for n in models))
+            self.assertTrue(all("build_char_" not in name for name in models))
             for name in zf.namelist():
                 contents = zf.read(name)
                 self.assertNotIn(b"LOCAL_ONLY", contents)

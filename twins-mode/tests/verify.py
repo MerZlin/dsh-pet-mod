@@ -47,8 +47,12 @@ def exercise(app, host, primary, report, args, folder):
     assert not any(item.owner == OWNER for item in host.features.chat_views())
     runtime, s = open_pair()
     assert s.panel.isVisible() and primary.isVisible() and not s.note
-    embedded = report["embedded_pair"]
-    assert s.pair.source == "@demo" and all(w.role.small != embedded for w in s.windows)
+    assert s.pair.source == "@demo"
+    report["default_pair"] = [w.role.name for w in s.windows]
+    if report["wolf_package"]:
+        assert report["default_pair"] == ["荒芜拉普兰德", "缄默德克萨斯"]
+        assert [w.role.role for w in s.windows] == ["instigator", "partner"]
+        assert [len(w.role.model.clips) for w in s.windows] == [25, 27]
     if args.models:
         models = str(args.models.resolve(strict=True))
         if s.pair.source != models:
@@ -419,7 +423,8 @@ def exercise(app, host, primary, report, args, folder):
     page.dispose()
     page.deleteLater()
     _, restored = open_pair()
-    assert restored.pair.source == "@demo" and all(w.role.small != embedded for w in restored.windows)
+    assert restored.pair.source == "@demo"
+    assert [w.role.name for w in restored.windows] == report["default_pair"]
     assert rt.options.interval == 53
     host.features.stop_owner(OWNER)
     flush()
@@ -455,6 +460,13 @@ def verify(args):
     with zipfile.ZipFile(args.zip) as zf:
         assert not any(n.endswith(("local-pair.json", "twins-local.json")) for n in zf.namelist())
         report["embedded_pair"] = any(n.startswith(OWNER + "/resources/pair/") for n in zf.namelist())
+        report["wolf_package"] = all(
+            f"{OWNER}/resources/pair/{role}/{stem}.skel" in zf.namelist()
+            for role, stem in (
+                ("荒芜拉普兰德", "build_char_1038_whitw2"),
+                ("缄默德克萨斯", "build_char_1028_texas2"),
+            )
+        )
         report["files"] = len(zf.namelist())
         assert len(set(zf.namelist())) == report["files"]
         assert all(

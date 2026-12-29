@@ -277,7 +277,7 @@ class Panel(QDialog):
         top = QHBoxLayout()
         top.addWidget(label("双生", "heading"))
         self.help_button = button("使用指南", self.show_guide, "textOnly", 32)
-        self.help_button.setToolTip("查看安装流程、复制公开版直链和 AI 提示词")
+        self.help_button.setToolTip("查看安装流程、复制双狼版直链和 AI 提示词")
         top.addWidget(self.help_button)
         top.addStretch()
         self.roam = button("自由散步", lambda value: session.runtime.apply(roam=value), height=32)

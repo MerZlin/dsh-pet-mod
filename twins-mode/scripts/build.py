@@ -12,6 +12,15 @@ from pathlib import Path, PurePosixPath
 
 PROJECT = Path(__file__).resolve().parents[1]
 PACK = PROJECT / "mod" / "fun.twins"
+WOLVES = {
+    "荒芜拉普兰德": "build_char_1038_whitw2",
+    "缄默德克萨斯": "build_char_1028_texas2",
+}
+DEFAULT_MODELS = {
+    f"resources/pair/{role}/{stem}.{suffix}"
+    for role, stem in WOLVES.items()
+    for suffix in ("skel", "atlas", "png")
+}
 BUNDLE = {
     "mod.json",
     "README.md",
@@ -19,13 +28,7 @@ BUNDLE = {
     "THIRD_PARTY_NOTICES.md",
     "guide/twins-guide.png",
     "guide/ai-prompts.txt",
-    *(
-        f"resources/{role}/{name}"
-        for role in ("栗团", "月芽")
-        for name in ("manifest.json", "pet.png", "pet.atlas")
-    ),
-    "resources/栗团/pet.json",
-    "resources/月芽/pet.skel",
+    *DEFAULT_MODELS,
 }
 
 
@@ -45,6 +48,8 @@ def contents():
     missing = (BUNDLE | {"host/__init__.py", "host/factory.py", "host/runtime.py"}) - files.keys()
     if missing:
         raise ValueError(f"Missing {sorted(missing)}")
+    if model_files(PACK / "resources" / "pair") != {k: files[k] for k in DEFAULT_MODELS}:
+        raise ValueError("内置双狼模型清单不匹配")
     return files
 
 

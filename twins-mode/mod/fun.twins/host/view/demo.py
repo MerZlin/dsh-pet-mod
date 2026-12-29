@@ -1,4 +1,4 @@
-"""Motion tracks for the two original, short-legged companions in resources/."""
+"""Motion tracks for the two original, short-legged companions in examples/."""
 
 from math import cos, pi, sin
 

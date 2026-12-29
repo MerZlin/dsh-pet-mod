@@ -5,7 +5,17 @@ __pycache__/
 .ruff_cache/
 /dist/
 *.zip
-/mod/fun.twins/resources/pair/
+# Only the two shipped rigs belong in this directory.
+/mod/fun.twins/resources/pair/*
+!/mod/fun.twins/resources/pair/荒芜拉普兰德/
+!/mod/fun.twins/resources/pair/缄默德克萨斯/
+/mod/fun.twins/resources/pair/*/*
+!/mod/fun.twins/resources/pair/荒芜拉普兰德/build_char_1038_whitw2.skel
+!/mod/fun.twins/resources/pair/荒芜拉普兰德/build_char_1038_whitw2.atlas
+!/mod/fun.twins/resources/pair/荒芜拉普兰德/build_char_1038_whitw2.png
+!/mod/fun.twins/resources/pair/缄默德克萨斯/build_char_1028_texas2.skel
+!/mod/fun.twins/resources/pair/缄默德克萨斯/build_char_1028_texas2.atlas
+!/mod/fun.twins/resources/pair/缄默德克萨斯/build_char_1028_texas2.png
 local-pair.json
 twins-local.json
 .trusted
